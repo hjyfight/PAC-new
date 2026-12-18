@@ -19,6 +19,7 @@ manuscript are intentionally **not** included.
 | `experiments/baselines/yolov5-tsea-nap-20260912/` | T-SEA / NAP baseline comparison |
 | `experiments/` | [Experiment index](experiments/README.md): baselines, ours, NCQ and analysis; code, results and figures organized into real directories |
 | `experiments/baselines/pnap_yolo_20261102/` | PNAP-YOLO (2025) author source, PAC protocol adapter, training/evaluation entry points, and audit of NCQ / pattern-color experiments |
+| `experiments/baselines/dap_reproduction_20261217/` | DAP paper implementation, six-detector independent training, attack evaluation and image-quality audits |
 | `experiments/analysis/pac_patch_visualizations_20260910/` | Patch PNGs, comparison figures and a static HTML gallery |
 | `experiments/baselines/adversarial-yolo-master/` | Reference snapshot of the official AdvPatch / YOLOv2 code (third-party) |
 | `experiments/baselines/literature_baselines_20260911/` | Survey notes and baseline metadata collected for the paper |

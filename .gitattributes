@@ -1,0 +1,2 @@
+# Preserve exact CSV bytes: experiment manifests hash the original output files.
+*.csv -text

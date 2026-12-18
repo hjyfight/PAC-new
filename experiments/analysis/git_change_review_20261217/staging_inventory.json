@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-17",
+  "state": "staged_without_commit",
+  "base_head": "0cbd284b43e8be908e889ab58392c319e2ea7e12",
+  "staged_path_count": 776,
+  "status_counts": {
+    "A": 752,
+    "M": 6,
+    "D": 18
+  },
+  "payload_bytes": 209718092,
+  "payload_bytes_excludes": "experiments/analysis/git_change_review_20261217/",
+  "groups": [
+    {
+      "id": "git_hygiene",
+      "title": "Git 清理与实验索引",
+      "path_count": 27,
+      "status_counts": {
+        "A": 4,
+        "M": 5,
+        "D": 18
+      },
+      "payload_bytes": 10351
+    },
+    {
+      "id": "clean_evaluation",
+      "title": "干净检测器与 PNAP 表格核验",
+      "path_count": 71,
+      "status_counts": {
+        "A": 71
+      },
+      "payload_bytes": 2137744
+    },
+    {
+      "id": "patch_quality",
+      "title": "图像指标、论文对比与补丁可视化",
+      "path_count": 374,
+      "status_counts": {
+        "A": 373,
+        "M": 1
+      },
+      "payload_bytes": 189036991
+    },
+    {
+      "id": "literature",
+      "title": "图像质量文献证据与来源审计",
+      "path_count": 30,
+      "status_counts": {
+        "A": 30
+      },
+      "payload_bytes": 151112
+    },
+    {
+      "id": "dap",
+      "title": "DAP 截图核验、方法实现与六检测器评估",
+      "path_count": 274,
+      "status_counts": {
+        "A": 274
+      },
+      "payload_bytes": 18381894
+    }
+  ],
+  "largest_payload_files": [
+    {
+      "path": "experiments/analysis/article_png_baselines_20261216/comparison/per_image.csv",
+      "bytes": 9105939
+    },
+    {
+      "path": "experiments/analysis/article_png_baselines_20261216/comparison/per_person.csv",
+      "bytes": 7587195
+    },
+    {
+      "path": "experiments/analysis/patch_resolution_sweep_20261111/per_image.csv",
+      "bytes": 7354652
+    },
+    {
+      "path": "experiments/analysis/p_series_advpatch_pnap_metrics_20261111/per_image.csv",
+      "bytes": 6826444
+    },
+    {
+      "path": "experiments/analysis/article_png_baselines_20261216/per_image.csv",
+      "bytes": 5692705
+    },
+    {
+      "path": "experiments/analysis/article_png_baselines_20261216/per_person.csv",
+      "bytes": 4743473
+    },
+    {
+      "path": "experiments/analysis/p_series_advpatch_pnap_metrics_20261111/per_person.csv",
+      "bytes": 3792093
+    },
+    {
+      "path": "experiments/analysis/article_png_metrics_20261216/per_image.csv",
+      "bytes": 3413360
+    },
+    {
+      "path": "experiments/analysis/article_png_metrics_20261216/per_person.csv",
+      "bytes": 2843830
+    },
+    {
+      "path": "experiments/analysis/patch_resolution_sweep_20261111/per_resolution/320.csv",
+      "bytes": 1838833
+    },
+    {
+      "path": "experiments/analysis/patch_resolution_sweep_20261111/per_resolution/512.csv",
+      "bytes": 1838790
+    },
+    {
+      "path": "experiments/analysis/patch_resolution_sweep_20261111/per_resolution/416.csv",
+      "bytes": 1838757
+    },
+    {
+      "path": "experiments/analysis/patch_resolution_sweep_20261111/per_resolution/640.csv",
+      "bytes": 1838632
+    },
+    {
+      "path": "experiments/analysis/dap_paper_patch_metrics_20261217/page2_300dpi.png",
+      "bytes": 1314505
+    },
+    {
+      "path": "experiments/analysis/pac_patch_visualizations_20260910/padding_comparison_20261113/with_padding_yolov5s.png",
+      "bytes": 1020663
+    }
+  ],
+  "ignored_categories": [
+    "temporary and runtime caches",
+    "new dependency caches and wheels",
+    "model weights and training runs",
+    "NPY/NPZ tensors",
+    "regenerable per_source and example_images directories",
+    "temporary clean detection-results and ground-truth",
+    "downloaded literature PDF/HTML/TXT snapshots"
+  ],
+  "validation": {
+    "unstaged_tracked_paths": 0,
+    "visible_untracked_paths": 0,
+    "runtime_removed_from_index_only_count": 18,
+    "runtime_local_files_preserved": true,
+    "csv_byte_exact_count": 95,
+    "authored_whitespace_check": "passed",
+    "original_output_whitespace_findings_preserved": [
+      {
+        "path": "experiments/analysis/clean_det_map_20261215/fasterrcnn/clean-det-results/results.txt",
+        "line": 2,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/analysis/clean_det_map_20261215/yolov2/clean-det-results/results.txt",
+        "line": 2,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/analysis/clean_det_map_20261215/yolov3/clean-det-results/results.txt",
+        "line": 2,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/analysis/clean_det_map_20261215/yolov4/clean-det-results/results.txt",
+        "line": 2,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/analysis/clean_det_map_20261215/yolov5m/clean-det-results/results.txt",
+        "line": 2,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/analysis/clean_det_map_20261215/yolov5s/clean-det-results/results.txt",
+        "line": 2,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/candidate_readme.md",
+        "line": 1,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 8,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 44,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 51,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 56,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 63,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 65,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 67,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 73,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 75,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 77,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 79,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 92,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 94,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 96,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 97,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 98,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 99,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 108,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 197,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 278,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 361,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 442,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 449,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 460,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 521,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 578,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 592,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 742,
+        "kind": "trailing whitespace."
+      },
+      {
+        "path": "experiments/baselines/dap_reproduction_20261217/evidence/paperlist_readme.md",
+        "line": 1170,
+        "kind": "new blank line at EOF."
+      }
+    ],
+    "head_unchanged": true,
+    "commits_created": 0,
+    "pushes": 0,
+    "gallery_image_reference_count": 256,
+    "gallery_image_issues": [],
+    "gallery_details": [
+      {
+        "html": "experiments/analysis/pac_patch_visualizations_20260910/padding_comparison_20261113/gallery_template.html",
+        "unique_local_image_targets": 3
+      },
+      {
+        "html": "experiments/analysis/pac_patch_visualizations_20260910/padding_comparison_20261113/index.html",
+        "unique_local_image_targets": 253
+      }
+    ],
+    "gallery_templates": [
+      "experiments/analysis/pac_patch_visualizations_20260910/padding_comparison_20261113/gallery_template.html"
+    ]
+  }
+}

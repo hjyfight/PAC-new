@@ -7,7 +7,7 @@
 | [ours](ours/README.md) | YOLOv5s PAC-P/R/T、PAC 原始与修正版、AdvReal 换色代码及结果 |
 | [baselines](baselines/README.md) | 对比方法代码、实验、作者参考实现和文献资料 |
 | [NCQ](NCQ/README.md) | NCQ、随机色板与结构置换实验 |
-| [analysis](analysis/README.md) | 外观分析、PSNR / SSIM / LPIPS 与补丁图 |
+| [analysis](analysis/README.md) | 外观指标、补丁可视化、检测基线与论文结果分析 |
 
 同一实验的原方法与 PAC 配对结果仍共同保存，通过各分类 README 中的普通链接访问。
 代码目录中的 runs/、权重和训练产物随目录一起移动；压缩包位于项目根目录 archives/。

@@ -11,6 +11,7 @@
 | [yolov5-tsea-nap-20260912](yolov5-tsea-nap-20260912/) | T-SEA / NAP 对比 |
 | [adversarial-yolo-master](adversarial-yolo-master/) | AdvPatch 作者参考代码 |
 | [literature_baselines_20260911](literature_baselines_20260911/) | 文献调研与方法资料 |
+| [dap_reproduction_20261217](dap_reproduction_20261217/README.md) | DAP 论文方法实现、六检测器独立训练与评估 |
 
 ## 实验结果
 
@@ -21,5 +22,6 @@
 - [advpatch_seed_audit_20261110](advpatch_seed_audit_20261110/)
 - [pnap_yolo_20261102](pnap_yolo_20261102/)
 - [tsea_nap_20260912](tsea_nap_20260912/)
+- [DAP 六检测器结果](dap_reproduction_20261217/six_detectors_person_cosine_20261217/report.md)
 
 YOLOv5s AdvPatch 与 PAC-P/R/T 共用的代码已归入 [ours/yolov5-advpad-20260908](../ours/yolov5-advpad-20260908/)。

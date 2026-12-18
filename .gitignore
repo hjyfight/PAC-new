@@ -5,7 +5,9 @@ github-pac-yolo/
 
 # ---- temp ----
 .tmp_*/
+.tmp/
 *.tmp
+.nfs*
 
 # ---- datasets ----
 datasets/
@@ -54,6 +56,29 @@ __pycache__/
 .ipynb_checkpoints/
 **/.venv/
 **/venv/
+
+# ---- experiment runtime / dependency caches ----
+**/runtime/
+**/cache/
+**/.deps/
+*.whl
+
+# ---- regenerable intermediate experiment artifacts ----
+*.npy
+*.npz
+experiments/**/example_images/
+experiments/analysis/**/per_source/
+experiments/analysis/clean_det_map_20261215/*/detection-results/
+experiments/analysis/clean_det_map_20261215/*/ground-truth/
+
+# ---- downloaded literature snapshots (keep source / audit JSON) ----
+experiments/**/evidence/**/*.pdf
+experiments/**/evidence/**/*.html
+experiments/**/evidence/**/*.txt
+experiments/**/evidence/**/*.data
+experiments/analysis/dap_paper_patch_metrics_20261217/DAP_CVPR2024.pdf
+experiments/analysis/dap_paper_patch_metrics_20261217/DAP_CVPR2024.txt
+experiments/analysis/dap_paper_patch_metrics_20261217/arxiv_paper.html
 
 # ---- oversized notebooks with embedded outputs ----
 experiments/baselines/adversarial-yolo-master/adversarial_examples.ipynb

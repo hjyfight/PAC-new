@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-17",
+  "requested_state": "staged_without_commit",
+  "groups": [
+    {
+      "id": "git_hygiene",
+      "title": "Git 清理与实验索引",
+      "suggested_commit": "Exclude generated experiment caches and update indexes",
+      "paths": [
+        ".gitignore",
+        ".gitattributes",
+        "README.md",
+        "experiments/README.md",
+        "experiments/analysis/README.md",
+        "experiments/baselines/README.md",
+        "experiments/analysis/git_change_review_20261217/"
+      ]
+    },
+    {
+      "id": "clean_evaluation",
+      "title": "干净检测器与 PNAP 表格核验",
+      "suggested_commit": "Add clean detector replay and PNAP table audits",
+      "paths": [
+        "experiments/analysis/clean_det_map_20261215/",
+        "experiments/analysis/clean_replay_20261215/",
+        "experiments/analysis/pnap_table_rows_20261215/"
+      ]
+    },
+    {
+      "id": "patch_quality",
+      "title": "图像指标、论文对比与补丁可视化",
+      "suggested_commit": "Add patch image-quality metrics and visual comparisons",
+      "paths": [
+        "experiments/analysis/article_png_baselines_20261216/",
+        "experiments/analysis/article_png_metrics_20261216/",
+        "experiments/analysis/p_series_advpatch_pnap_metrics_20261111/",
+        "experiments/analysis/paper_patch_full_canvas_metrics_20261111/",
+        "experiments/analysis/paper_patch_roi_metrics_20261111/",
+        "experiments/analysis/paper_results_comparison_20261110/",
+        "experiments/analysis/patch_resolution_sweep_20261111/",
+        "experiments/analysis/pac_patch_visualizations_20260910/README.md",
+        "experiments/analysis/pac_patch_visualizations_20260910/padding_comparison_20261113/"
+      ]
+    },
+    {
+      "id": "literature",
+      "title": "图像质量文献证据与来源审计",
+      "suggested_commit": "Add image-quality literature source audit",
+      "paths": [
+        "experiments/analysis/literature_image_quality_20261216/"
+      ]
+    },
+    {
+      "id": "dap",
+      "title": "DAP 截图核验、方法实现与六检测器评估",
+      "suggested_commit": "Add DAP implementation and six-detector evaluations",
+      "paths": [
+        "experiments/analysis/dap_paper_patch_metrics_20261217/",
+        "experiments/baselines/dap_reproduction_20261217/"
+      ]
+    }
+  ],
+  "base_head": "0cbd284b43e8be908e889ab58392c319e2ea7e12",
+  "removed_from_index_only": [
+    "experiments/NCQ/ncq_random3_20261025/runtime/cache/torch/kernels/reduction_prod_arch8.9_nvrtc12.4_sass_29435_0d01c33ff275411272ab3c082a560027f00b98e6",
+    "experiments/NCQ/ncq_random3_20261025/runtime/mplconfig/fontlist-v390.json",
+    "experiments/NCQ/ncq_random3_20261025/runtime/tmp/tmpes4kzxzw/_remote_module_non_scriptable.py",
+    "experiments/NCQ/ncq_random3_20261025/runtime/tmp/tmpkiw4p2io/_remote_module_non_scriptable.py",
+    "experiments/NCQ/ncq_random3_20261025/runtime/tmp/tmpmlcs1hob/_remote_module_non_scriptable.py",
+    "experiments/NCQ/ncq_random3_20261025/runtime/yolo_config/Arial.ttf",
+    "experiments/NCQ/ncq_random3_20261025/runtime/yolo_config/Ultralytics/settings.json",
+    "experiments/NCQ/ncq_random3_sum255_20261025/runtime/cache/torch/kernels/reduction_prod_arch8.9_nvrtc12.4_sass_29435_0d01c33ff275411272ab3c082a560027f00b98e6",
+    "experiments/NCQ/ncq_random3_sum255_20261025/runtime/mplconfig/fontlist-v390.json",
+    "experiments/NCQ/ncq_random3_sum255_20261025/runtime/yolo_config/Arial.ttf",
+    "experiments/NCQ/ncq_random3_sum255_20261025/runtime/yolo_config/Ultralytics/settings.json",
+    "experiments/NCQ/ncq_random3_sum255_extra5_20261026/runtime/cache/torch/kernels/reduction_prod_arch8.9_nvrtc12.4_sass_29435_0d01c33ff275411272ab3c082a560027f00b98e6",
+    "experiments/NCQ/ncq_random3_sum255_extra5_20261026/runtime/mplconfig/fontlist-v390.json",
+    "experiments/NCQ/ncq_random3_sum255_extra5_20261026/runtime/yolo_config/Arial.ttf",
+    "experiments/NCQ/ncq_random3_sum255_extra5_20261026/runtime/yolo_config/Ultralytics/settings.json",
+    "experiments/analysis/psnr_ssim_five_20261018/runtime/mplconfig/fontlist-v390.json",
+    "experiments/analysis/psnr_ssim_five_20261018/runtime/yolo_config/Arial.ttf",
+    "experiments/analysis/psnr_ssim_five_20261018/runtime/yolo_config/Ultralytics/settings.json"
+  ]
+}
