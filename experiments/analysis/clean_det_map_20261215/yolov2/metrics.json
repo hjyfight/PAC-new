@@ -1,0 +1,17 @@
+{
+  "model": "yolov2",
+  "clean_det_map_percent": 100.0,
+  "clean_true_gt_ap50_percent": 95.02790931570941,
+  "clean_true_gt_ap50_95_percent": 55.05116590586928,
+  "images": 288,
+  "true_gt_person_boxes": 589,
+  "reference_person_boxes": 11029,
+  "prediction_person_boxes": 11029,
+  "different_prediction_images_between_passes": 0,
+  "weights": "/datacc05/huotianlin/code-hu/PAC/third_party/weights/yolov2.weights",
+  "weights_sha256": "d9945162ed6f54ce1a901e3ec537bdba4d572ecae7873087bd730e5a7942df3f",
+  "detector_source": "/datacc05/huotianlin/code-hu/PAC/third_party/T-SEA-pac/detlib/HHDet/yolov2/yolov2/darknet.py",
+  "per_class_ap": {
+    "person": 1.0
+  }
+}

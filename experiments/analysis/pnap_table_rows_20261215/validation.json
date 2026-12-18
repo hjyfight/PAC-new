@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "export_date": "2026-12-15",
+  "main_selection": "best",
+  "attack_metric_files": 72,
+  "clean_metric_files": 36,
+  "wb_cells_per_selection": 6,
+  "bb_cells_per_selection": 30,
+  "current_clean_values": {
+    "yolov2": 95.02790931570941,
+    "yolov3": 96.90139703392204,
+    "yolov4": 95.28826981112806,
+    "yolov5s": 95.70236404628326,
+    "yolov5m": 96.0732794116757,
+    "fasterrcnn": 97.32177557815308
+  },
+  "current_clean_mean": 96.05249919947859,
+  "historical_clean_inferred": [
+    76.71,
+    95.9,
+    92.42,
+    95.1,
+    95.3,
+    81.39
+  ],
+  "protocol_checked": {
+    "images": 288,
+    "targets": 589,
+    "imgsz": 640,
+    "patch_size": 300,
+    "patch_area_fraction": 0.25,
+    "eot": false,
+    "conf_thres": 0.001,
+    "nms_iou": 0.6,
+    "max_det": 300,
+    "batch_size": 8,
+    "preprocess": "advpatch"
+  },
+  "inference_rerun": false,
+  "best_wb_matches_main_table": true,
+  "best_bb_matches_main_table": true
+}

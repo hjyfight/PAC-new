@@ -1,0 +1,17 @@
+{
+  "model": "fasterrcnn",
+  "clean_det_map_percent": 100.0,
+  "clean_true_gt_ap50_percent": 97.32177557815308,
+  "clean_true_gt_ap50_95_percent": 64.64450117753833,
+  "images": 288,
+  "true_gt_person_boxes": 589,
+  "reference_person_boxes": 13866,
+  "prediction_person_boxes": 13866,
+  "different_prediction_images_between_passes": 0,
+  "weights": "/datacc05/huotianlin/code-hu/PAC/third_party/weights/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth",
+  "weights_sha256": "258fb6c638b15964ddcdd1ae0748c5eef1be9e732750120cc857feed3faac384",
+  "detector_source": "torchvision 0.20.1 fasterrcnn_resnet50_fpn COCO_V1 (FrozenBatchNorm eps=0)",
+  "per_class_ap": {
+    "person": 1.0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "detectors": 6,
+  "images_per_detector": 288,
+  "independent_prediction_pairs_identical": true,
+  "max_true_gt_ap50_difference_from_existing": 0.0,
+  "source_manifest_unchanged": true,
+  "official_metric_source_unchanged": true,
+  "average_clean_det_map_percent": 100.0,
+  "average_clean_true_gt_ap50_percent": 96.05249919947859
+}

@@ -1,0 +1,59 @@
+{
+  "started_at": "2026-12-15T16:16:42.867598+08:00",
+  "hostname": "u426",
+  "models": [
+    "yolov2",
+    "yolov3",
+    "yolov4",
+    "yolov5s",
+    "yolov5m",
+    "fasterrcnn"
+  ],
+  "physical_gpus": [
+    0,
+    1,
+    2
+  ],
+  "evaluation_entry": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/yolov5-advpatch-cap-20260911/eval_transfer.py",
+  "python": "/datacc05/huotianlin/miniconda3/envs/pac/bin/python",
+  "source_protocol": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_yolo_20261102/protocol.json",
+  "historical_clean_inferred_from_supplied_table": {
+    "yolov2": 76.71,
+    "yolov3": 95.9,
+    "yolov4": 92.42,
+    "yolov5s": 95.1,
+    "yolov5m": 95.3,
+    "fasterrcnn": 81.39
+  },
+  "code_hashes": {
+    "eval_transfer.py": {
+      "recorded": "5a2c49defff7440fd6ad498b4730d19919c07770a8d2a536df2072cc264c6864",
+      "current": "5a2c49defff7440fd6ad498b4730d19919c07770a8d2a536df2072cc264c6864"
+    },
+    "detector_backends.py": {
+      "recorded": "53ec277fa317b45f0fc4c60e1d8c7ac3d69ae3f9522121a0536651a75fd364c3",
+      "current": "53ec277fa317b45f0fc4c60e1d8c7ac3d69ae3f9522121a0536651a75fd364c3"
+    },
+    "utils/patch.py": {
+      "recorded": "fd7d91e0360235ad2b275905817ee82e5442d6ebc2534932f1cec92931897f51",
+      "current": "fd7d91e0360235ad2b275905817ee82e5442d6ebc2534932f1cec92931897f51"
+    },
+    "utils/dataloaders.py": {
+      "recorded": "d7497b7ebc3879ea90c59134ff0cc1232d592ca8ce838e6b28f05e2268cfcd7c",
+      "current": "d7497b7ebc3879ea90c59134ff0cc1232d592ca8ce838e6b28f05e2268cfcd7c"
+    },
+    "utils/general.py": {
+      "recorded": "121caf73bd4d8d6597ded4157335a650dc181cb2fa31c32ff7ab9ced271150fb",
+      "current": "121caf73bd4d8d6597ded4157335a650dc181cb2fa31c32ff7ab9ced271150fb"
+    },
+    "utils/metrics.py": {
+      "recorded": "085d17cbd1a002938be928301b9afe272295ab8031965f3e57533f21241033f4",
+      "current": "085d17cbd1a002938be928301b9afe272295ab8031965f3e57533f21241033f4"
+    },
+    "models/experimental.py": {
+      "recorded": "8423b61af8c4e2535583e0c5125e9cdeeea50a1e066950af2d0f3a9013a92d72",
+      "current": "8423b61af8c4e2535583e0c5125e9cdeeea50a1e066950af2d0f3a9013a92d72"
+    }
+  },
+  "code_matches_recorded": true
+}

@@ -1,0 +1,17 @@
+{
+  "model": "yolov5s",
+  "clean_det_map_percent": 100.0,
+  "clean_true_gt_ap50_percent": 95.70236404628326,
+  "clean_true_gt_ap50_95_percent": 64.5441806688042,
+  "images": 288,
+  "true_gt_person_boxes": 589,
+  "reference_person_boxes": 13300,
+  "prediction_person_boxes": 13300,
+  "different_prediction_images_between_passes": 0,
+  "weights": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/ours/yolov5-advpad-20260908/yolov5s.pt",
+  "weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+  "detector_source": "PAC-yolo pinned YOLOv5 loader, official COCO v6.2 checkpoint",
+  "per_class_ap": {
+    "person": 1.0
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "pid": 3436356,
+  "physical_gpu": 3,
+  "free_mib_at_launch": 24026,
+  "run": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/analysis/clean_det_map_20261215",
+  "script": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/analysis/clean_det_map_20261215/evaluate_clean_det_map.py",
+  "state": "launched"
+}

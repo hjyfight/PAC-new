@@ -1,0 +1,21 @@
+{
+  "data_yaml": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/yolov5-advreal2d-20260908/data/inria.yaml",
+  "imgsz": 640,
+  "preprocess": "advpatch",
+  "conf_thres": 0.001,
+  "nms_iou": 0.6,
+  "max_det": 300,
+  "test_images": 288,
+  "test_targets": 589,
+  "reference": "Each detector first clean inference, person predictions only",
+  "prediction": "Independent second clean inference on the same images",
+  "coordinate_frame": "Raw xyxy in 640 square input",
+  "metric": "Unmodified T-SEA Cartucho VOC2012 AP at IoU 0.5",
+  "official_metric_source": "/datacc05/huotianlin/code-hu/PAC/third_party/T-SEA-pac/utils/metrics/mAP.py",
+  "official_metric_sha256": "b1dfb4798c7044b6f25d8cc5d2fe5a31e632be5fdbc8e9b30e2eb6edf7af856e",
+  "batch_size": 8,
+  "patch": null,
+  "test_eot": false,
+  "source_manifest": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/manifest.json",
+  "source_manifest_sha256": "0aca386df6cfcc34e0cd4c3171210712a59f024cb9ede116ad9980f99236b4c0"
+}

@@ -1,0 +1,21 @@
+{
+  "states": {
+    "yolov2": "complete",
+    "yolov3": "complete",
+    "yolov4": "complete",
+    "yolov5s": "complete",
+    "yolov5m": "complete",
+    "fasterrcnn": "complete"
+  },
+  "completed_models": [
+    "yolov2",
+    "yolov3",
+    "yolov4",
+    "yolov5s",
+    "yolov5m",
+    "fasterrcnn"
+  ],
+  "all_six_complete": true,
+  "inference_rerun": true,
+  "finished_at": "2026-12-15T16:17:22.588106+08:00"
+}

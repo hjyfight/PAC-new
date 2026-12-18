@@ -1,0 +1,16 @@
+\begin{table*}[t]
+  \centering
+  \renewcommand{\arraystretch}{1.2}
+  \caption{White-box Attack Performance ($mAP_{50}$, \%) of PNAP-YOLO on INRIA (Lower is Better). Patches are selected by minimum training loss after 500 training epochs. Superscripts denote absolute decreases from the corresponding clean baseline in percentage points.}
+  \label{tab:pnap_whitebox}
+  \resizebox{1.0\textwidth}{!}{%
+    \begin{tabular}{l ccccccc}
+      \toprule
+      Method & Yolov2 & Yolov3 & Yolov4 & Yolov5s & Yolov5m & Faster R-CNN & Avg.\\
+      \midrule
+      Clean & 95.03 & 96.90 & 95.29 & 95.70 & 96.07 & 97.32 & 96.05 \\
+      PNAP-YOLO & 25.21$^{(69.82\downarrow)}$ & 20.90$^{(76.00\downarrow)}$ & 13.13$^{(82.16\downarrow)}$ & 31.54$^{(64.17\downarrow)}$ & 21.67$^{(74.41\downarrow)}$ & 30.36$^{(66.96\downarrow)}$ & 23.80$^{(72.25\downarrow)}$ \\
+      \bottomrule
+    \end{tabular}%
+  }
+\end{table*}

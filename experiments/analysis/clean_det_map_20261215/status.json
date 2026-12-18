@@ -1,0 +1,108 @@
+{
+  "state": "complete",
+  "seconds": 196.12063585221767,
+  "completed": [
+    {
+      "model": "yolov2",
+      "clean_det_map_percent": 100.0,
+      "clean_true_gt_ap50_percent": 95.02790931570941,
+      "clean_true_gt_ap50_95_percent": 55.05116590586928,
+      "images": 288,
+      "true_gt_person_boxes": 589,
+      "reference_person_boxes": 11029,
+      "prediction_person_boxes": 11029,
+      "different_prediction_images_between_passes": 0,
+      "weights": "/datacc05/huotianlin/code-hu/PAC/third_party/weights/yolov2.weights",
+      "weights_sha256": "d9945162ed6f54ce1a901e3ec537bdba4d572ecae7873087bd730e5a7942df3f",
+      "detector_source": "/datacc05/huotianlin/code-hu/PAC/third_party/T-SEA-pac/detlib/HHDet/yolov2/yolov2/darknet.py",
+      "per_class_ap": {
+        "person": 1.0
+      }
+    },
+    {
+      "model": "yolov3",
+      "clean_det_map_percent": 100.0,
+      "clean_true_gt_ap50_percent": 96.90139703392204,
+      "clean_true_gt_ap50_95_percent": 60.64705931575869,
+      "images": 288,
+      "true_gt_person_boxes": 589,
+      "reference_person_boxes": 11061,
+      "prediction_person_boxes": 11061,
+      "different_prediction_images_between_passes": 0,
+      "weights": "/datacc05/huotianlin/code-hu/PAC/third_party/weights/yolov3.weights",
+      "weights_sha256": "523e4e69e1d015393a1b0a441cef1d9c7659e3eb2d7e15f793f060a21b32f297",
+      "detector_source": "/datacc05/huotianlin/code-hu/PAC/third_party/T-SEA-pac/detlib/HHDet/yolov3/PyTorch_YOLOv3/pytorchyolo/models.py",
+      "per_class_ap": {
+        "person": 1.0
+      }
+    },
+    {
+      "model": "yolov4",
+      "clean_det_map_percent": 100.0,
+      "clean_true_gt_ap50_percent": 95.28826981112806,
+      "clean_true_gt_ap50_95_percent": 63.036622476695484,
+      "images": 288,
+      "true_gt_person_boxes": 589,
+      "reference_person_boxes": 10661,
+      "prediction_person_boxes": 10661,
+      "different_prediction_images_between_passes": 0,
+      "weights": "/datacc05/huotianlin/code-hu/PAC/third_party/weights/yolov4.weights",
+      "weights_sha256": "e8a4f6c62188738d86dc6898d82724ec0964d0eb9d2ae0f0a9d53d65d108d562",
+      "detector_source": "/datacc05/huotianlin/code-hu/PAC/third_party/T-SEA-pac/detlib/HHDet/yolov4/Pytorch_YOLOv4/tool/darknet2pytorch.py",
+      "per_class_ap": {
+        "person": 1.0
+      }
+    },
+    {
+      "model": "yolov5s",
+      "clean_det_map_percent": 100.0,
+      "clean_true_gt_ap50_percent": 95.70236404628326,
+      "clean_true_gt_ap50_95_percent": 64.5441806688042,
+      "images": 288,
+      "true_gt_person_boxes": 589,
+      "reference_person_boxes": 13300,
+      "prediction_person_boxes": 13300,
+      "different_prediction_images_between_passes": 0,
+      "weights": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/ours/yolov5-advpad-20260908/yolov5s.pt",
+      "weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+      "detector_source": "PAC-yolo pinned YOLOv5 loader, official COCO v6.2 checkpoint",
+      "per_class_ap": {
+        "person": 1.0
+      }
+    },
+    {
+      "model": "yolov5m",
+      "clean_det_map_percent": 100.0,
+      "clean_true_gt_ap50_percent": 96.0732794116757,
+      "clean_true_gt_ap50_95_percent": 65.5760954937257,
+      "images": 288,
+      "true_gt_person_boxes": 589,
+      "reference_person_boxes": 11408,
+      "prediction_person_boxes": 11408,
+      "different_prediction_images_between_passes": 0,
+      "weights": "/datacc05/huotianlin/code-hu/PAC/third_party/weights/yolov5m-v6.2.pt",
+      "weights_sha256": "61d933360ba5a7733a36764996c800287d973889d875227f5beedd2473a97a56",
+      "detector_source": "PAC-yolo pinned YOLOv5 loader, official COCO v6.2 checkpoint",
+      "per_class_ap": {
+        "person": 1.0
+      }
+    },
+    {
+      "model": "fasterrcnn",
+      "clean_det_map_percent": 100.0,
+      "clean_true_gt_ap50_percent": 97.32177557815308,
+      "clean_true_gt_ap50_95_percent": 64.64450117753833,
+      "images": 288,
+      "true_gt_person_boxes": 589,
+      "reference_person_boxes": 13866,
+      "prediction_person_boxes": 13866,
+      "different_prediction_images_between_passes": 0,
+      "weights": "/datacc05/huotianlin/code-hu/PAC/third_party/weights/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth",
+      "weights_sha256": "258fb6c638b15964ddcdd1ae0748c5eef1be9e732750120cc857feed3faac384",
+      "detector_source": "torchvision 0.20.1 fasterrcnn_resnet50_fpn COCO_V1 (FrozenBatchNorm eps=0)",
+      "per_class_ap": {
+        "person": 1.0
+      }
+    }
+  ]
+}

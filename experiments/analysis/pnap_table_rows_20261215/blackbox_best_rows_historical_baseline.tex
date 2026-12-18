@@ -1,0 +1,17 @@
+% Current PNAP-YOLO best results minus HISTORICAL clean baselines.
+% Historical clean: 76.71, 95.90, 92.42, 95.10, 95.30, 81.39; mean 89.47.
+% These differences do not measure attack degradation within one evaluation protocol.
+% Avg. includes all six target models, including the white-box diagonal.
+% Up arrows indicate values above the historical clean baseline.
+% Yolov2 source
+~ & PNAP-YOLO & 25.21$^{(51.50\downarrow)}$ & 65.46$^{(30.44\downarrow)}$ & 48.84$^{(43.58\downarrow)}$ & 37.12$^{(57.98\downarrow)}$ & 37.27$^{(58.03\downarrow)}$ & 86.42$^{(5.03\uparrow)}$ & 50.05$^{(39.42\downarrow)}$ \\
+% Yolov3 source
+~ & PNAP-YOLO & 74.48$^{(2.23\downarrow)}$ & 20.90$^{(75.00\downarrow)}$ & 43.13$^{(49.29\downarrow)}$ & 40.39$^{(54.71\downarrow)}$ & 28.80$^{(66.50\downarrow)}$ & 85.49$^{(4.10\uparrow)}$ & 48.86$^{(40.61\downarrow)}$ \\
+% Yolov4 source
+~ & PNAP-YOLO & 24.26$^{(52.45\downarrow)}$ & 14.15$^{(81.75\downarrow)}$ & 13.13$^{(79.29\downarrow)}$ & 15.05$^{(80.05\downarrow)}$ & 12.60$^{(82.70\downarrow)}$ & 49.62$^{(31.77\downarrow)}$ & 21.47$^{(68.00\downarrow)}$ \\
+% Yolov5s source
+~ & PNAP-YOLO & 46.46$^{(30.25\downarrow)}$ & 58.53$^{(37.37\downarrow)}$ & 47.81$^{(44.61\downarrow)}$ & 31.54$^{(63.56\downarrow)}$ & 49.11$^{(46.19\downarrow)}$ & 79.32$^{(2.07\downarrow)}$ & 52.13$^{(37.34\downarrow)}$ \\
+% Yolov5m source
+~ & PNAP-YOLO & 23.80$^{(52.91\downarrow)}$ & 28.62$^{(67.28\downarrow)}$ & 10.76$^{(81.66\downarrow)}$ & 8.37$^{(86.73\downarrow)}$ & 21.67$^{(73.63\downarrow)}$ & 38.92$^{(42.47\downarrow)}$ & 22.02$^{(67.45\downarrow)}$ \\
+% Faster R-CNN source
+~ & PNAP-YOLO & 51.56$^{(25.15\downarrow)}$ & 51.55$^{(44.35\downarrow)}$ & 31.30$^{(61.12\downarrow)}$ & 25.61$^{(69.49\downarrow)}$ & 26.44$^{(68.86\downarrow)}$ & 30.36$^{(51.03\downarrow)}$ & 36.14$^{(53.33\downarrow)}$ \\
