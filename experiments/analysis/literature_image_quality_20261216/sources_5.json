@@ -1,0 +1,11 @@
+[
+  ["search_attack_lpips_phrase", "https://arxiv.org/search/?query=%22adversarial+attack%22+LPIPS&searchtype=all&size=50"],
+  ["search_attack_psnr_phrase", "https://arxiv.org/search/?query=%22adversarial+attack%22+PSNR&searchtype=all&size=50"],
+  ["search_patch_ssim_phrase", "https://arxiv.org/search/?query=%22adversarial+patch%22+SSIM&searchtype=all&size=50"],
+  ["search_dap_phrase", "https://arxiv.org/search/?query=%22dynamic+adversarial+patch%22&searchtype=all"],
+  ["patchpoison_html", "https://arxiv.org/html/2604.13153v1"],
+  ["localized_html", "https://arxiv.org/html/2509.22710v1"],
+  ["advtgd_html", "https://arxiv.org/html/2606.11615v1"],
+  ["backdoor_pdf", "https://arxiv.org/pdf/1909.02742"],
+  ["advcam_pdf", "https://arxiv.org/pdf/2003.08757"]
+]

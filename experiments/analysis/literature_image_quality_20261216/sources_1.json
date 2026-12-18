@@ -1,0 +1,10 @@
+[
+  ["search_google1", "https://www.google.com/search?q=adversarial+patch+LPIPS+SSIM&udm=14"],
+  ["search_google2", "https://www.google.com/search?q=adversarial+camouflage+LPIPS&udm=14"],
+  ["search_ddg", "https://html.duckduckgo.com/html/?q=adversarial+patch+PSNR+SSIM+LPIPS"],
+  ["cvf_nap", "https://openaccess.thecvf.com/content/ICCV2021/html/Hu_Naturalistic_Physical_Adversarial_Patch_for_Object_Detectors_ICCV_2021_paper.html"],
+  ["cvf_dual", "https://openaccess.thecvf.com/content/CVPR2023/html/Sun_Dual_Adversarial_Camouflage_Fooling_Human_Eyes_and_Object_Detectors_CVPR_2023_paper.html"],
+  ["cvf_active", "https://openaccess.thecvf.com/content/ICCV2023/html/Suryanto_ACTIVE_Towards_Highly_Transferable_3D_Physical_Camouflage_for_Universal_and_ICCV_2023_paper.html"],
+  ["mdpi_palmprint", "https://www.mdpi.com/2079-9292/15/16/3759"],
+  ["mdpi_palmprint_pdf", "https://www.mdpi.com/2079-9292/15/16/3759/pdf"]
+]

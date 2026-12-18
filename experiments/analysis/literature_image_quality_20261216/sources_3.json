@@ -1,0 +1,7 @@
+[
+  ["cvpr2024_index", "https://openaccess.thecvf.com/CVPR2024?day=all"],
+  ["arxiv_advcam", "https://arxiv.org/search/?query=AdvCam&searchtype=all"],
+  ["arxiv_lpips_patch", "https://arxiv.org/search/?query=adversarial+patch+LPIPS&searchtype=all"],
+  ["search_google_igu", "https://www.google.com/search?q=adversarial+patch+LPIPS&igu=1"],
+  ["search_yahoo", "https://search.yahoo.com/search?p=adversarial+patch+PSNR+SSIM+LPIPS"]
+]

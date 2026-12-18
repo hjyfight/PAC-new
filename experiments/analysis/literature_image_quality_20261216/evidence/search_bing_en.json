@@ -1,0 +1,5 @@
+{
+  "name": "search_bing_en",
+  "url": "https://www.bing.com/search?q=adversarial+patch+LPIPS&setlang=en&cc=US",
+  "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+}

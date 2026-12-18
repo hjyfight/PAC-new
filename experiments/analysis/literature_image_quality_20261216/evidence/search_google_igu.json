@@ -1,0 +1,17 @@
+{
+  "name": "search_google_igu",
+  "url": "https://www.google.com/search?q=adversarial+patch+LPIPS&igu=1",
+  "final_url": "https://www.google.com/search?q=adversarial+patch+LPIPS&igu=1",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 93108,
+  "sha256": "4edaf4da4a89ad687bbaae7016543a844968bd8be6e33916e4604e2c13882663",
+  "title": "Google Search",
+  "paper_links": [],
+  "metric_counts": {
+    "PSNR": 0,
+    "SSIM": 0,
+    "LPIPS": 0
+  },
+  "metric_context": [],
+  "search_text": " Google Search Please click here if you are not redirected within a few seconds. If you're having trouble accessing Google Search, please click here , or send feedback . "
+}

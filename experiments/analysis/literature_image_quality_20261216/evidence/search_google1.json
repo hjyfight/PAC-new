@@ -1,0 +1,17 @@
+{
+  "name": "search_google1",
+  "url": "https://www.google.com/search?q=adversarial+patch+LPIPS+SSIM&udm=14",
+  "final_url": "https://www.google.com/search?q=adversarial+patch+LPIPS+SSIM",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 93339,
+  "sha256": "5c1681571bf8540451d7b6988ea52da32c441190aec6a3dcd9e7dc94cdd52632",
+  "title": "Google Search",
+  "paper_links": [],
+  "metric_counts": {
+    "PSNR": 0,
+    "SSIM": 0,
+    "LPIPS": 0
+  },
+  "metric_context": [],
+  "search_text": " Google Search Please click here if you are not redirected within a few seconds. If you're having trouble accessing Google Search, please click here , or send feedback . "
+}

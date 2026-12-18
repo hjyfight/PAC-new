@@ -1,0 +1,20 @@
+{
+  "name": "cvf_active",
+  "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Suryanto_ACTIVE_Towards_Highly_Transferable_3D_Physical_Camouflage_for_Universal_and_ICCV_2023_paper.html",
+  "final_url": "https://openaccess.thecvf.com/content/ICCV2023/html/Suryanto_ACTIVE_Towards_Highly_Transferable_3D_Physical_Camouflage_for_Universal_and_ICCV_2023_paper.html",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 6986,
+  "sha256": "a98aed75353292bc201f912212c0f82c5b5e2649a1772a28d4b59ab27eb39ae9",
+  "title": "ICCV 2023 Open Access Repository",
+  "paper_links": [
+    "https://openaccess.thecvf.com/content/ICCV2023/papers/Suryanto_ACTIVE_Towards_Highly_Transferable_3D_Physical_Camouflage_for_Universal_and_ICCV_2023_paper.pdf",
+    "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Suryanto_ACTIVE_Towards_Highly_ICCV_2023_supplemental.pdf",
+    "http://arxiv.org/abs/2308.07009"
+  ],
+  "metric_counts": {
+    "PSNR": 0,
+    "SSIM": 0,
+    "LPIPS": 0
+  },
+  "metric_context": []
+}

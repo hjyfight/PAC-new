@@ -1,0 +1,17 @@
+{
+  "name": "search_google2",
+  "url": "https://www.google.com/search?q=adversarial+camouflage+LPIPS&udm=14",
+  "final_url": "https://www.google.com/search?q=adversarial+camouflage+LPIPS",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 93307,
+  "sha256": "6825901a52f08276d379af85bec3e49c88944114f4fc00a61a7b9ab383160991",
+  "title": "Google Search",
+  "paper_links": [],
+  "metric_counts": {
+    "PSNR": 0,
+    "SSIM": 0,
+    "LPIPS": 0
+  },
+  "metric_context": [],
+  "search_text": " Google Search Please click here if you are not redirected within a few seconds. If you're having trouble accessing Google Search, please click here , or send feedback . "
+}

@@ -1,0 +1,14 @@
+{
+  "name": "nap_pdf",
+  "url": "https://openaccess.thecvf.com/content/ICCV2021/papers/Hu_Naturalistic_Physical_Adversarial_Patch_for_Object_Detectors_ICCV_2021_paper.pdf",
+  "final_url": "https://openaccess.thecvf.com/content/ICCV2021/papers/Hu_Naturalistic_Physical_Adversarial_Patch_for_Object_Detectors_ICCV_2021_paper.pdf",
+  "content_type": "application/pdf",
+  "bytes": 7604034,
+  "sha256": "dc5c3fead4068c50cb9cf066fe02be92490998249437fe5c30143d312a3d08a0",
+  "metric_counts": {
+    "PSNR": 0,
+    "SSIM": 0,
+    "LPIPS": 0
+  },
+  "metric_context": []
+}

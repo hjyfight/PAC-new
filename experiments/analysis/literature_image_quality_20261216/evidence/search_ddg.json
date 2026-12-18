@@ -1,0 +1,17 @@
+{
+  "name": "search_ddg",
+  "url": "https://html.duckduckgo.com/html/?q=adversarial+patch+PSNR+SSIM+LPIPS",
+  "final_url": "https://html.duckduckgo.com/html/?q=adversarial+patch+PSNR+SSIM+LPIPS",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 15156,
+  "sha256": "e3bd90112529e1cd5343d2835e7f6cb5c413e407caf6c47a28246f37e83e116d",
+  "title": "\n        DuckDuckGo\n    ",
+  "paper_links": [],
+  "metric_counts": {
+    "PSNR": 0,
+    "SSIM": 0,
+    "LPIPS": 0
+  },
+  "metric_context": [],
+  "search_text": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite+2a60@duckduckgo.com Code: 2a60 here . //--> "
+}

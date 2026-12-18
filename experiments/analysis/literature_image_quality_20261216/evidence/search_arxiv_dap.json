@@ -1,0 +1,5 @@
+{
+  "name": "search_arxiv_dap",
+  "url": "https://arxiv.org/search/?query=DAP+dynamic+adversarial+patch&searchtype=all",
+  "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+}

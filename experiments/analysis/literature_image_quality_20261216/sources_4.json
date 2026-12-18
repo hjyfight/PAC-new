@@ -1,0 +1,7 @@
+[
+  ["search_arxiv_attackmetrics", "https://arxiv.org/search/?query=adversarial+PSNR+SSIM&searchtype=all&size=50"],
+  ["search_arxiv_adversarial_lpips", "https://arxiv.org/search/?query=adversarial+LPIPS&searchtype=all&size=50"],
+  ["search_arxiv_dap", "https://arxiv.org/search/?query=DAP+dynamic+adversarial+patch&searchtype=all"],
+  ["search_arxiv_camopatch", "https://arxiv.org/search/?query=CamoPatch&searchtype=all"],
+  ["active_html", "https://arxiv.org/html/2308.07009v3"]
+]
