@@ -1,0 +1,6 @@
+{
+  "kind": "pipeline_validation",
+  "source": "paper_fig3_dog_pipeline_control",
+  "selection": "Existing paper figure crop used only to validate the new PNG evaluation entry point; this is not a trained reproduction",
+  "patch_sha256": "7df4186cd8027aad57226ef68d78a799e1654a8b7640267d870f50e02a619991"
+}

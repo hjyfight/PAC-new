@@ -1,0 +1,97 @@
+{
+  "url": "https://api.github.com/search/repositories?q=%22Dynamic+Adversarial+Patch%22+in%3Areadme&per_page=20",
+  "error": "RemoteDisconnected('Remote end closed connection without response')",
+  "total_count": 15,
+  "items": [
+    {
+      "full_name": "idrl-lab/Adversarial-Attacks-on-Object-Detectors-Paperlist",
+      "html_url": "https://github.com/idrl-lab/Adversarial-Attacks-on-Object-Detectors-Paperlist",
+      "description": "A Paperlist of Adversarial Attack on Object Detection",
+      "default_branch": "main"
+    },
+    {
+      "full_name": "jiakaiwangCN/awesome-physical-adversarial-examples",
+      "html_url": "https://github.com/jiakaiwangCN/awesome-physical-adversarial-examples",
+      "description": null,
+      "default_branch": "main"
+    },
+    {
+      "full_name": "inspire-group/adv-patch-paper-list",
+      "html_url": "https://github.com/inspire-group/adv-patch-paper-list",
+      "description": "A paper list for localized adversarial patch research",
+      "default_branch": "main"
+    },
+    {
+      "full_name": "winterwindwang/Physical-Adversarial-Attacks-Survey",
+      "html_url": "https://github.com/winterwindwang/Physical-Adversarial-Attacks-Survey",
+      "description": null,
+      "default_branch": "main"
+    },
+    {
+      "full_name": "Lyon2020/MSP-Attacks",
+      "html_url": "https://github.com/Lyon2020/MSP-Attacks",
+      "description": "[NEUCOM] A comprehensive repository of research papers and resources on adversarial attacks targeting autonomous driving perception systems, focusing on single-sensor vulnerabilities and multi-sensor fusion exploitation.",
+      "default_branch": "main"
+    },
+    {
+      "full_name": "waseda-zzh/DAP",
+      "html_url": "https://github.com/waseda-zzh/DAP",
+      "description": null,
+      "default_branch": "main"
+    },
+    {
+      "full_name": "tang-agui/Paperlist_adv_attack_on_obj_detection",
+      "html_url": "https://github.com/tang-agui/Paperlist_adv_attack_on_obj_detection",
+      "description": "A Paperlist of Adversarial Attack on Object Detection",
+      "default_branch": "main"
+    },
+    {
+      "full_name": "tingsongpku/Adversarial-Attacks-on-Object-Detectors-Paperlist",
+      "html_url": "https://github.com/tingsongpku/Adversarial-Attacks-on-Object-Detectors-Paperlist",
+      "description": null,
+      "default_branch": "main"
+    },
+    {
+      "full_name": "zniihgnexy/image-camouflage-deception-literature",
+      "html_url": "https://github.com/zniihgnexy/image-camouflage-deception-literature",
+      "description": "图像隐真（camouflage/cloaking）与示假（deception/fabrication）技术文献集：177 篇 arXiv 论文，11 个主题分类，附一键下载脚本",
+      "default_branch": "main"
+    },
+    {
+      "full_name": "Arknightpzb/Survey-of-Physical-adversarial-attack",
+      "html_url": "https://github.com/Arknightpzb/Survey-of-Physical-adversarial-attack",
+      "description": "A Survey of Physical Adversarial Attack in Computer Vision",
+      "default_branch": "main"
+    },
+    {
+      "full_name": "52CV/CVPR-2024-Papers",
+      "html_url": "https://github.com/52CV/CVPR-2024-Papers",
+      "description": null,
+      "default_branch": "main"
+    },
+    {
+      "full_name": "JiaweiLian/Papers-of-adversarial-ML-in-CV",
+      "html_url": "https://github.com/JiaweiLian/Papers-of-adversarial-ML-in-CV",
+      "description": null,
+      "default_branch": "main"
+    },
+    {
+      "full_name": "sandeshshrestha45/Adversarial-Patch-and-Camouflage-Attacks-on-Aerial-Object-Detection",
+      "html_url": "https://github.com/sandeshshrestha45/Adversarial-Patch-and-Camouflage-Attacks-on-Aerial-Object-Detection",
+      "description": "Review Paper",
+      "default_branch": "main"
+    },
+    {
+      "full_name": "admiusa/2026symposium",
+      "html_url": "https://github.com/admiusa/2026symposium",
+      "description": "This repository contains the accepted papers and posters from the ADMI Symposium 2026, organized for easy browsing and access.",
+      "default_branch": "main"
+    },
+    {
+      "full_name": "Lee-JaeWon/2024-CVPR-Paper-List",
+      "html_url": "https://github.com/Lee-JaeWon/2024-CVPR-Paper-List",
+      "description": "2024 CVPR Accpted Paper List",
+      "default_branch": "main"
+    }
+  ]
+}

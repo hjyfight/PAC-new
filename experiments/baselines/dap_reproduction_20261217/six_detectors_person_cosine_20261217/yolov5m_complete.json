@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "source": "yolov5m",
+  "device": "cuda:5",
+  "run": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/six_detectors_person_cosine_20261217/runs/yolov5m",
+  "metrics": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/six_detectors_person_cosine_20261217/metrics/yolov5m",
+  "attack": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/six_detectors_person_cosine_20261217/attack/yolov5m"
+}

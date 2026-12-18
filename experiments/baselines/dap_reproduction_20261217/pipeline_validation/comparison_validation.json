@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "sample": "person_and_bike_095.png",
+  "regions": 2,
+  "equal_fields": [
+    "psnr_db",
+    "ssim",
+    "lpips",
+    "clean_tensor_sha256",
+    "attacked_tensor_sha256"
+  ],
+  "source": "existing screenshot control; no trained DAP result"
+}

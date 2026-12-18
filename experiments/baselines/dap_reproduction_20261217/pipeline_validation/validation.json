@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "smoke_only": true,
+  "images": 1,
+  "targets": 1,
+  "dataset_hashes_verified": 288,
+  "outside_patch_unchanged": true,
+  "elapsed_seconds": 1.4195946734398603
+}

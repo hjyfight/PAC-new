@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "variant": "person_max_mean_cosine_squared",
+  "report": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/reports/yolov2_person_max_mean_cosine_squared_e200_seed0.md",
+  "run": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/runs/yolov2_person_max_mean_cosine_squared_e200_seed0",
+  "metrics": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/metrics/yolov2_person_max_mean_cosine_squared_e200_seed0",
+  "attack": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/attack/yolov2_person_max_mean_cosine_squared_e200_seed0"
+}

@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "tag": "yolov2_seed0",
+      "passed": true,
+      "patch_sha256": "6e5d3a64abaafa08122de929acbc68aa93303b1a7d9fe5a48ebc99fd780e59c1",
+      "image_rows": 576,
+      "person_rows": 589,
+      "person_to_image_to_overall_verified": true
+    },
+    {
+      "tag": "yolov2_person_max_mean_cosine_squared_e200_seed0",
+      "passed": true,
+      "patch_sha256": "8e8a697b4f94a22b6246a1c0f5aa2fc2d6a38b1b4fb69e5f333260b0a17c0d2f",
+      "image_rows": 576,
+      "person_rows": 589,
+      "person_to_image_to_overall_verified": true
+    },
+    {
+      "tag": "yolov2_image_max_cosine_squared_e200_seed0",
+      "passed": true,
+      "patch_sha256": "99b070c8fb2c0ca0a0f4ec7db18fca2becf2e958a3e0575af704805c8334f191",
+      "image_rows": 576,
+      "person_rows": 589,
+      "person_to_image_to_overall_verified": true
+    },
+    {
+      "tag": "yolov2_image_max_pixel_mse_e200_seed0",
+      "passed": true,
+      "patch_sha256": "f38d5c0e0b291814aff2067f0d3b1a48049968a36c6bfddb85a27fcf42a5c988",
+      "image_rows": 576,
+      "person_rows": 589,
+      "person_to_image_to_overall_verified": true
+    }
+  ]
+}

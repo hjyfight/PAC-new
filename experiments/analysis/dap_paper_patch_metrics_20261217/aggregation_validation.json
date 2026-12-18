@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "paper_and_crops_sha256_verified": true,
+  "crop_pixels_exactly_match_page": true,
+  "patches": 2,
+  "images_per_patch": 288,
+  "targets_per_patch": 589,
+  "image_patch_pairs": 576,
+  "per_image_rows": 1152,
+  "per_person_rows": 1178,
+  "all_means_independently_verified": true,
+  "example_inputs_match_metrics": true
+}

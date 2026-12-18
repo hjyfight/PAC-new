@@ -1,0 +1,53 @@
+{
+  "url": "https://api.github.com/search/users?q=Amira+Guesmi&per_page=10",
+  "data": {
+    "total_count": 2,
+    "incomplete_results": false,
+    "items": [
+      {
+        "login": "AmiraGuesmi-mls",
+        "id": 71884562,
+        "node_id": "MDQ6VXNlcjcxODg0NTYy",
+        "avatar_url": "https://avatars.githubusercontent.com/u/71884562?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/AmiraGuesmi-mls",
+        "html_url": "https://github.com/AmiraGuesmi-mls",
+        "followers_url": "https://api.github.com/users/AmiraGuesmi-mls/followers",
+        "following_url": "https://api.github.com/users/AmiraGuesmi-mls/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AmiraGuesmi-mls/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/AmiraGuesmi-mls/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AmiraGuesmi-mls/subscriptions",
+        "organizations_url": "https://api.github.com/users/AmiraGuesmi-mls/orgs",
+        "repos_url": "https://api.github.com/users/AmiraGuesmi-mls/repos",
+        "events_url": "https://api.github.com/users/AmiraGuesmi-mls/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/AmiraGuesmi-mls/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false,
+        "score": 1.0
+      },
+      {
+        "login": "AmiraGuess",
+        "id": 37383262,
+        "node_id": "MDQ6VXNlcjM3MzgzMjYy",
+        "avatar_url": "https://avatars.githubusercontent.com/u/37383262?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/AmiraGuess",
+        "html_url": "https://github.com/AmiraGuess",
+        "followers_url": "https://api.github.com/users/AmiraGuess/followers",
+        "following_url": "https://api.github.com/users/AmiraGuess/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AmiraGuess/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/AmiraGuess/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AmiraGuess/subscriptions",
+        "organizations_url": "https://api.github.com/users/AmiraGuess/orgs",
+        "repos_url": "https://api.github.com/users/AmiraGuess/repos",
+        "events_url": "https://api.github.com/users/AmiraGuess/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/AmiraGuess/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false,
+        "score": 1.0
+      }
+    ]
+  }
+}

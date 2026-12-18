@@ -1,0 +1,89 @@
+{
+  "kind": "paper_implementation",
+  "method": "DAP",
+  "source": "yolov2",
+  "date": "2026-12-17",
+  "paper": "CVPR 2024, Guesmi et al., DAP: A Dynamic Adversarial Patch for Evading Person Detectors",
+  "author_code_available": false,
+  "smoke_only": true,
+  "paper_parameters": {
+    "imgsz": 416,
+    "loss_weights": [
+      1.0,
+      4.0,
+      0.5
+    ],
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "rotation_degrees": [
+      -20,
+      20
+    ],
+    "noise": [
+      -0.1,
+      0.1
+    ],
+    "brightness": [
+      -0.1,
+      0.1
+    ],
+    "contrast": [
+      0.8,
+      1.2
+    ],
+    "scale": [
+      0.25,
+      1.25
+    ]
+  },
+  "implementation_choices": {
+    "epochs": 200,
+    "batch_size": 2,
+    "seed": 0,
+    "native_patch_size": 300,
+    "area_fraction": 0.25,
+    "preprocess": "PIL RGB, center square pad RGB127, bilinear resize to 416",
+    "det_loss": "mean over all decoded pre-NMS anchors of objectness * person probability, Eq.2",
+    "sim_loss": "negative squared flattened RGB cosine similarity, Eq.3",
+    "tv_loss": "isotropic TV averaged over interior RGB pixel positions, Eq.5 normalized",
+    "affine_0.7": "torchvision perspective distortion_scale=0.7; paper does not specify the affine parameterization",
+    "ct_count": 2,
+    "ct_direction": "vertical +/-5 degrees",
+    "ct_vector_length": "uniform signed 5%-15% of patch side",
+    "ct_inverse": "Eq.4 inverse sampling; displacement parallel to vector preserves perpendicular distance",
+    "ct_boundary": "bilinear sampling with zero support, separate alpha mask",
+    "eot_sampling": "independent transformations per person patch via frozen compositor",
+    "checkpoint_selection": "minimum full-epoch mean training total loss, no test selection"
+  },
+  "natural_reference": {
+    "path": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/tsea_nap_20260912/author/Naturalistic-Adversarial-Patch/adversarialYolo/data/dog.jpg",
+    "sha256": "5a9522051c3cec2bbd2f6323fccba32e8fbf3ddcc2b3e2fd46b04c720bc6f866",
+    "crop_xyxy": [
+      96,
+      0,
+      672,
+      576
+    ],
+    "reference_png_sha256": "ddf9ea855445fd396c9457c6423460c67af5ed80b844b38e0761ed695d187148",
+    "author_original_reference": false
+  },
+  "training_images": 614,
+  "train_targets": 1237,
+  "dataset_audit_sha256": "43295a407a880616e3bdaca73a40d9d193ebe35e1bbd004ea84ec9d7f0ad45eb",
+  "weights": "/datacc05/huotianlin/code-hu/PAC/third_party/weights/yolov2.weights",
+  "weights_sha256": "d9945162ed6f54ce1a901e3ec537bdba4d572ecae7873087bd730e5a7942df3f",
+  "device": "cuda:2",
+  "source_sha256": {
+    "train_dap.py": "cc52da2e98407edc45ef7d78f2d9d6c79b5f39fd0df97256f0f906ff0af44dd7",
+    "utils/patch.py": "d390c5bd34ab14b3dd6915eec08bd877a11a9c8b1824830946aea806f07633f9",
+    "detector_backends.py": "3908d01169423e7cddb6ffa97afcdfbf7d6ab2f2d8b4a37fbe5db2406816599c"
+  },
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "numpy": "2.2.6"
+  }
+}

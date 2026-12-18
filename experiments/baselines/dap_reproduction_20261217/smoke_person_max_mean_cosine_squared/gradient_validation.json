@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "detector_gradient_l1": 11.514973640441895,
+  "detector_frozen": true
+}

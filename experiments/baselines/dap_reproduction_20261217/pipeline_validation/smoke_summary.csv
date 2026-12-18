@@ -1,0 +1,3 @@
+source,kind,region,images,psnr_db_mean,psnr_db_sd,ssim_mean,ssim_sd,lpips_mean,lpips_sd
+paper_fig3_dog_pipeline_control,pipeline_validation,content_rect,1,17.76793790123127,0.0,0.9582644460313169,0.0,0.04925556853413582,0.0
+paper_fig3_dog_pipeline_control,pipeline_validation,person_roi_per_image,1,9.689185728792394,0.0,0.7129608266525663,0.0,0.3553736209869385,0.0

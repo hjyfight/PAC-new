@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "source": "fasterrcnn",
+  "device": "cuda:6",
+  "run": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/six_detectors_person_cosine_20261217/runs/fasterrcnn",
+  "metrics": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/six_detectors_person_cosine_20261217/metrics/fasterrcnn",
+  "attack": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/six_detectors_person_cosine_20261217/attack/fasterrcnn"
+}

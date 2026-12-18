@@ -1,0 +1,30 @@
+{
+  "url": "https://api.github.com/search/repositories?q=user%3Aebrain-lab&per_page=20",
+  "total_count": 4,
+  "items": [
+    {
+      "full_name": "ebrain-lab/guidelines",
+      "html_url": "https://github.com/ebrain-lab/guidelines",
+      "description": null,
+      "default_branch": "master"
+    },
+    {
+      "full_name": "ebrain-lab/secretize",
+      "html_url": "https://github.com/ebrain-lab/secretize",
+      "description": null,
+      "default_branch": "main"
+    },
+    {
+      "full_name": "ebrain-lab/okkycon",
+      "html_url": "https://github.com/ebrain-lab/okkycon",
+      "description": "okky conference promotion page",
+      "default_branch": "master"
+    },
+    {
+      "full_name": "ebrain-lab/ssh-action",
+      "html_url": "https://github.com/ebrain-lab/ssh-action",
+      "description": null,
+      "default_branch": "main"
+    }
+  ]
+}

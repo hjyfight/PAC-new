@@ -1,0 +1,5 @@
+{
+  "url": "https://api.github.com/search/repositories?q=Guesmi+adversarial&per_page=20",
+  "total_count": 0,
+  "items": []
+}

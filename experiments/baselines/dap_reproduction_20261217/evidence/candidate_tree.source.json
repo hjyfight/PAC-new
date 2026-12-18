@@ -1,0 +1,29 @@
+{
+  "url": "https://api.github.com/repos/waseda-zzh/DAP/git/trees/main?recursive=1",
+  "status": "downloaded",
+  "tree": [
+    ".gitignore",
+    "LICENSE",
+    "README.md",
+    "env_adapter",
+    "env_adapter/__init__.py",
+    "env_adapter/dataset_carla.py",
+    "env_adapter/display_loss.py",
+    "env_adapter/model.py",
+    "env_adapter/paste.py",
+    "env_adapter/train.py",
+    "orb_proxy",
+    "orb_proxy/__init__.py",
+    "orb_proxy/orb_proxy_model.py",
+    "orb_proxy/patch_style_bgr.py",
+    "orb_proxy/train_orb_proxy_kitti.py",
+    "pattern_unet",
+    "pattern_unet/__init__.py",
+    "pattern_unet/dataset.py",
+    "pattern_unet/generator.py",
+    "pattern_unet/losses.py",
+    "pattern_unet/train.py",
+    "pattern_unet/train_pattern_unet.py",
+    "requirements.txt"
+  ]
+}

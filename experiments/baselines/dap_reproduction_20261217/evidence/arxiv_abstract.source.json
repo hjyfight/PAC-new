@@ -1,0 +1,8 @@
+{
+  "name": "arxiv_abstract",
+  "url": "https://arxiv.org/abs/2305.11618",
+  "http_status": 200,
+  "path": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/evidence/arxiv_abstract.html",
+  "bytes": 43925,
+  "sha256": "489c3f76852fbc7faa8e1eacbfd13bdd35c9952a062567335e9fee19acdc19fd"
+}

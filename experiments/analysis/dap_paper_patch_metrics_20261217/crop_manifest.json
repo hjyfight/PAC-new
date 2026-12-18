@@ -1,0 +1,43 @@
+{
+  "paper": "DAP: A Dynamic Adversarial Patch for Evading Person Detectors, CVPR 2024",
+  "paper_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Guesmi_DAP_A_Dynamic_Adversarial_Patch_for_Evading_Person_Detectors_CVPR_2024_paper.pdf",
+  "paper_sha256": "2523aa33dc28d10ccd75b81aa19805949d9317627630e87416a4c90c62a19756",
+  "pdf_page": 2,
+  "printed_page": 24596,
+  "figure": "3(a)",
+  "render_dpi": 300,
+  "page_png": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/analysis/dap_paper_patch_metrics_20261217/page2_300dpi.png",
+  "page_png_sha256": "8cc8fd6b757859f6cd248af66ab543db78db58318aa163d5ce97397dc3b3782e",
+  "crop_rule": "Both square DAP image panels; no captions/brackets; no color edits or pre-resize",
+  "training_source": "not identified by the figure caption",
+  "patches": {
+    "dap_dog": {
+      "path": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/analysis/dap_paper_patch_metrics_20261217/dap_dog.png",
+      "box_xyxy_on_page": [
+        258,
+        972,
+        388,
+        1102
+      ],
+      "size": [
+        130,
+        130
+      ],
+      "sha256": "7df4186cd8027aad57226ef68d78a799e1654a8b7640267d870f50e02a619991"
+    },
+    "dap_bicycle": {
+      "path": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/analysis/dap_paper_patch_metrics_20261217/dap_bicycle.png",
+      "box_xyxy_on_page": [
+        404,
+        972,
+        534,
+        1102
+      ],
+      "size": [
+        130,
+        130
+      ],
+      "sha256": "c5ff9593d4216cb3d65da0235751948cda160e82c0f9cc8b699346f36f931430"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "source": "yolov3",
+  "device": "cuda:4",
+  "started_after_card_available": true
+}

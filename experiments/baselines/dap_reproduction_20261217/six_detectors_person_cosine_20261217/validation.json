@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "detectors": [
+    {
+      "detector": "yolov2",
+      "passed": true,
+      "image_rows": 576,
+      "person_rows": 589,
+      "same_png_for_appearance_and_attack": true,
+      "aggregation_verified": true
+    },
+    {
+      "detector": "yolov3",
+      "passed": true,
+      "image_rows": 576,
+      "person_rows": 589,
+      "same_png_for_appearance_and_attack": true,
+      "aggregation_verified": true
+    },
+    {
+      "detector": "yolov4",
+      "passed": true,
+      "image_rows": 576,
+      "person_rows": 589,
+      "same_png_for_appearance_and_attack": true,
+      "aggregation_verified": true
+    },
+    {
+      "detector": "yolov5s",
+      "passed": true,
+      "image_rows": 576,
+      "person_rows": 589,
+      "same_png_for_appearance_and_attack": true,
+      "aggregation_verified": true
+    },
+    {
+      "detector": "yolov5m",
+      "passed": true,
+      "image_rows": 576,
+      "person_rows": 589,
+      "same_png_for_appearance_and_attack": true,
+      "aggregation_verified": true
+    },
+    {
+      "detector": "fasterrcnn",
+      "passed": true,
+      "image_rows": 576,
+      "person_rows": 589,
+      "same_png_for_appearance_and_attack": true,
+      "aggregation_verified": true
+    }
+  ]
+}

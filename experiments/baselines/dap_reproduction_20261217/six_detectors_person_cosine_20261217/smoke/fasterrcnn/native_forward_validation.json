@@ -1,0 +1,8 @@
+{
+  "applicable": true,
+  "passed": true,
+  "rpn_proposals_and_scores_match_native": true,
+  "roi_logits_match_native": true,
+  "person_class_index": 1,
+  "training_score": "RPN objectness sigmoid times pre-NMS ROI person softmax"
+}

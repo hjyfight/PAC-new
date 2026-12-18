@@ -1,0 +1,13 @@
+{
+  "reason": "AF_UNIX socket path too long before first training batch",
+  "terminated_task_pids": [
+    1067749,
+    1068100,
+    1068102,
+    1068104,
+    1068106
+  ],
+  "preserved_directory": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/runs/yolov2_seed0_failed_socket_init",
+  "preserved_log": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/training_socket_init.log",
+  "new_tmpdir_policy": "PAC-yolo/.tmp/dap_<8-char-output-hash>"
+}

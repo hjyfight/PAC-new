@@ -1,0 +1,2 @@
+source,kind,image,patch_sha256,clean_tensor_sha256,attacked_tensor_sha256,method,person_index,roi_xyxy,psnr_db,ssim,mse,lpips
+paper_fig3_dog_pipeline_control,pipeline_validation,person_and_bike_095.png,7df4186cd8027aad57226ef68d78a799e1654a8b7640267d870f50e02a619991,74be858108c72c035629b8feaf7e34a0d08386bebbf9e0e78efff6e286ddfda5,0978816d502a72ee399fd247dc997080086d29b69d8aca7484617ab379edfaa9,dap,0,"[178, 131, 315, 480]",9.689185728792394,0.7129608266525663,0.10741907965817357,0.3553736209869385

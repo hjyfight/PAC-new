@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "detector_gradient_l1": 9.721540451049805,
+  "rpn_objectness_gradient_l1": null,
+  "detector_frozen": true
+}

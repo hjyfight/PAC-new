@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-17",
+  "kind": "paper_implementation",
+  "provenance": {
+    "kind": "paper_implementation",
+    "source": "yolov5s",
+    "selection": "minimum mean full-epoch training total loss",
+    "patch_sha256": "c8eed5467ac909a252b4d8fd622161ddfd261264befa42f0a5263b4d596d7c8d",
+    "training_manifest": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/six_detectors_person_cosine_20261217/runs/yolov5s/manifest.json",
+    "training_manifest_sha256": "70dab511c8f814712d4e5f63d5044bf61e0289a1d414738e8ae0a8aee11a80d5",
+    "epochs": 200,
+    "variant": "person_max_mean_cosine_squared",
+    "det_loss": "person_max_mean",
+    "sim_loss": "cosine_squared"
+  },
+  "patch": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/dap_reproduction_20261217/six_detectors_person_cosine_20261217/runs/yolov5s/best.png",
+  "patch_sha256": "c8eed5467ac909a252b4d8fd622161ddfd261264befa42f0a5263b4d596d7c8d",
+  "native_size": [
+    300,
+    300
+  ],
+  "dataset_audit_sha256": "43295a407a880616e3bdaca73a40d9d193ebe35e1bbd004ea84ec9d7f0ad45eb",
+  "images": 288,
+  "targets": 589,
+  "smoke_only": false,
+  "imgsz": 640,
+  "preprocess": "PIL RGB -> center pad original size to square with RGB 127 -> PIL bilinear 640x640",
+  "patch_area_fraction": 0.25,
+  "placement": "center of each ground-truth person box, same integer rounding/clamping as selected PAC run",
+  "test_eot": false,
+  "reference": "same clean image",
+  "regions": [
+    "content_rect",
+    "person_roi_per_image"
+  ],
+  "patch_input": "RGB PNG /255, directly resized by frozen bilinear patch renderer",
+  "metric_input": "actual float32 RGB image pairs; PSNR/SSIM promoted to float64",
+  "ssim": {
+    "data_range": 1.0,
+    "channel_axis": -1,
+    "win_size": 11,
+    "gaussian_weights": true,
+    "sigma": 1.5,
+    "use_sample_covariance": false,
+    "K1": 0.01,
+    "K2": 0.03
+  },
+  "runtime_tmpdir": "/datacc05/huotianlin/code-hu/PAC-yolo/.tmp/dap_da07c085",
+  "aggregation": "person ROIs equally weighted within each image; images equally weighted",
+  "lpips": {
+    "package": "lpips==0.1.4",
+    "net": "alex",
+    "version": "0.1",
+    "backbone_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "learned_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+    "roi_resize": "224x224 bicubic, align_corners=False",
+    "input": "RGB mapped and clamped to [-1,1]",
+    "content_resize": "none",
+    "device": "cuda:4"
+  },
+  "code_sha256": {
+    "evaluate_patch.py": "fbf0bb4dca249b7e7ae916f707b520428e37cf4b9559edf8c9497aa7afb405fa",
+    "pixel_metrics.py": "1d37d2db512aa550ee20337fedf6801f00cc4bbe06fddcaa391f05753f88d571",
+    "utils/patch.py": "d390c5bd34ab14b3dd6915eec08bd877a11a9c8b1824830946aea806f07633f9",
+    "utils/dataloaders.py": "2fd3625df7153113a677718452205dc86db9bc9c928da9834aca9c498705268c"
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "torch": "2.5.1+cu124",
+    "scipy": "1.15.3",
+    "skimage": "0.24.0",
+    "pillow": "12.2.0"
+  }
+}

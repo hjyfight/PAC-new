@@ -1,0 +1,14 @@
+{
+  "status": "smoke_complete",
+  "total": -1.5812713503837585,
+  "det": 0.7322805225849152,
+  "sim": -0.6430723369121552,
+  "tv": 0.5174750983715057,
+  "epoch": 1,
+  "images": 4,
+  "elapsed_seconds": 0.7785403411835432,
+  "mean_rgb_ratio": 0.987267255783081,
+  "mse_to_reference": 0.12544097006320953,
+  "epochs_total": 200,
+  "best_total": -1.5812713503837585
+}
