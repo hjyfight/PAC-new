@@ -1,0 +1,2105 @@
+{
+  "inputs": {
+    "article/cas-sc-sample.tex": {
+      "sha256": "1dc88469ccd7aa1770945c963fc23f6fc71ba729676df8b7ca98b4731c941150",
+      "bytes": 118086
+    },
+    "experiments/baselines/tsea_nap_20260912/matrix_results.json": {
+      "sha256": "a21f9cd5bf63b14f12babef8195837ffbc9665e7ec251bf82805ca697b61dae7",
+      "bytes": 458187
+    },
+    "experiments/baselines/pnap_yolo_20261102/tables/comparison.csv": {
+      "sha256": "ae53eebd10b785ad43aa621e3e9497db88c723bec7e336128018ff56e9c11a6b",
+      "bytes": 15886
+    },
+    "experiments/baselines/pnap_yolo_20261102/tables/comparison_best_with_pnap.csv": {
+      "sha256": "747e6ca899a294c1a32a11f1354db9f6ec1af3698bd2eb4bc7fe5231403b7b3f",
+      "bytes": 796
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov2/advpatch/metrics.json": {
+      "sha256": "95d9a850bc5fb878c74a2a68899a6e2a92d34ea77c82eca3b11ab32a418c668a",
+      "bytes": 1274
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov3/advpatch/metrics.json": {
+      "sha256": "6f488e02f74c492fffaf4b0e9c827c8b50ac87c46ee01f688f4c8ef53b2de35f",
+      "bytes": 1296
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov4/advpatch/metrics.json": {
+      "sha256": "c094c95ff923a31d89dd134c3d8beaa96f854133b7a27924073a7ba49cd84958",
+      "bytes": 1297
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov5s/advpatch/metrics.json": {
+      "sha256": "3297ae83f4ba514e7a3a29da5f7f4397bd1271382573bda65f5cdd0c29a842d4",
+      "bytes": 1270
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov5m/advpatch/metrics.json": {
+      "sha256": "a650ced68b4ab0dfabe771b75fbcedce86b70071c77ca49350390988836d7443",
+      "bytes": 1246
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/fasterrcnn/advpatch/metrics.json": {
+      "sha256": "1572b5366097ddf59d0b6fcb9a98956f3c73869ad29a72dbbdd51f3b4f7460a4",
+      "bytes": 1288
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov2/advpatch/metrics.json": {
+      "sha256": "950f624d1a93517284c60c4e2a3ca9e0f37bb018c03f57ba36b86365d155ce73",
+      "bytes": 1279
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov3/advpatch/metrics.json": {
+      "sha256": "31b53e9547ca97552ee44d43e1a9e2d13a259c15544af2caba1a6c35818d918f",
+      "bytes": 1289
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov4/advpatch/metrics.json": {
+      "sha256": "6353aa5295c7f7ef07452234c99ce87468c6bbe247c19dae6dca2ed73325b126",
+      "bytes": 1299
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov5s/advpatch/metrics.json": {
+      "sha256": "621afd75d2a5999a29e829fbb78ac6ac729eac983367cf3731d18992796d1a12",
+      "bytes": 1267
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov5m/advpatch/metrics.json": {
+      "sha256": "74f0f663b377b09e16af53e748225cc7a629e5529c71e8652ef46eefbb97ea6c",
+      "bytes": 1246
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/fasterrcnn/advpatch/metrics.json": {
+      "sha256": "b75a10a413daaf4ace29edbc2491360799aa7b40e4c5880883b842973a7a63c8",
+      "bytes": 1289
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov2/advpatch/metrics.json": {
+      "sha256": "e186e3b0d7f6d719a824b60594508d3726da6ea73814007143b380182862a8a3",
+      "bytes": 1280
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov3/advpatch/metrics.json": {
+      "sha256": "4a276d5c1291640f8a6a633545d8b21a521984dd2a11c2a547818a1909ea6449",
+      "bytes": 1296
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov4/advpatch/metrics.json": {
+      "sha256": "b8d224d1a5bc0702a49feb813a673b7325731efb1d227936774ce174d4e4eded",
+      "bytes": 1293
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov5s/advpatch/metrics.json": {
+      "sha256": "d0406ec048e3bd118811d51b92d424161b92e2c308b301b1e357ce14ad38db87",
+      "bytes": 1270
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov5m/advpatch/metrics.json": {
+      "sha256": "429eca648f1226f099f0ceca897d003f7ea765c3c98eb9ee572ff5201c68b838",
+      "bytes": 1250
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/fasterrcnn/advpatch/metrics.json": {
+      "sha256": "665b2fed0657e0c307911a019d8365259c8cbe473870f370daaa541679b67171",
+      "bytes": 1290
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advpatch/metrics.json": {
+      "sha256": "61c2e6dfd5703fde3f1ba56ec618a784531b7cdfa715ced84d851564c3f7d4f6",
+      "bytes": 1273
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advpatch/metrics.json": {
+      "sha256": "a871de708c6a672004290b7fbe6139a50d06602e85240499ff3e477c63efd7d8",
+      "bytes": 1294
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advpatch/metrics.json": {
+      "sha256": "7fdbb81891ad78b6e768f0d0212a78545fe420e76a0ddd194c7cab9924780ab4",
+      "bytes": 1294
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advpatch/metrics.json": {
+      "sha256": "6311414ea9305364ca95b328db5cbe319b3d0ddc03f951119bfd4c6b91172700",
+      "bytes": 1258
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advpatch/metrics.json": {
+      "sha256": "bc4d8ff6dc01031cd23434cb5b126cba45e58381fcecc69dae6b52cfe0965e55",
+      "bytes": 1243
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advpatch/metrics.json": {
+      "sha256": "5c08c85115240251c422d561b91c8402ba822524f5fd609ea01b970b95d0dfbf",
+      "bytes": 1287
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov2/advpatch/metrics.json": {
+      "sha256": "328bc0fe8697a913527fd4b88ffd63705a4a000d51f7481d4380274e354cee76",
+      "bytes": 1280
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov3/advpatch/metrics.json": {
+      "sha256": "2d9cc14c471cabd92ddc6bb8482b1436f6d3dc60aefcea8e292427688824a9ed",
+      "bytes": 1294
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov4/advpatch/metrics.json": {
+      "sha256": "f2bc2adcfe7773aa4144f135effebcbb32ef37eff97772345c78771a78f942cb",
+      "bytes": 1304
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov5s/advpatch/metrics.json": {
+      "sha256": "623c0b4e44a6a4de20cb872394281a02fb64aec1207592d48949b67246a345e9",
+      "bytes": 1273
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov5m/advpatch/metrics.json": {
+      "sha256": "3c21e6a9dd50a5a1b662abcc64777e8ca46899879224d64e66f912ddcae5360a",
+      "bytes": 1246
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/fasterrcnn/advpatch/metrics.json": {
+      "sha256": "21e09b185160b8c2d164e96ecec0498931db3beecc28538620aba190b321ba14",
+      "bytes": 1294
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov2/advpatch/metrics.json": {
+      "sha256": "1e5fb2e9954d1a1706bee80d3d4ebc8728726194c8bf842f8a59fdef67290157",
+      "bytes": 1289
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov3/advpatch/metrics.json": {
+      "sha256": "300995f5f39fcda46aa4d589534e42eb1ec6934a0f7adc5347e267afe671d422",
+      "bytes": 1313
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov4/advpatch/metrics.json": {
+      "sha256": "7319d400b31044cef926528a7f79ab52e3b9a9f212de4117d7b756c6b9ec9d0c",
+      "bytes": 1315
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov5s/advpatch/metrics.json": {
+      "sha256": "89bc09cbb2a2a3e1a989d66832db4175e39908416cc9bd03b96ac07c3b69fdb9",
+      "bytes": 1284
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov5m/advpatch/metrics.json": {
+      "sha256": "bd719f81ce5894b8f3f495c037f9437d74d61c2c671cb626ef9896c4e2d3e55d",
+      "bytes": 1260
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/fasterrcnn/advpatch/metrics.json": {
+      "sha256": "2bba86cc98429b9dc6bfdd8b5e0726e9f6576daf71a5d6a3eb7ddbdc5af8b4b5",
+      "bytes": 1297
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov2/p1/metrics.json": {
+      "sha256": "9b480ca30fd6b77e8245fb4d5ee55ed6637e6a819a16a62152de019c5de733da",
+      "bytes": 1252
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov3/p1/metrics.json": {
+      "sha256": "20986953be73632db4c1ff5f890827f37c858442e0e7dedc35afafbc6b51cc80",
+      "bytes": 1275
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov4/p1/metrics.json": {
+      "sha256": "eaaf8bd8973b64ebf7bea08cad86dc0913320b4edc119ac829832cea1ed491a2",
+      "bytes": 1279
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov5s/p1/metrics.json": {
+      "sha256": "bb4d2c51b4b31847092408683cec98755b337e1c5bcc25ca36d61cc164e36060",
+      "bytes": 1248
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov5m/p1/metrics.json": {
+      "sha256": "4f5a86d0f5f253048ce471cd1a99638fd84c177475bc5e7e90253cbed2768746",
+      "bytes": 1229
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/fasterrcnn/p1/metrics.json": {
+      "sha256": "03aa3e3a6b3efe62309fc647000c50599e04516947618ea82d0147c190cb17fc",
+      "bytes": 1269
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov2/p1/metrics.json": {
+      "sha256": "bc99d377a8861ada2615352b613bdc59d5a451822ceb9041e306e899842ab1a4",
+      "bytes": 1259
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov3/p1/metrics.json": {
+      "sha256": "d25afbe800392b8488342f29ae2d34a04a1d03924b1b1c29062ccb8d6b2e342a",
+      "bytes": 1269
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov4/p1/metrics.json": {
+      "sha256": "9bd6cf9a8fc09218941d3b554010d452dfdb67635402ffb699c5e9d337b211c0",
+      "bytes": 1278
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov5s/p1/metrics.json": {
+      "sha256": "f3a0eb6cf2a0f2d387bee7353dfa4f1a39dccd0fd991f74e53601dbf76b42317",
+      "bytes": 1249
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov5m/p1/metrics.json": {
+      "sha256": "824f8ad6842f8685a57b9bd1694ee758d51be0b622f7efdab7aef06b9a2a2902",
+      "bytes": 1229
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/fasterrcnn/p1/metrics.json": {
+      "sha256": "cdc6dc2fd159f308b20cb7cfe5281614197313951a08d97d58e52a48e126585a",
+      "bytes": 1270
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov2/p1/metrics.json": {
+      "sha256": "065f582be36d51c096fa8e6dcf3acbb6df41d66c199a70308c09441c7608642f",
+      "bytes": 1259
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov3/p1/metrics.json": {
+      "sha256": "e41bd3a48ba2e979d61a4da15c911fa4722e4b7ad3297f8ea388c61084a36573",
+      "bytes": 1279
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov4/p1/metrics.json": {
+      "sha256": "c8b69a8a93064e19962c430645160f43bc68670e29787072392750127f5407f6",
+      "bytes": 1270
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov5s/p1/metrics.json": {
+      "sha256": "2ff73d871f84302786274f3e187020dd541138ba22aa6eba32a4ec4127cee901",
+      "bytes": 1253
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov5m/p1/metrics.json": {
+      "sha256": "5e0a18350b0e2fba34ffc15ed4e4114c96323031c3d2126d249728347844706b",
+      "bytes": 1227
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/fasterrcnn/p1/metrics.json": {
+      "sha256": "d8531c09769bb16c35efae7cc7ce84e040be9be05a737343e09be41d00d3a04b",
+      "bytes": 1271
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/p1/metrics.json": {
+      "sha256": "177f33e5fdb04d98afc5a0a02899bd93b98a4d6723c320fe88126506d84b5b44",
+      "bytes": 1259
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/p1/metrics.json": {
+      "sha256": "1461ae991fbf8dc12d9e7f6f5956c71a9d85d2db941aa2c688d4a20eadbf1c1b",
+      "bytes": 1279
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/p1/metrics.json": {
+      "sha256": "759d2a0bbd1c38718fcf1b154181c8c944a33e5202d738a8d7f1447410ce4889",
+      "bytes": 1281
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/p1/metrics.json": {
+      "sha256": "59a793a6d1c8d76adbd3de1c2a050f75e8982fbaba3f8714e3313eef805c7c42",
+      "bytes": 1239
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/p1/metrics.json": {
+      "sha256": "e100479aabf8e547fa1265aff140ea1a411734da0626a9e5455c707d56345dc8",
+      "bytes": 1229
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/p1/metrics.json": {
+      "sha256": "d556f04f21585a46ab3d5d81293ca1286992eac277ad5107c3b8fe0ba6ee11cd",
+      "bytes": 1272
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov2/p1/metrics.json": {
+      "sha256": "94090789aa42bfca59dc69e661e16b002ca626221408f8beabce4a86467f3667",
+      "bytes": 1262
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov3/p1/metrics.json": {
+      "sha256": "e5e4ca2caad68be917c63fef9afa77e45f64f43e95eff461faa367a6e4bac289",
+      "bytes": 1263
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov4/p1/metrics.json": {
+      "sha256": "9a808e05563387c58b7e771b6cead56da78e6b3230b47d7a073ab0a06815e9aa",
+      "bytes": 1284
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov5s/p1/metrics.json": {
+      "sha256": "0d27cee1f8d5351bbf0f8341cd8f63db58397930f996be6231f01e83750f13bc",
+      "bytes": 1255
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov5m/p1/metrics.json": {
+      "sha256": "90dcdfe19ce5452a5d93c66e503b34ed80e6fab0060d032acf9a6f3b974e5c98",
+      "bytes": 1226
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/fasterrcnn/p1/metrics.json": {
+      "sha256": "8f63da25889a4df94ecc4b448e135e10f3f9b1dd497a837e482829a66f6ec01a",
+      "bytes": 1274
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov2/p1/metrics.json": {
+      "sha256": "4d5aa7f70e1ee1ab5ba6afa4b97ed01d1165b0e7b5004259a1d0854b1cb67152",
+      "bytes": 1269
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov3/p1/metrics.json": {
+      "sha256": "0a587d8fcaf86645d330061872630f03c8918b03fd73c01eaccb81e24b3b8014",
+      "bytes": 1292
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov4/p1/metrics.json": {
+      "sha256": "1a7f66bdc7d0e0e308700616bdfae5a4e21bb3da4cedd0d3fff8ee1aab8b0ff0",
+      "bytes": 1294
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov5s/p1/metrics.json": {
+      "sha256": "8b77631b870328d7a41a798a3bb5207c1d3169c488631ee507bffc164b0b6257",
+      "bytes": 1265
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov5m/p1/metrics.json": {
+      "sha256": "5ede39de939e91125a77b557cb88cbd29dd17760975523acad326bfcadd42758",
+      "bytes": 1244
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/fasterrcnn/p1/metrics.json": {
+      "sha256": "95ed253f8c2493130034b55c51239feb7c2859f03157104153e8420d7ce57bd0",
+      "bytes": 1277
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov2/p2/metrics.json": {
+      "sha256": "cf0c04b4d3c9a90179969092ef5c6e4da61a7943f085fef2e82bd77086982243",
+      "bytes": 1251
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov3/p2/metrics.json": {
+      "sha256": "31b82a9f81748dc1455abb0e77946fc0ddc0c029605b17e6ec00ffc0bce33509",
+      "bytes": 1276
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov4/p2/metrics.json": {
+      "sha256": "3584e3f306654ba8b83863b932e7ecb1831963f0d4b1b3b585acdb5ef862fe3f",
+      "bytes": 1280
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov5s/p2/metrics.json": {
+      "sha256": "b66940fafc36f3407f52dc8e6d2c7e458cb28e28e492431bcf3d27723cfcc80f",
+      "bytes": 1249
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/yolov5m/p2/metrics.json": {
+      "sha256": "6b68a4acea29fc5ec3cbd94d8bf7d4d6fad4f34fe88aebd33d981ed463880448",
+      "bytes": 1230
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/eval/fasterrcnn/p2/metrics.json": {
+      "sha256": "db1b2ad00d7ca21481286cfc3af690960caf35faa297c1e793555d72cedd0a29",
+      "bytes": 1267
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov2/p2/metrics.json": {
+      "sha256": "43e04db8308dca3e29e46a657efe28a78626622fca0d45350fd891e6ccb464a7",
+      "bytes": 1257
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov3/p2/metrics.json": {
+      "sha256": "a9fcfcc4651b3374fcf93af8e46743bdac793f098cbda609f9445f7ae2fdf894",
+      "bytes": 1268
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov4/p2/metrics.json": {
+      "sha256": "b1f5332d829af271e985f4a45b3663d5d843ead40f347d81474f79fff6053374",
+      "bytes": 1281
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov5s/p2/metrics.json": {
+      "sha256": "5160e02b9c3c105bcb1fed8d4c00705acee7a1e041fcbcc8fb51299cc2a5c2e4",
+      "bytes": 1250
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/yolov5m/p2/metrics.json": {
+      "sha256": "543ac55e6ddcb44446f38cede6d6e634c11b10885842e22eb35e06223c22ad91",
+      "bytes": 1227
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/eval/fasterrcnn/p2/metrics.json": {
+      "sha256": "e6c50f76c0ef7ec4cb688db8c8a6ad987f5c4eddf4153e6def4eca72cb110fcd",
+      "bytes": 1270
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov2/p2/metrics.json": {
+      "sha256": "1b291bb71eda88c9ea65e9684caf773ccd002525e84ffe10c9c3789975fffb79",
+      "bytes": 1261
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov3/p2/metrics.json": {
+      "sha256": "74f0f37daca18e26f57856e4283275ae22a31f981120688bc7027141d69ec023",
+      "bytes": 1279
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov4/p2/metrics.json": {
+      "sha256": "3259ebbf8878935a44c0a5b1535f2ad544dc778517d86c52919d6f573549ce1a",
+      "bytes": 1271
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov5s/p2/metrics.json": {
+      "sha256": "129a7ad70f6d7a8b62dc551f5b72e6df1d35baef278b6b984696e6f93fcf6bac",
+      "bytes": 1253
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/yolov5m/p2/metrics.json": {
+      "sha256": "b2d435df17eaf238fdf8298cf3a75624bdaea3d87ffe2c0c9ca80f66e12af030",
+      "bytes": 1230
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/eval/fasterrcnn/p2/metrics.json": {
+      "sha256": "4b5caf257f547579f84a2ea9164f5a2e5e198147bf5aecb2ba3b03a787e72a79",
+      "bytes": 1269
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/p2/metrics.json": {
+      "sha256": "581f9b138539e4df9091debeee0677a5e7a2e72b7edf47efc17bbb84b58d1aec",
+      "bytes": 1260
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/p2/metrics.json": {
+      "sha256": "53eacb5f5116a3017f360bf7c29df70b9dc39516e0fbd181fb847f09476ba2f3",
+      "bytes": 1278
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/p2/metrics.json": {
+      "sha256": "c9c5a05be7f64b1c3bc0b7f73164a2b0304fbd12b0ad464150b3dd60ca145e65",
+      "bytes": 1280
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/p2/metrics.json": {
+      "sha256": "6f3c3ccbe2408574943950785b1aafac04b529d4bb8eb990a184e430337f0f6a",
+      "bytes": 1241
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/p2/metrics.json": {
+      "sha256": "613b4c9756bad5039d7834bfbdd32b4e3014c5266e8872518cd62f09a6c481ec",
+      "bytes": 1229
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/p2/metrics.json": {
+      "sha256": "e5047a594d4c8a384413ec9690030fc6f22f2d8559ccda80ccad70720d230857",
+      "bytes": 1273
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov2/p2/metrics.json": {
+      "sha256": "98f42dad1747d53c6290ea5e8de09a0138f592a1aefdaf3254c9157c3c4206c4",
+      "bytes": 1262
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov3/p2/metrics.json": {
+      "sha256": "880734a33c65826bacb3aa37fe25b45a9d4e207e1e4941c6daf3097f0d4aaf1e",
+      "bytes": 1280
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov4/p2/metrics.json": {
+      "sha256": "1e7ce0b5f2a258020576689720b10415b5995a4a34b314c0fe3bd662b3420d30",
+      "bytes": 1282
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov5s/p2/metrics.json": {
+      "sha256": "b1f4ef630e58ab6ca31761f3b494d30f6971511aca3f50448b5b6a68cdf9e836",
+      "bytes": 1254
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/yolov5m/p2/metrics.json": {
+      "sha256": "23a6439e437a1c55f7512ad60b3839faf044c9d03a56c3991c17305c7d4a491a",
+      "bytes": 1224
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/eval/fasterrcnn/p2/metrics.json": {
+      "sha256": "19c3d2ba523b2e7b44f3bfec5c26fc44442fe04244f8c5aca591f3147ea2dee0",
+      "bytes": 1274
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov2/p2/metrics.json": {
+      "sha256": "d43e93eb748cac44a6457a590a20d2a6c797163e58304ef2644a52f0896dc4a3",
+      "bytes": 1273
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov3/p2/metrics.json": {
+      "sha256": "a0015fe5783424fc89317ceacfbd2afd705949eb74a7addb33b7772e8c3571eb",
+      "bytes": 1292
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov4/p2/metrics.json": {
+      "sha256": "aeda16b6d9e92b193880adcbccd2eaac3b48a426cc6843c7c568f70c54961acf",
+      "bytes": 1294
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov5s/p2/metrics.json": {
+      "sha256": "87ed277d5a2738501d2b4fb48f4f6c4644217d057df4e59a8de9c1ff9293f6d8",
+      "bytes": 1263
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/yolov5m/p2/metrics.json": {
+      "sha256": "f63b08fe6a978ee66cb4c8e7f05ceeba558090709b12f9808e9db996a5e59876",
+      "bytes": 1240
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/eval/fasterrcnn/p2/metrics.json": {
+      "sha256": "18b1dd0526c648868fd118fc0ba2af7d14a01a4289a38a9f8fbc991d9af3dbf5",
+      "bytes": 1274
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov2/eval/yolov2/cap/metrics.json": {
+      "sha256": "79ad0062d58680c07a123e1d637e863646e01c416605c4060ace1fd5cb69683c",
+      "bytes": 1312
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov2/eval/yolov3/cap/metrics.json": {
+      "sha256": "41195223fb04e008cf7e602af2f2a61e9fba62519fac002706a97340dad551d0",
+      "bytes": 1337
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov2/eval/yolov4/cap/metrics.json": {
+      "sha256": "38c3ff77aa8b8359af12d3ffeaf194eb86f14498a07d14cab1a19f9dfa6e13f8",
+      "bytes": 1340
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov2/eval/yolov5s/cap/metrics.json": {
+      "sha256": "37825a4a65eb58c437e1695f8133a5c045cf388d21e6f76d24c24dd426f690e7",
+      "bytes": 1312
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov2/eval/yolov5m/cap/metrics.json": {
+      "sha256": "039f5dd047375ea5919144eb20179fc08c85da2c5d89af104cf81ba91a1361cb",
+      "bytes": 1287
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov2/eval/fasterrcnn/cap/metrics.json": {
+      "sha256": "005b91e33424f5d125b5403844c4866f79578a33ac841bada046093c8acc2831",
+      "bytes": 1331
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov3/eval/yolov2/cap/metrics.json": {
+      "sha256": "55a85fa2cd1fcb11ffae9c828f06bf6c8663a02d2e4c28b6b9e735191e6cd620",
+      "bytes": 1315
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov3/eval/yolov3/cap/metrics.json": {
+      "sha256": "21074a51319e18554370c3bcb0065cb3e980bca8c40f8a8844be60e875ce20a3",
+      "bytes": 1325
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov3/eval/yolov4/cap/metrics.json": {
+      "sha256": "b6c3c7c9207e5c9530d73ac457e2cb50ccb23bb2a74e3bdb07ab15f4c80d6c6c",
+      "bytes": 1336
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov3/eval/yolov5s/cap/metrics.json": {
+      "sha256": "ff2fb52a4c1a92b253cdebb00c5e5cc6b893289b7b7bd264096e2f8cd0aba65b",
+      "bytes": 1306
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov3/eval/yolov5m/cap/metrics.json": {
+      "sha256": "5b2a4fae2575b0c4c4bcf2e91f261de28531be78849f52a4fd47929280143449",
+      "bytes": 1285
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov3/eval/fasterrcnn/cap/metrics.json": {
+      "sha256": "99c61e03b38ce24c66847d2abc5b250f92d140dd06ee13be40f1cd82cea6aa1c",
+      "bytes": 1328
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov4/eval/yolov2/cap/metrics.json": {
+      "sha256": "19917261cd16ec585b6a731c814d620d9f1c54f60dd8692b0930a986a199f3e4",
+      "bytes": 1320
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov4/eval/yolov3/cap/metrics.json": {
+      "sha256": "7f4901858f04470a85b2cd8e2ebd363e9626e6d55ef63a7e457314efa9ed486b",
+      "bytes": 1335
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov4/eval/yolov4/cap/metrics.json": {
+      "sha256": "68b3eee768ae4996a4f157e589fde96266a73f598351adc07e7677bb1d4111cb",
+      "bytes": 1329
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov4/eval/yolov5s/cap/metrics.json": {
+      "sha256": "fc768005917dee9480bb3ff11ccebc8a517c7c287e2a6f5bbb53761f7b4f7753",
+      "bytes": 1309
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov4/eval/yolov5m/cap/metrics.json": {
+      "sha256": "fdb8ae26747349708ae5de37e3c56725dc55760cd670d6a6ef8606e5f2daf91f",
+      "bytes": 1290
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov4/eval/fasterrcnn/cap/metrics.json": {
+      "sha256": "065054c1d838166b58fe4277e4d73efe3a49124145fcbb967c69b778ea83de7a",
+      "bytes": 1329
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5s/eval/yolov2/cap/metrics.json": {
+      "sha256": "b636440194ba149d272d19906facfece4e9a61f73069fc9702c44850654810db",
+      "bytes": 1319
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5s/eval/yolov3/cap/metrics.json": {
+      "sha256": "07659f4bd64ab23ad9d9e367a2ee95aa3d63afc0b3b334d6edaea77d5091aafc",
+      "bytes": 1339
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5s/eval/yolov4/cap/metrics.json": {
+      "sha256": "e088bf070321db757a59202fbc1b0f11160fa4feb291462d26b131888559e963",
+      "bytes": 1339
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5s/eval/yolov5s/cap/metrics.json": {
+      "sha256": "16f4b74fe737349a3789d92482b9f58f306acd1c1f66391ed380d417f670d8aa",
+      "bytes": 1302
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5s/eval/yolov5m/cap/metrics.json": {
+      "sha256": "bb5daab3f6c311dae52e36503849a474844d3ad3c8aa776d9a4f51a5a17ed160",
+      "bytes": 1288
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5s/eval/fasterrcnn/cap/metrics.json": {
+      "sha256": "44ce87a0a216df70b269177644767ff2e7ec933bd0daf9c5e13bb0bb325f7be5",
+      "bytes": 1332
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5m/eval/yolov2/cap/metrics.json": {
+      "sha256": "878bd3983ec282c2b04ca1d164e4ba302051016eb32f593b04373a7924a5eb35",
+      "bytes": 1320
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5m/eval/yolov3/cap/metrics.json": {
+      "sha256": "2b4c5e3bb465005385c41944df72609633dccc6de9e771c57a34145e38a811ea",
+      "bytes": 1340
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5m/eval/yolov4/cap/metrics.json": {
+      "sha256": "d932dd9d3ca741b96f3c894f09a891a2fa491310f52051200479a4136579c0d2",
+      "bytes": 1341
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5m/eval/yolov5s/cap/metrics.json": {
+      "sha256": "b9a6163881109c0cefcbf15997b5ab28a37efe1093648422d616f5c6c7d66e75",
+      "bytes": 1315
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5m/eval/yolov5m/cap/metrics.json": {
+      "sha256": "a6a613564918d76bf8deb348ecd8b097b3df224d3e41d6d49875642cc13a3117",
+      "bytes": 1283
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/yolov5m/eval/fasterrcnn/cap/metrics.json": {
+      "sha256": "13e99ae8b46f2a479b83f7d92dad7bf446c4f754710f499a5c584e584c53e743",
+      "bytes": 1333
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/fasterrcnn/eval/yolov2/cap/metrics.json": {
+      "sha256": "0aaa66d3b8e5867cb945cd0554127053547dc123bcc4d0e9a7edcf725bb5ff2e",
+      "bytes": 1326
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/fasterrcnn/eval/yolov3/cap/metrics.json": {
+      "sha256": "a9bf024094a21184feb479da65bf38befe263d83f4e3dd909ec204ef5d569836",
+      "bytes": 1348
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/fasterrcnn/eval/yolov4/cap/metrics.json": {
+      "sha256": "bf3a10557f4bf1abc74154849be33094d4f7caa2aa7b42e8993c77749f44fd0a",
+      "bytes": 1351
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/fasterrcnn/eval/yolov5s/cap/metrics.json": {
+      "sha256": "4976c7af5ce08b74bed76d3a32a86e993d521e0ee3bd3d9b5d0117b6420b777c",
+      "bytes": 1317
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/fasterrcnn/eval/yolov5m/cap/metrics.json": {
+      "sha256": "584c722028582f9cc71ffbf3b28d7dfb288b1f7ae5b45db1bf6533c470bfa4b4",
+      "bytes": 1301
+    },
+    "experiments/baselines/yolov5-cap-rfatex-20260909/runs/cap_rfatex_whitebox_20260909/sources/cap/fasterrcnn/eval/fasterrcnn/cap/metrics.json": {
+      "sha256": "c85b4475520c45c478b81d363d82323b568d1ad14668d9723a9de3dd620d3d3d",
+      "bytes": 1333
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc1_yolov2/metrics.json": {
+      "sha256": "ba3056481a5dfae11321a428aeac0ce116086b0f7b404cc338687ba528ac62f1",
+      "bytes": 1275
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc1_yolov2/metrics.json": {
+      "sha256": "3f2c0551355ae21664157e314502d461b44a14e7eae1faa76264e4222835cb1f",
+      "bytes": 1303
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc1_yolov2/metrics.json": {
+      "sha256": "cf81db0f56c4a4c5078cd31b47d5a91c2c43627a8fdd7ad571c36c5ecdd429c6",
+      "bytes": 1306
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc1_yolov2/metrics.json": {
+      "sha256": "0ed1aaeede06c2cd2bfce9e72ff6e5810f867b50ae0133063b7a7717d9765aee",
+      "bytes": 1273
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc1_yolov2/metrics.json": {
+      "sha256": "6cccb09bfa78d0b7b225160616c5b8191a31480825e0291224674437dc17ba67",
+      "bytes": 1253
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc1_yolov2/metrics.json": {
+      "sha256": "c1be31f3180593e01e46a16361bdf07fb7ca2449104e360d3d3c5d8bda660627",
+      "bytes": 1295
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc1_yolov3/metrics.json": {
+      "sha256": "0be8f3f2f4fe0d87e77fda83b4dec1744967846fdfb24fa3d8f3e63b32081c4e",
+      "bytes": 1278
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc1_yolov3/metrics.json": {
+      "sha256": "221e3fdd6e1e76090eb442ffbe98caa360e2798963588c70719127b330e81d55",
+      "bytes": 1293
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc1_yolov3/metrics.json": {
+      "sha256": "5cabf85174464adaacb83307878ee30312b11a1af5ed4740f3c9a23afdf4ce87",
+      "bytes": 1304
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc1_yolov3/metrics.json": {
+      "sha256": "ba3b57373ca2c37ea8d53dc97d84acfdfab17e5f00997549a219a047d1fb38d1",
+      "bytes": 1270
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc1_yolov3/metrics.json": {
+      "sha256": "48b4cf2cd05382a6c21316f5ed0d47826026192af25119057313613c0ad0ccbd",
+      "bytes": 1251
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc1_yolov3/metrics.json": {
+      "sha256": "a44b665555307137426c39db15f0b7c963005a6287012276cb1ed2c1cc7f42ba",
+      "bytes": 1292
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc1_yolov4/metrics.json": {
+      "sha256": "f2928ffd60c695849235c004661d205ac4fe20e6ccd4f9a23b815bd802a94622",
+      "bytes": 1284
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc1_yolov4/metrics.json": {
+      "sha256": "015d799896c01bea362c99a4e06d923f64e187f2f22a68da01c5cac501ec3c7e",
+      "bytes": 1302
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc1_yolov4/metrics.json": {
+      "sha256": "a037ef676a81c2652e4caca4d252310658e3ef3fb38cff947a0178ae6e2fc432",
+      "bytes": 1297
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc1_yolov4/metrics.json": {
+      "sha256": "1d8c8c3dc9f63ea0647884c2d8feebdda2dbbebd4e728ba754dbc0cc31a97684",
+      "bytes": 1273
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc1_yolov4/metrics.json": {
+      "sha256": "68a9219a9606509229f5412c17cfeccb1c1bf1d174a9302bab1e36ecb6537db2",
+      "bytes": 1253
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc1_yolov4/metrics.json": {
+      "sha256": "a4a7d19e303aa43295027b23a3d81ceef958f21b42f7d0a939347aa5d9d8542f",
+      "bytes": 1295
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc1_yolov5s/metrics.json": {
+      "sha256": "1a8c3b7e586d01a9e98bc3d67901b6aab4fe891086763895baf37ed787101580",
+      "bytes": 1285
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc1_yolov5s/metrics.json": {
+      "sha256": "145152c57d9c478c408102921a4545a029e1e6b585bb50b8998cbc263f2cdfbf",
+      "bytes": 1304
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc1_yolov5s/metrics.json": {
+      "sha256": "698909e644bf313daafea6ffa8b11d189245757fd7b91180b879ec64d2c33d34",
+      "bytes": 1305
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc1_yolov5s/metrics.json": {
+      "sha256": "161218ac111e7b53c168a2a2eb445d43250830a5aa443d14deaa12410b88712c",
+      "bytes": 1266
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc1_yolov5s/metrics.json": {
+      "sha256": "1868fcb29927d772d999df5dee7a9fc973b619c2394bd06dc99d3b7cbe25c667",
+      "bytes": 1255
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc1_yolov5s/metrics.json": {
+      "sha256": "72ca1d05a31b2eba847ec807935948422b7133cd79a657bd614934fd5df2c0b0",
+      "bytes": 1297
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc1_yolov5m/metrics.json": {
+      "sha256": "454a02754f169630d5f50d24384027e96e334416bde078652563563e47fdc020",
+      "bytes": 1286
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc1_yolov5m/metrics.json": {
+      "sha256": "33de2499651c0eb6b3bdb33e390efa4f74df105e0c3a4c55a7092aaacc3f93af",
+      "bytes": 1308
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc1_yolov5m/metrics.json": {
+      "sha256": "390e50707c617b168da956997b2e2519cf73e10d5d8de0fac44c2bcc61f06124",
+      "bytes": 1310
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc1_yolov5m/metrics.json": {
+      "sha256": "42128177de840cb8080591b1834d5159e90114d9af29c1669d26e1b7a6b843ef",
+      "bytes": 1276
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc1_yolov5m/metrics.json": {
+      "sha256": "935b6c07b530febbed5064605562bda63b1e33ad7153919e46c3a85ad54135e9",
+      "bytes": 1249
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc1_yolov5m/metrics.json": {
+      "sha256": "46bd5a97696756a928a6f241cf9c28c8e29a0f9a2356ec1d165fafd55428a498",
+      "bytes": 1298
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc1_fasterrcnn/metrics.json": {
+      "sha256": "fc6d144ac862cbf91e3b4013f037875c8930e47f797d38b5eaa7ce471492542a",
+      "bytes": 1296
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc1_fasterrcnn/metrics.json": {
+      "sha256": "aac6211b9362c333b5d98ec21050d8fd39900f60adf673a71882e5f3de8f07df",
+      "bytes": 1316
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc1_fasterrcnn/metrics.json": {
+      "sha256": "256325e6466250c88655bfb0e20c0269e1e3ffcd9fb97f82f7560b05f78815e9",
+      "bytes": 1321
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc1_fasterrcnn/metrics.json": {
+      "sha256": "f557d601b315d62fcc79b5f6f17105ed8a39aca059317738672798ff737b133b",
+      "bytes": 1285
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc1_fasterrcnn/metrics.json": {
+      "sha256": "1f2980f094a6a61f187af8792e57e4a7c9497c6454e72804f3a07b65d6ddf148",
+      "bytes": 1268
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc1_fasterrcnn/metrics.json": {
+      "sha256": "db2a95bf25ba74ba3883518d028b31591ffede4d803eb6d65444330f8a949a20",
+      "bytes": 1299
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc2_yolov2/metrics.json": {
+      "sha256": "a537acb0565f1e649ead9298f8bbfef5aaa47d05d0943a6f919d23bbb0f41c74",
+      "bytes": 1274
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc2_yolov2/metrics.json": {
+      "sha256": "83f71f3e0ddf00e2063e98be7ff0361d8e681dec26a2abf13bb90379e3d82c9e",
+      "bytes": 1304
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc2_yolov2/metrics.json": {
+      "sha256": "3dc918397dfb1eb005aa384e59620b5ba75bd41049e14ec384016fe9323d7b54",
+      "bytes": 1306
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc2_yolov2/metrics.json": {
+      "sha256": "f69be977e1751ccb0ad05bccf5140bd05e219db067dee5304a7a3b657a29f644",
+      "bytes": 1273
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc2_yolov2/metrics.json": {
+      "sha256": "8754f97756cc17a79df3eb6a77a21b2216a5587cf50f3cdfa872b9ffb3b83517",
+      "bytes": 1253
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc2_yolov2/metrics.json": {
+      "sha256": "1945f73e1e39e184d0c1fc77854ab42a6874a46f760ed3ce859ad850b9c093f5",
+      "bytes": 1296
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc2_yolov3/metrics.json": {
+      "sha256": "47f7470a50d2622ab8a04dc7044d25f39e96bf73cd0c19612087ef9a63f89003",
+      "bytes": 1281
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc2_yolov3/metrics.json": {
+      "sha256": "217a08d9faef468af94a20c46474b58e7fae521ef0713510bf536f7d57c32542",
+      "bytes": 1293
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc2_yolov3/metrics.json": {
+      "sha256": "f32be0c72cf709a58ad05557fc9af36ff28db35966e8c789e98057aea21a12c9",
+      "bytes": 1303
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc2_yolov3/metrics.json": {
+      "sha256": "7508940a8c5a4e731ae586c2ebb62f6a6f2be151c36e6b43b9b5812ee44c8827",
+      "bytes": 1272
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc2_yolov3/metrics.json": {
+      "sha256": "8a2b8772b6a103249f9761f2c728e238a0dda930c31b4f2b51d25e90386d43b7",
+      "bytes": 1250
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc2_yolov3/metrics.json": {
+      "sha256": "f816fb3a2f4a2c6e3776cc16f006ded3a2c8814131c7edd67007cefa7a5356f3",
+      "bytes": 1293
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc2_yolov4/metrics.json": {
+      "sha256": "7a20d3d7a1bd637deab4be0ef4b78bb63ad4c940f78f76e181a204972ec985ff",
+      "bytes": 1282
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc2_yolov4/metrics.json": {
+      "sha256": "f0b77873df19790fd32a34e54f625d9aa658158696e611887a0aef42a3088876",
+      "bytes": 1301
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc2_yolov4/metrics.json": {
+      "sha256": "7292df9ec4ccc27cb38aa324fdcfb44f93b11f1f0a65bdf2b65b80b91d01d4bf",
+      "bytes": 1296
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc2_yolov4/metrics.json": {
+      "sha256": "83e3cfe63cc09dfb29e53d2cd35b8d40af34f8198f915996637b9cd3145f4203",
+      "bytes": 1274
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc2_yolov4/metrics.json": {
+      "sha256": "762de68af8b5bc0514f30746fa07025183367ffd70c401ef6b78edf6c7701305",
+      "bytes": 1253
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc2_yolov4/metrics.json": {
+      "sha256": "19b7bbb511f0a582e298d1f3d2ee2d034bb3122b6c9148e37952ee8381273272",
+      "bytes": 1296
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc2_yolov5s/metrics.json": {
+      "sha256": "4085b23131da3d55c32d8766d540ec786db5b6237edd5fc9e2b232563e2fe0b1",
+      "bytes": 1285
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc2_yolov5s/metrics.json": {
+      "sha256": "2a6bb77063eb844c59df112b6ffbecac2e954fb7ea2320d39885f981d7039412",
+      "bytes": 1304
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc2_yolov5s/metrics.json": {
+      "sha256": "13015fc32d7bdb169007bfcb4d2c2d8515fcc29e9ab22545a980f817266b216e",
+      "bytes": 1307
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc2_yolov5s/metrics.json": {
+      "sha256": "3c1b9b5706932e811e0adcc0b1dccbe9c55026d5b7b5adf32333984440aeaa1d",
+      "bytes": 1266
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc2_yolov5s/metrics.json": {
+      "sha256": "5e76acbb0a611f911776710cbd60e010d7382fba55a59caa1bba1d6bda3e375b",
+      "bytes": 1257
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc2_yolov5s/metrics.json": {
+      "sha256": "6e88b0de3bea0d637d4756fd19fdd4f6d1f7f0f646477d624d4be057040bd240",
+      "bytes": 1299
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc2_yolov5m/metrics.json": {
+      "sha256": "aed6ff475af2e81efeafbeebb9209d2c1f479ccb15f760b9f02bec4ef6247afe",
+      "bytes": 1290
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc2_yolov5m/metrics.json": {
+      "sha256": "9983d003e4a9c9cbc35972e87664b6e4b1c306759fe329d5bfebc024f8a84b0b",
+      "bytes": 1307
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc2_yolov5m/metrics.json": {
+      "sha256": "f79a0894888a1e9a1e3e7564c1f8ffc1673be2ac42234bea840324760cf14ad1",
+      "bytes": 1311
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc2_yolov5m/metrics.json": {
+      "sha256": "950995c468491720c51460335e11c0795e9b431a637135670e32bd5f20b129cd",
+      "bytes": 1277
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc2_yolov5m/metrics.json": {
+      "sha256": "b9458304e30b4d03022d18962c852339bab5e4a7f4e530d3c353fd0a944a4fd4",
+      "bytes": 1249
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc2_yolov5m/metrics.json": {
+      "sha256": "0cfe1b83b6ca27175ecdc23568c3783e26f8aac39a5cb89fb57ed86b22228692",
+      "bytes": 1299
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov2/cap_bc2_fasterrcnn/metrics.json": {
+      "sha256": "45e37bf04ebb202e99b1cf1656028b3cdf53dddc06ccae17e7f1fa8d543ad0cc",
+      "bytes": 1296
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov3/cap_bc2_fasterrcnn/metrics.json": {
+      "sha256": "686d0b7069295553e89e7f45d2891dc180fb354ed7de9e3dd781bc1bc18a2361",
+      "bytes": 1317
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov4/cap_bc2_fasterrcnn/metrics.json": {
+      "sha256": "ca656e95c2377cd8d6b4125f51a1723c2c2bf934c0e058a072f26d516dc8cc94",
+      "bytes": 1320
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5s/cap_bc2_fasterrcnn/metrics.json": {
+      "sha256": "dd2e63bd01fbe8f6b95e484cb5ef9e6614111ae7f353c26a475fbf8db9179355",
+      "bytes": 1291
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/yolov5m/cap_bc2_fasterrcnn/metrics.json": {
+      "sha256": "af106a17e25ff6b533d02a7ee98d26f906abb2c60dd9b4ac527f078fb2e0f61b",
+      "bytes": 1268
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/cap_recolor/eval/fasterrcnn/cap_bc2_fasterrcnn/metrics.json": {
+      "sha256": "648d4b7077ba05a9bfd89694a227305cdb1b36f6b1696e03aea28ef0b3c16ee6",
+      "bytes": 1299
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal2d_yolov2/metrics.json": {
+      "sha256": "9823a4c5c15204669f6efa0ae544aa46ee3737a29d9762276aa8cdf54c807179",
+      "bytes": 1319
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal2d_yolov2/metrics.json": {
+      "sha256": "f925b4f004cde3e2f2ce67285f08fde11cbacf11361e4bd275f77fa44e788e6c",
+      "bytes": 1343
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal2d_yolov2/metrics.json": {
+      "sha256": "98dd1a3c002c2a12e41c8a28fe16270b5c938d841a99fefc3cf9de626d5bfc51",
+      "bytes": 1348
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal2d_yolov2/metrics.json": {
+      "sha256": "36118d46d3de1dbcbe09ab469cd788cfaa48d1152e8d711fd963d4aa53ff58c0",
+      "bytes": 1318
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal2d_yolov2/metrics.json": {
+      "sha256": "04fbf55eab1c47730a41d4667583d268f194056615df70ecd3e43fe555bad570",
+      "bytes": 1298
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal2d_yolov2/metrics.json": {
+      "sha256": "4436566ea7633a04ac789e66324239f4611e37cc6a31f3c896e30a8adae0a979",
+      "bytes": 1337
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal2d_yolov3/metrics.json": {
+      "sha256": "82207feba96dbd61efe70e3d10e881667d5164dda3361d3e942f1f1e7938c489",
+      "bytes": 1326
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal2d_yolov3/metrics.json": {
+      "sha256": "7002e7ab6745df63f8f41624d31456cd1a12a9f5f0fd61d548ccc5abdcbade13",
+      "bytes": 1337
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal2d_yolov3/metrics.json": {
+      "sha256": "7fdbf221cbc86298b48990cb62eac0de5ec7a84900c53534541c619f0b1f4c5a",
+      "bytes": 1349
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal2d_yolov3/metrics.json": {
+      "sha256": "36a77111b0791dc7bbd4fb271aa9ffda8c764fe9799086a7c455b0e68cb889c1",
+      "bytes": 1318
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal2d_yolov3/metrics.json": {
+      "sha256": "80bf2b5bf5e509b9af16d1119d8a9851936c22996907dd08e291bc500888c503",
+      "bytes": 1297
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal2d_yolov3/metrics.json": {
+      "sha256": "ca952545da04535446abe1c624e0decd2d56cfaa79c91fb11b0c02d498fd7453",
+      "bytes": 1337
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal2d_yolov4/metrics.json": {
+      "sha256": "93c1a13e95c2f21776d764a320a7f133d2fff740f1a356f36d3a7953fe124624",
+      "bytes": 1329
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal2d_yolov4/metrics.json": {
+      "sha256": "c2d52e05d0a45122b701c12c91d600bc0909236b973a92c22d03f1c4331a6f70",
+      "bytes": 1343
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal2d_yolov4/metrics.json": {
+      "sha256": "7c0ad9dcebff2f86db6aef0aece6df25425417624fcae397c4a2a4e049afc3cb",
+      "bytes": 1326
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal2d_yolov4/metrics.json": {
+      "sha256": "d659fa9d5ed50ccc7a889d6cdc8078f8cae7f9d1b09aaa6294bbb8670442d441",
+      "bytes": 1319
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal2d_yolov4/metrics.json": {
+      "sha256": "6ffd52c01e45cd433737570be018ae3f70eb00f124ad3a4562af00e9ccc40b00",
+      "bytes": 1299
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal2d_yolov4/metrics.json": {
+      "sha256": "cdb6cbd18051676549c51276b66161347b4c698c860e2d1c13e88d911d004e1e",
+      "bytes": 1334
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal2d_yolov5s/metrics.json": {
+      "sha256": "908715d01f140438f5576f225aea80d24f92d36bcb25116ac2728a176d98147c",
+      "bytes": 1317
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal2d_yolov5s/metrics.json": {
+      "sha256": "18d68ced69dcb60eb455e78508fc80f5088e91db6405a7d8c488878f0d9ebb9f",
+      "bytes": 1338
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal2d_yolov5s/metrics.json": {
+      "sha256": "a2a1b2c0fb9f8de7609dee9314b6062b7555811c88767c47e63ea30af24cab2d",
+      "bytes": 1342
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal2d_yolov5s/metrics.json": {
+      "sha256": "8703daddd0f281c5026997d0804c43356617a9cd3d8f8dc25a0418f8705e42b3",
+      "bytes": 1304
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal2d_yolov5s/metrics.json": {
+      "sha256": "d9bc9942e954e362e2006f215ea31cad3bd11b9173c6d9bf19d73fc2182bb4cd",
+      "bytes": 1290
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal2d_yolov5s/metrics.json": {
+      "sha256": "759beea65438154670317e96ce8f88d3e87e54934b613bba84a21e3f28d0c3cc",
+      "bytes": 1331
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal2d_yolov5m/metrics.json": {
+      "sha256": "2a51eae52a216dad99d764b91f02ffc257d7a19f636aaba800e4c580f021a230",
+      "bytes": 1332
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal2d_yolov5m/metrics.json": {
+      "sha256": "060e4622672bd68239d6bb1882f7eddf11f1cbd5572d3966816b0b6a7de50c6a",
+      "bytes": 1351
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal2d_yolov5m/metrics.json": {
+      "sha256": "470a151798cd56b7615dc4302b4d49111999002bd6df15c434a98555fda14bfe",
+      "bytes": 1355
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal2d_yolov5m/metrics.json": {
+      "sha256": "15a0b741856ae38cbc88da8252d3ee55a36271d59866ab8ceb0a1c670480f384",
+      "bytes": 1320
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal2d_yolov5m/metrics.json": {
+      "sha256": "62391f43d7c6fc0c7a883bfca354f9ffa0840b4981648e9c72a38b4bc2c7ac69",
+      "bytes": 1294
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal2d_yolov5m/metrics.json": {
+      "sha256": "b01f8020bf2d99a00deb7a2f190c7cb0a37547bbd8e5650a149f546f41bc84db",
+      "bytes": 1343
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal2d_fasterrcnn/metrics.json": {
+      "sha256": "40721d9e123427809d6619eb78f7434956e622f01195e0f76579c3c6043e6899",
+      "bytes": 1332
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal2d_fasterrcnn/metrics.json": {
+      "sha256": "24ba60fc0cc057c0f14d3feca1ece057d29e6e7a5efe6493fd97700a927ac523",
+      "bytes": 1367
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal2d_fasterrcnn/metrics.json": {
+      "sha256": "493d8c67bfb0c7902586a1db57771efc54d5c8097886bc7341e5a733d7fcd4e9",
+      "bytes": 1369
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal2d_fasterrcnn/metrics.json": {
+      "sha256": "ca8c7da138062024a1f153b52bf4f5d0015d8dbec6cbf368a68688a07fc3457a",
+      "bytes": 1343
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal2d_fasterrcnn/metrics.json": {
+      "sha256": "16d6b5f7cf3327f6367852a0b76e8e790c515c748261aee43b01972629e18313",
+      "bytes": 1318
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal2d_fasterrcnn/metrics.json": {
+      "sha256": "0d875c38bff6bcf8ec8edfe730809e54d0d397e71d1d5373922130094d3cff96",
+      "bytes": 1352
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r1_yolov2/metrics.json": {
+      "sha256": "38d4f2d6d6e309854c75f80b40f8b26d77289fdb0c56b8d293ec055328a79777",
+      "bytes": 1308
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r1_yolov2/metrics.json": {
+      "sha256": "c76ad07fbfd5bed17b4a339cbfb18562d1501f69ffd224d00aed11d844ef1caa",
+      "bytes": 1333
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r1_yolov2/metrics.json": {
+      "sha256": "4e613518181b043739dfb8291f5ca14941490199cf2174ffb3e14e82ca635f7c",
+      "bytes": 1339
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r1_yolov2/metrics.json": {
+      "sha256": "d353b9f90226e8ccc2e26b073cca3931b2b8ac328c1e0323f7e8bf4da2199a6e",
+      "bytes": 1306
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r1_yolov2/metrics.json": {
+      "sha256": "e1cf744e29bf55f0f4848848f564fc1f751efbbb140266053a2d226f1a150de1",
+      "bytes": 1284
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r1_yolov2/metrics.json": {
+      "sha256": "c1c3146baf009959ddaab7ebbf6d2d43f2a44a029afd8812321ddcbf400ce352",
+      "bytes": 1325
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r1_yolov3/metrics.json": {
+      "sha256": "992dc6f7b03bad7b6f71ff152e04689dd023eeda9e2d6976a89dbc09e761f014",
+      "bytes": 1315
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r1_yolov3/metrics.json": {
+      "sha256": "34a64b01f3bbbf3b2db4d8d65fde2a1397f6e3621cdbe19df3d33695176464e1",
+      "bytes": 1326
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r1_yolov3/metrics.json": {
+      "sha256": "17e5c01be7cefcd75afd081088a25a1340294f1a736e3c5408f67d56705adee5",
+      "bytes": 1335
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r1_yolov3/metrics.json": {
+      "sha256": "9ceabe93de12c592a55fd1a198b633ac249b4485bdbe8b37d06d479fe3c1b945",
+      "bytes": 1303
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r1_yolov3/metrics.json": {
+      "sha256": "be0e463b1858c5cdb0ede80924bba0e68db913ef7a8fb3c5254cf2b974d64f33",
+      "bytes": 1285
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r1_yolov3/metrics.json": {
+      "sha256": "e173f6a392edcd17e6d8cab9a75cb94ff99edd2b01522f50f3d7e0fea2608ab3",
+      "bytes": 1324
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r1_yolov4/metrics.json": {
+      "sha256": "3a35408c096417fcaeecbbaaa666427908d99adc544f6c1f8c8591b8e8092ac1",
+      "bytes": 1316
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r1_yolov4/metrics.json": {
+      "sha256": "c13c3401ef4eb9af9ba1ef344f3d0553b07d7b568afc507b7a1696fd0d7674cb",
+      "bytes": 1334
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r1_yolov4/metrics.json": {
+      "sha256": "b4b1e8f12eb197d2ad1df682dfaccb7071e8ec7dbf85dfc95ede3ffc29687604",
+      "bytes": 1327
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r1_yolov4/metrics.json": {
+      "sha256": "afface29ad98425c6dd3b33ef83338149f4116119fdc32a6a0973506af15e5ad",
+      "bytes": 1306
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r1_yolov4/metrics.json": {
+      "sha256": "d64dc34383d221ae284aef24ca0d4ed77364f5dce22d5d4b6b4f7b97ab3ae523",
+      "bytes": 1286
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r1_yolov4/metrics.json": {
+      "sha256": "180a6ce27262de7a12927e643d4e1a6579a320da49e5a56152a0ffcb14a3fb17",
+      "bytes": 1325
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r1_yolov5s/metrics.json": {
+      "sha256": "4104ffbb98b5393b555bc0e2d53d21da7f4bbebb010b26b9dc33e4bdc7e89f6f",
+      "bytes": 1318
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r1_yolov5s/metrics.json": {
+      "sha256": "71c029866b1736aa85beeec385dfe853e054ccccd35f753ce7547806baf4aa8d",
+      "bytes": 1338
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r1_yolov5s/metrics.json": {
+      "sha256": "92952e42689ec8dd4c4ea399916dee3efebc28e7b4e505d5c73b022439743466",
+      "bytes": 1338
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r1_yolov5s/metrics.json": {
+      "sha256": "b004078ac2ae5b8b48916db62b7994e91fa705f12c762880211f4f46f8e1b487",
+      "bytes": 1302
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r1_yolov5s/metrics.json": {
+      "sha256": "c05dc712bb82be4c908042a622aeabf764acb5cdffd322a5597a8e48558411b5",
+      "bytes": 1290
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r1_yolov5s/metrics.json": {
+      "sha256": "bc8bc450cf8a46126f31e377996c094b649980d40f5b55ce9023b19fa90297f2",
+      "bytes": 1331
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r1_yolov5m/metrics.json": {
+      "sha256": "22709925bf354e1dda951f55f64b6c40215d0ea7ab3ea69f0d2b864016fed519",
+      "bytes": 1318
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r1_yolov5m/metrics.json": {
+      "sha256": "fbe97bf8693d4dd6d297d6885460d775335490c7886255e07e41bf9e0ff15760",
+      "bytes": 1335
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r1_yolov5m/metrics.json": {
+      "sha256": "5e07281840de891f7730a93fb8b98cd067018efdaaa84113a7c5234088421f97",
+      "bytes": 1340
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r1_yolov5m/metrics.json": {
+      "sha256": "1cd07ba6d8e8694119204d70d7a949d2974fe9ee87cdcdbc2c111770235451f9",
+      "bytes": 1308
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r1_yolov5m/metrics.json": {
+      "sha256": "8930eb99706b7950dcef5665c169e57f67f2651c34ff22e6c192af4ebf0253ba",
+      "bytes": 1279
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r1_yolov5m/metrics.json": {
+      "sha256": "0c99535f217b8f03089e7d358768e200356a96b3472baba6ca7db642f87e73e4",
+      "bytes": 1330
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r1_fasterrcnn/metrics.json": {
+      "sha256": "7e144ccd2c15082b054c39f94cc8c3c15cdf7d7b29a8a301aacbd734d465e371",
+      "bytes": 1331
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r1_fasterrcnn/metrics.json": {
+      "sha256": "803008967f54b03bfea7027bf3ea5f7bdedd367ffdee4940a061be8e18c55547",
+      "bytes": 1351
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r1_fasterrcnn/metrics.json": {
+      "sha256": "6d108e5c0399eae55ed2df4da90c4aa5ef7a525a0e021cb8a6cc5d5264c517fb",
+      "bytes": 1355
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r1_fasterrcnn/metrics.json": {
+      "sha256": "41844e71add14372b20f2b55cf4aa1aea82fa5c38a21ac130e8b884152c99d1c",
+      "bytes": 1324
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r1_fasterrcnn/metrics.json": {
+      "sha256": "c8aa9e0b13a999ce7d8e7a5e324715f4cdf1544cefe514072b64f47eb7e7c6e4",
+      "bytes": 1302
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r1_fasterrcnn/metrics.json": {
+      "sha256": "5e330368edca6b8fa3813344d9e7b767fbf5fbe35c72656d0d0258dbbc46e40d",
+      "bytes": 1337
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r2_yolov2/metrics.json": {
+      "sha256": "60a5e6fb7f10655aaac98e2039592c9281bc04a82b249978e8188c3050586587",
+      "bytes": 1307
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r2_yolov2/metrics.json": {
+      "sha256": "0c555f933ca273b8a3a13dac1ef43aa6a88f6a3943cbf8282c9b18a469ddc5b5",
+      "bytes": 1336
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r2_yolov2/metrics.json": {
+      "sha256": "90618b4cd6c75acadab964a034bdfd10ad279479af1d29077847d1adced53835",
+      "bytes": 1336
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r2_yolov2/metrics.json": {
+      "sha256": "e50fd28dfc7beaefd4715f121e35a09d31494579e8c6aa96bc72f3a22a938ef2",
+      "bytes": 1303
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r2_yolov2/metrics.json": {
+      "sha256": "d4fabc640ada086db344f170815afbeedca21002a827fcc60f0fa355b7623020",
+      "bytes": 1284
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r2_yolov2/metrics.json": {
+      "sha256": "5270b0722aa942b9154d107446c0666b01eaa827874a804831729c7399f5729d",
+      "bytes": 1324
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r2_yolov3/metrics.json": {
+      "sha256": "47eb1c7d646881e41772819d94f9d268e1fc536313f4c2bd6f7a0a01f6380d86",
+      "bytes": 1312
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r2_yolov3/metrics.json": {
+      "sha256": "03b6f76c0118a15e60c141919812c823c438672b5d2a649b30b24110bca98a32",
+      "bytes": 1325
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r2_yolov3/metrics.json": {
+      "sha256": "330b7dd841982d2a4eda675452bf99880356420bd6535997b7cb152b46b9d2e7",
+      "bytes": 1339
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r2_yolov3/metrics.json": {
+      "sha256": "905f1b4d36c40bbac6bac4beaed69808227167ef0e5b7137bb390fa23626f10f",
+      "bytes": 1304
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r2_yolov3/metrics.json": {
+      "sha256": "df7c0ceee9887004264fbce37bc69814ec56f654272062c142863e15ae0eef27",
+      "bytes": 1286
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r2_yolov3/metrics.json": {
+      "sha256": "00fd39b6e08e1565a61bcf2d7b0e95fc1c3db5a867c2f1030dc5752a6a0ff406",
+      "bytes": 1327
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r2_yolov4/metrics.json": {
+      "sha256": "b8ce934969dffcc7eb5e77e05fdcc879f18022194afc0c073f29de25abb802d9",
+      "bytes": 1314
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r2_yolov4/metrics.json": {
+      "sha256": "9ca84a8704faef5cf45bc2f7e2b36a33d8368075c30db72aab65b3576f4d7439",
+      "bytes": 1333
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r2_yolov4/metrics.json": {
+      "sha256": "6ba10a1a6aa1bbf0468cbedd02be7febbc6a215719d0664551757b14dc103117",
+      "bytes": 1330
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r2_yolov4/metrics.json": {
+      "sha256": "54caf8acae6349769d7ca82757fe12c1d83d394a08131234bbda1c59cb616185",
+      "bytes": 1307
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r2_yolov4/metrics.json": {
+      "sha256": "e43dc8ccc18bbd31c1c8788420ae2fe7c36635108cca828bf14ab14090ad6d71",
+      "bytes": 1286
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r2_yolov4/metrics.json": {
+      "sha256": "4b5e9a3b39f77e032978e77e36d4ba2e7a933ed13a68838e008f591df1ee8e6a",
+      "bytes": 1326
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r2_yolov5s/metrics.json": {
+      "sha256": "247758ccffa892e2ee64dd0bc43bd31ca1cfdcafcc32089e2543a7c1ca9ff751",
+      "bytes": 1320
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r2_yolov5s/metrics.json": {
+      "sha256": "5830336e727b0b51359f17f1cb6ecd843cbd19d6fa806c127722b5c670e1438d",
+      "bytes": 1339
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r2_yolov5s/metrics.json": {
+      "sha256": "e0c96150a078f8b0481ed87bbbc6f940161e57c742d1c34b435fde07c27723ce",
+      "bytes": 1339
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r2_yolov5s/metrics.json": {
+      "sha256": "49a7c2ec2908e4a1048dd4463cfb8e53779fff205defca2c74d11462e0021d80",
+      "bytes": 1301
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r2_yolov5s/metrics.json": {
+      "sha256": "fe56ba4bde5aa7340a728fffb549e2d47f5203129d18659d988dada16834c482",
+      "bytes": 1286
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r2_yolov5s/metrics.json": {
+      "sha256": "396a4ed5f31ff1786e3259c1c2e7b59bc6f6645cae8b81ed2eef274538c2688e",
+      "bytes": 1330
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r2_yolov5m/metrics.json": {
+      "sha256": "7b8a636bad78949587cb5af5c2f2a62cb28df85cde662a4d1d6136ed49f4fae3",
+      "bytes": 1320
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r2_yolov5m/metrics.json": {
+      "sha256": "3f1057c1ab3e4bdbde52e9f8c3904e411ca9798ba198d5625d8167584729a165",
+      "bytes": 1338
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r2_yolov5m/metrics.json": {
+      "sha256": "e43f2e872329344ae87ea077eb619d4666a5e00d865f3570411c0f4f1f52cb07",
+      "bytes": 1339
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r2_yolov5m/metrics.json": {
+      "sha256": "c93b24103a1d1eaf984cf11c907961eca48456280acc437b3a1c4e62eba23665",
+      "bytes": 1309
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r2_yolov5m/metrics.json": {
+      "sha256": "062119d0ceda94973ed7629af4d72e413434204484e96225f93a70f86edd1cda",
+      "bytes": 1277
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r2_yolov5m/metrics.json": {
+      "sha256": "aee48b0c83892d089734b7e1c3ade900b63054249b2f606f525b9b64511e4642",
+      "bytes": 1330
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov2/advreal_r2_fasterrcnn/metrics.json": {
+      "sha256": "430f47702a7c062e2e047f6d24e0bfbc22928146bbcba4c9baaa5bac18c3e9e8",
+      "bytes": 1332
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov3/advreal_r2_fasterrcnn/metrics.json": {
+      "sha256": "4ee5bfb441bb566e810d72aaef20ca707d600beaf1f5e1832bc0287ddb033d01",
+      "bytes": 1353
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov4/advreal_r2_fasterrcnn/metrics.json": {
+      "sha256": "af28c730ce00a3810759cacac651cc9fc577b1bdf2d1c89fdbd3e61d591bb832",
+      "bytes": 1353
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5s/advreal_r2_fasterrcnn/metrics.json": {
+      "sha256": "7d4731a26e8a9005d78242bbcae7a6a97e92c82bd96acd481da0c2bad98aefc7",
+      "bytes": 1322
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/yolov5m/advreal_r2_fasterrcnn/metrics.json": {
+      "sha256": "277573eb43b4a904fb263c617d3536ffa02147b21a1b84b4ccff24c714664c09",
+      "bytes": 1300
+    },
+    "experiments/ours/yolov5-advreal-recolor-20260910/runs/advreal_recolor_20260910/eval/fasterrcnn/advreal_r2_fasterrcnn/metrics.json": {
+      "sha256": "ff2cc9b1d6065dfde0bb8fee837dacb619f7c54fa44e3dfbf2b1ebb8a1f4e795",
+      "bytes": 1337
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "476e421357eeebe70ddd5b2cb7ab3bc1bcf8d95266e8a394317b2f273660534c",
+      "bytes": 1250
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "8c33c44bbc5f117ee7de2038cb0b93ad06e6a04f437db50f02bf4bfcef8987c5",
+      "bytes": 1278
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "9bdf87768c319558d79d4d56f007a35fbea97d9131c20c83db7ec80ab5b23a36",
+      "bytes": 1277
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "6ebcc3708e756a6ea17ec4b95fb0dce83c368c628b8975f11f82a6a0ec627ea1",
+      "bytes": 1246
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "ac848306e4c892170ddcfe42933cf6cacdeac2b7f1ff7a04f0dedabdf0373294",
+      "bytes": 1227
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "53b14e8f2d328ae5c0492be55d40931852596522333029755b174953a9e97600",
+      "bytes": 1267
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "f512109bf50b3cdee84208d73754d1f1839a333552c9eeb8ea366e4bdfe059e2",
+      "bytes": 1255
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "cd8a84856dd23779213a99cf7d15ad52529703e50577903e0522aacb8bba83ea",
+      "bytes": 1271
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "8e9bd8cfc4f2b7f2be61af6460bbde9a2b2a687daaf074073ba11b4d262aba9a",
+      "bytes": 1279
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "5d0e7e6fd9352aa70a11f7287ce7b1e6ac737ba9e003b17051e8c7a8f891784c",
+      "bytes": 1248
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "47f34fea26e7b842a5fcc13ce90fe8a061bc78e62995d52d6a5fee89fae12a75",
+      "bytes": 1226
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "4421e42441dd16154f243bbd07c8a81a86ef18f9c0d9d537370c80b56d32c103",
+      "bytes": 1264
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "fb6083a10c1c245ad796daa8f99946a57b05ffc876f5822899c584f1c1569a79",
+      "bytes": 1257
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "67f3fd31fd4dfb99ed6786cf5ec525213af141cb44939683408d11c67dd8db5b",
+      "bytes": 1276
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "ee142f66b81cf404ce4f0eb4d128ebf5da34f2d556aa29e42b0f1d61983e3613",
+      "bytes": 1271
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "6416f6135a4573eb3d771e9387f96d442603853b1709a2e917609484a2b9e045",
+      "bytes": 1249
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "35e87358f5ede46c9925a1d6f1c727a40e532ce87b89a57f53d9abb3f54a4788",
+      "bytes": 1230
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "43a7ab974e76f0c6429e1aeaedee3d57152365cfdcb06ec54cd3f6f236866155",
+      "bytes": 1269
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "8553b2de2ad928103cd392bf869f5a62a18762962b55581e26ad37b03e5ed806",
+      "bytes": 1260
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "40ee1c05fc68b29a34f645efb7ae8d5d3aef2eb9344b6d7e91527a1202816945",
+      "bytes": 1280
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "b3644f5cf3da529d2fdff25e5a675c5ac0c5088249f4fa517e765dee203bd7d2",
+      "bytes": 1282
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "6fc5e9848e84f4e56b2d0a4cc206c552c1241cb7b756989945962ab9e22080d5",
+      "bytes": 1245
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "4dfdee4dfd6d25f0507a21647d9d5ba424c4bf38c20415fefd5a10813499610d",
+      "bytes": 1226
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "f7793a7153d062f0bae3fe13f45d2bc8e2267b4c030193427c09d0abf110d3e3",
+      "bytes": 1271
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "4b853e2d35cd420a293932070c89c5e6ef69a07389f9097c0cb90432aa6fb652",
+      "bytes": 1261
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "cbea8eaa8dad9f51266cd2570fc126bc044ee25e66d7c878134f24dfc745871e",
+      "bytes": 1278
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "2d8b8734468aa77c3eaabed343d27eed9b0270f49574e8e7f88f52cc1926d67e",
+      "bytes": 1285
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "508085fbe00001d9b4ec46e08f9451b25e76728d2b22603f11a1ca2402e9055b",
+      "bytes": 1252
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "e1822038f59b79d0ac3f341427cf3d3926868a23184c4a35a71b4cd617d7f063",
+      "bytes": 1221
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "453741eb04721a8046bc8db90bee5c416ffc9047801b80c4741e2485790fb453",
+      "bytes": 1272
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "5c1afb57b1a0ce6b0a0309c49368cb6303ca6412d8f00e2c548c1b0246a12065",
+      "bytes": 1272
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "ec3f8b8ed59bdc5bb8c821fcc4438eb8f5bf80779dccb37050931323e8025421",
+      "bytes": 1291
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "cdf595bdfb732020b9686a2667ece1d2b31e993d1af39dbc68c1a0b96a52cf5f",
+      "bytes": 1292
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "ccc0ba3da49bc5af63340d68f0965023c7a7a713c0be1097850bd0460df70844",
+      "bytes": 1265
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "666c387bcd1fea5114bf5cee4aaba601b81f0edc506d41891d577d434a7c7532",
+      "bytes": 1239
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "073610c1adc4fbe3ea129e540c943afd2e2612f4e8e9151a272d300353a73655",
+      "bytes": 1275
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov2/best_bc1/metrics.json": {
+      "sha256": "d165b758ed5c9532f1c93cd2819ef73bdb14a22fabe5cfcd3d45ca5410cf64a0",
+      "bytes": 1257
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov3/best_bc1/metrics.json": {
+      "sha256": "941b8de09f002b8775e4214a348b630e8c4876a889edcff1d01c407b327e40cb",
+      "bytes": 1288
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov4/best_bc1/metrics.json": {
+      "sha256": "354aac8662b3a67c93134e0ddc12585cbb54e71cfdc872daa89cefa48818a143",
+      "bytes": 1287
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov5s/best_bc1/metrics.json": {
+      "sha256": "0e2284ddc1a8d405528e34c692ffba81ba5ef97021c7f55e74f67a7cb48cd58f",
+      "bytes": 1254
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov5m/best_bc1/metrics.json": {
+      "sha256": "ec80b2c4e81fbd3da8e3f2fb5d8dc04d3cb2765a21709c952d03d2c64bd222dc",
+      "bytes": 1238
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/fasterrcnn/best_bc1/metrics.json": {
+      "sha256": "9f759848756de373cb15e083feb512722b906052c3575520455c8e5832002290",
+      "bytes": 1276
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov2/best_bc1/metrics.json": {
+      "sha256": "7c9708834162cc64cc5899c0fa50e7f177b01e755b16b8952cffbf8066a4c4ec",
+      "bytes": 1262
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov3/best_bc1/metrics.json": {
+      "sha256": "579eea93b57c097dc9d735cfc9220f181f1bc7455364d583430d579a9268a31f",
+      "bytes": 1278
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov4/best_bc1/metrics.json": {
+      "sha256": "bcf01a4edd5b34ddb5cc4e2a9765d2024a91360c4984481b33cf8c9e31f10a6f",
+      "bytes": 1284
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov5s/best_bc1/metrics.json": {
+      "sha256": "1e861c24741b4ca5caf4f785d9070e9a775a0a71985f08ab7de3df5acc4cf5cc",
+      "bytes": 1256
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov5m/best_bc1/metrics.json": {
+      "sha256": "40ec8236b59c3f37dcc0f7ea29e29fc8bd24b69e2119c93fcdcd97c448e96e41",
+      "bytes": 1235
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/fasterrcnn/best_bc1/metrics.json": {
+      "sha256": "ddf96916cce4ff4b24061577ddc8cd94cdf7c73569237d54038ffda008b67bee",
+      "bytes": 1279
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov2/best_bc1/metrics.json": {
+      "sha256": "55d5ffd1b1a9993de17459db089e137e57ce4baa1545a153a5fd329038c8248f",
+      "bytes": 1266
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov3/best_bc1/metrics.json": {
+      "sha256": "8714448adb0b0a4213032ce96d115f7a8ccd6d14bcba14b84b3718c2a5cfcd49",
+      "bytes": 1283
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov4/best_bc1/metrics.json": {
+      "sha256": "421b6fb84f613ca29a3dc316917986ade878b77f7ce9cb716e162c34c8ab8499",
+      "bytes": 1277
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov5s/best_bc1/metrics.json": {
+      "sha256": "99b1c5f5b774c2b8e12a7e39bafbee1ea5e55e93564ae55983addd1f48b5292c",
+      "bytes": 1258
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov5m/best_bc1/metrics.json": {
+      "sha256": "fa0f62680e624631c29fa6c811ab57e7b0c8a3193d763aecff6f64d35c1cea22",
+      "bytes": 1237
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/fasterrcnn/best_bc1/metrics.json": {
+      "sha256": "302ba1c272aba4c967430fb34606a5518e254ccfbb08eeadc146b0e7ce05568e",
+      "bytes": 1276
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov2/best_bc1/metrics.json": {
+      "sha256": "9206bdf66a201fba2730e3b78390d96b6a9687df57d9fb40b42d31a6716e017e",
+      "bytes": 1252
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov3/best_bc1/metrics.json": {
+      "sha256": "df12c53edc62c1608172dc791e65a5da8ae697d48be12adea64d92fc7f2a592d",
+      "bytes": 1288
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov4/best_bc1/metrics.json": {
+      "sha256": "a1b49bb7b2526fa75e402e18b1e0d538e918964096134b625913daba8842a7bf",
+      "bytes": 1277
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov5s/best_bc1/metrics.json": {
+      "sha256": "a6493998dcee6320700fc3420ccbbc3f48739539efe1c4d087bee0853d3734a6",
+      "bytes": 1253
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov5m/best_bc1/metrics.json": {
+      "sha256": "2c79c3e72b7c176aec01b65b45cac468aa78add04926f2a25a4e0d51970f1a54",
+      "bytes": 1238
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/fasterrcnn/best_bc1/metrics.json": {
+      "sha256": "1fc8361828c282aa92e240377863f7af5aa690c9c9cee599ee743ed3d4cb234d",
+      "bytes": 1279
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov2/best_bc1/metrics.json": {
+      "sha256": "e6697a3be89d92ead56d8e25baca10295cb2cf7ef7eeb49e00d6bea875728654",
+      "bytes": 1268
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov3/best_bc1/metrics.json": {
+      "sha256": "a817af87e0d576de90413a171ab4958265a4420f51d9d7309253e11723610829",
+      "bytes": 1288
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov4/best_bc1/metrics.json": {
+      "sha256": "4c9c069e9ee17ee2058592f9d59c5ca01b801cf579ec61cdfcccaa2af0ade5c0",
+      "bytes": 1293
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov5s/best_bc1/metrics.json": {
+      "sha256": "834665718d2223d666fbdbd3c68c4931664c1da29c6eb77645529fcabb91795c",
+      "bytes": 1257
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov5m/best_bc1/metrics.json": {
+      "sha256": "affbb4db85db5f07e99ef0da7b103ea036ea668158c6708cc518eb6b76c4d0ed",
+      "bytes": 1231
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/fasterrcnn/best_bc1/metrics.json": {
+      "sha256": "447105db1e38032bfde02e7293040f9a6287bf9666b637b57c2ce3b57e013ea3",
+      "bytes": 1277
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov2/best_bc1/metrics.json": {
+      "sha256": "c49814bde8294eb91e690f33246400ac17e8cf2998b974ec8b1ec8c068e9b305",
+      "bytes": 1278
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov3/best_bc1/metrics.json": {
+      "sha256": "c0408c716ab8ce357653bbbb2fcced97ee0334e8e88855ba7fad97a4703b6290",
+      "bytes": 1299
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov4/best_bc1/metrics.json": {
+      "sha256": "01c514d90b2f9901af369f5fbd6f6446c0befbac4d5eae29f55bbf40194b9cb3",
+      "bytes": 1302
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov5s/best_bc1/metrics.json": {
+      "sha256": "9385a927f2cad4e29ce754c8cdd2ea53ad2d025eb207720e14b93b56947558ee",
+      "bytes": 1270
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov5m/best_bc1/metrics.json": {
+      "sha256": "5e97002bade6a0d681dd407ce5cbbe3424658537a07a65467b7d8716cdfb74f7",
+      "bytes": 1249
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/fasterrcnn/best_bc1/metrics.json": {
+      "sha256": "6fc04b0bc13ba2620fb4cb87091c5f64f398273c4998c9024b7c3e7d2b533398",
+      "bytes": 1281
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov2/best_bc2/metrics.json": {
+      "sha256": "03494622bf5ea6eb738c94781dd0e54da04b8c3c28f07c413404106bf61902db",
+      "bytes": 1259
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov3/best_bc2/metrics.json": {
+      "sha256": "19a26cd325c0ee7b83de7923e839469ddf000a45b10bcf8036cd87294c52a090",
+      "bytes": 1285
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov4/best_bc2/metrics.json": {
+      "sha256": "68c04441a539b20826fd807d1a8ff50848e442bb97d8b0f1698b513b344862cc",
+      "bytes": 1272
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov5s/best_bc2/metrics.json": {
+      "sha256": "130b7618710e10cac6032d36a06680acd78430cab3cc5790e577cec52d4fbe43",
+      "bytes": 1254
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/yolov5m/best_bc2/metrics.json": {
+      "sha256": "7b6cad898cf2ba42a00b19930b0e2256a786013f9d5bdd2c0aa2041ea685660d",
+      "bytes": 1237
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov2/eval/fasterrcnn/best_bc2/metrics.json": {
+      "sha256": "0c5d938fa27d52debece5aa1e4cf556b2328e0f80d0605914cc217b9b4a9f5cd",
+      "bytes": 1278
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov2/best_bc2/metrics.json": {
+      "sha256": "534b9aa507fab77a2509ccd41d06022fa03ff0cabee81f22b6a95b99bce86274",
+      "bytes": 1265
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov3/best_bc2/metrics.json": {
+      "sha256": "fbfd720e4a1c95860bb1d3c8f8dae2993379accc0011cba683f27c5de74a7510",
+      "bytes": 1277
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov4/best_bc2/metrics.json": {
+      "sha256": "3a94befac6a6d76247edf12b07c02907259d04550edabf805bf426b7a311fff1",
+      "bytes": 1285
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov5s/best_bc2/metrics.json": {
+      "sha256": "2acf92c82912f28bfef9d58887f65dc56494f48d52682be130694b743e94e3d4",
+      "bytes": 1254
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/yolov5m/best_bc2/metrics.json": {
+      "sha256": "118ad12bd118c04ad588f67a7c5f89ed7a74da3a06e8f9fbd988f92b4823d88c",
+      "bytes": 1236
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov3/eval/fasterrcnn/best_bc2/metrics.json": {
+      "sha256": "550158cd489488c4bd07b65bd827242bf75efd7aba6c641c029ff6d939accdc3",
+      "bytes": 1276
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov2/best_bc2/metrics.json": {
+      "sha256": "2c4fee15a4e8b450d24af5ff5999a423188c63989b920206d9d14f8e44945fb9",
+      "bytes": 1267
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov3/best_bc2/metrics.json": {
+      "sha256": "bcd7a27c69485089743badff505182281c1cf05327851cf2ebd974d938f58446",
+      "bytes": 1284
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov4/best_bc2/metrics.json": {
+      "sha256": "05531185d589537e06d9b1b30ba2869ace654ef0a754d091f36516395382f377",
+      "bytes": 1278
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov5s/best_bc2/metrics.json": {
+      "sha256": "1c01bbd2c8709bd90879ef1a308abe12e654f1a16e771f45c052e3708d109a55",
+      "bytes": 1257
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov5m/best_bc2/metrics.json": {
+      "sha256": "db9dad89a5f080ca937ddf0dc38c649d76ec85af44e872c357922390cba61dab",
+      "bytes": 1240
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/fasterrcnn/best_bc2/metrics.json": {
+      "sha256": "baaa2a72143662e3645cfbd2a8ecae017c2068df081e06d8adf381bb5a10f649",
+      "bytes": 1279
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov2/best_bc2/metrics.json": {
+      "sha256": "06c896ec39d9305da174d5d73d00205cecedb2e33cf9f5f97e538d3d972c0839",
+      "bytes": 1270
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov3/best_bc2/metrics.json": {
+      "sha256": "e2a6095861aa1b64840af5b1531d8f93ea6c15d93d37eac82c9ce8c41b8c66c1",
+      "bytes": 1288
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov4/best_bc2/metrics.json": {
+      "sha256": "def15162f0d37e38e13f092116daaf87affb5667b884dce1ae0f0313123ac1eb",
+      "bytes": 1287
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov5s/best_bc2/metrics.json": {
+      "sha256": "b2babb8d3995b0f29591a7891b7d44b32993a2a1994649a9a1b68c1e66692b35",
+      "bytes": 1250
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov5m/best_bc2/metrics.json": {
+      "sha256": "1724f946ffa52fd7d79f8fe94156376afd6579e3cbf8f4bf6a2a411c95fd2b1f",
+      "bytes": 1237
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/fasterrcnn/best_bc2/metrics.json": {
+      "sha256": "de2df17eb404d3e201d6e256aa0f9a47c0856b930d9c363472238d18d980e21a",
+      "bytes": 1280
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov2/best_bc2/metrics.json": {
+      "sha256": "5d1a54d8821ceaa52c42ed3879bb5135605b0978a56e786956799e1ba8001ae2",
+      "bytes": 1269
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov3/best_bc2/metrics.json": {
+      "sha256": "1125c2ad0f8d363fcaf086bb2df03d9d96a82831b73ed79d91310ae4a45b2f1c",
+      "bytes": 1288
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov4/best_bc2/metrics.json": {
+      "sha256": "e5b7bd0319292ea8a8ef618c8ce99609919d304056e26754298f5fca52384537",
+      "bytes": 1293
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov5s/best_bc2/metrics.json": {
+      "sha256": "8b4deb4e3b99fd382dd629fb0a16beb474b02171e702cecd895a384184faa6d9",
+      "bytes": 1261
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/yolov5m/best_bc2/metrics.json": {
+      "sha256": "1c8c0b1fd051e4381d9df21b8d1598b40ddbfa3051819dd06e9c2542500b6d45",
+      "bytes": 1232
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/yolov5m/eval/fasterrcnn/best_bc2/metrics.json": {
+      "sha256": "45e15add65bbb67fbd233e5fa971c4f49941cf7ec98c8bf7dd1060d9f6cc10fc",
+      "bytes": 1282
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov2/best_bc2/metrics.json": {
+      "sha256": "d39b694a47560242c5ba2b4b69e6bfb374194986961d2a82388dd8719fa60ccc",
+      "bytes": 1279
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov3/best_bc2/metrics.json": {
+      "sha256": "58ffdbfc131efa8feb38ad9e27e8d4021fd7408235586789e2f48f6917f49feb",
+      "bytes": 1285
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov4/best_bc2/metrics.json": {
+      "sha256": "49b3eb57caf67e8b44dc843286d04a686525861ca2dc47f57f2bba214ad58b8f",
+      "bytes": 1303
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov5s/best_bc2/metrics.json": {
+      "sha256": "8cfe4cd0e1ecac5f46b7c1daff05778eceaed8d5c0019c885840a09767e01430",
+      "bytes": 1272
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov5m/best_bc2/metrics.json": {
+      "sha256": "a755034be8eca9cbeb691f2adc4d22c24851cffe946416d3efd22b008ff056a8",
+      "bytes": 1249
+    },
+    "experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/fasterrcnn/best_bc2/metrics.json": {
+      "sha256": "6b724a25e7dc15d2c7c673357fb400bec54644991bb8049c5d8963f3f4061d98",
+      "bytes": 1285
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov2/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "06a465105389c962ca24ceaa6e53b9b9541ce2050547a178f3cdec9d890935b3",
+      "bytes": 1244
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov2/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "cfc22bd7cde85941a2b3cf637372d3145c642c5b1e8e7be78ab74538c189aaa8",
+      "bytes": 1274
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov2/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "8bb8227439003e857bf2c5598e25a659ab6771098f875524b257406742050173",
+      "bytes": 1275
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov2/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "c332c8318711e7f882d317934cedd18c12a962e2aa988d96a4f51021171028d5",
+      "bytes": 1244
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov2/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "03eb1c76fc611c07873a6a065732b7b2a3b572536ec3edf2938435460b9832e3",
+      "bytes": 1224
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov2/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "9d08e50ce50397375613ade0b0afab4681eb451d80a7d7e154096c16d4001c3e",
+      "bytes": 1267
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov3/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "05ae6122257e7302a2c7a679bca603fea1bab37ce8bb48e96793b0757447b341",
+      "bytes": 1251
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov3/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "d51259b4a6941f40325fc377fbba4deab23be72759b10cc4955484fa5863ba9c",
+      "bytes": 1261
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov3/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "0e96394d8c0f1ec7754e4f9a7e24a4da05acdce77c2eaf2c3eacaf4043f91e89",
+      "bytes": 1275
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov3/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "de19e879fa8d0bc3f8b3f9d8a6bf424d4ad80740b8fcc1fc09f06eb1c3a9283c",
+      "bytes": 1245
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov3/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "0dc183f6e2074d086df7cf93a41d634ae9d12ef4869cdba6c7c288f8c7b74adf",
+      "bytes": 1224
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov3/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "40471c46785336418c21a21807d8ce5b7c2923f40ff844caf75e395cf2b79e92",
+      "bytes": 1266
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov4/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "7b5b4e974e9845c5afdeebbd37d791d9b4d7695432b321a90789b2d85ae3d09a",
+      "bytes": 1253
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov4/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "5580cf0d359ad3db381e17dd74227aae7f986d4ee0910084deb305dcb37d3e22",
+      "bytes": 1272
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov4/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "fa83371a07a9c66eb26aa280acd14a555f01d9e0e3b8af0cdb11015d548355ee",
+      "bytes": 1263
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov4/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "5d92a523a517d093965d4ca38125e56d22e000bcdccb513fde336ced60efae64",
+      "bytes": 1241
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov4/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "c9f505ee09ccf4a969ddc8bce11cadc03758c932afcf7e12350c2afaec6d5393",
+      "bytes": 1223
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov4/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "6e415aedda6088eb69710f451023eba65c6b9ff3e3c0279da40d4c6830066fcb",
+      "bytes": 1266
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5s/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "1396f59508a34be3be1401e75a1316c2029b212298cda96e8a005ed1b28174c7",
+      "bytes": 1254
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5s/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "188f309660924d3fe74bd7a6b39cb62f040a7af5f25260b018edcefef528eeed",
+      "bytes": 1273
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5s/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "1b26acd4adc0e8d4ac8784c7297bb2c61a4890ecc02edaaee3f9b5bcafac297a",
+      "bytes": 1277
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5s/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "ae55023fb29442c53b01399208580160c543eda3b9c35238b41875dec8a01405",
+      "bytes": 1236
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5s/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "153e58c4f4a919ae4442f57d52c96acb3f7cc0ba2a358552ea2cc2040f4d1d74",
+      "bytes": 1225
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5s/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "2621f4b22309fcaa4e05722b0d56a8db0c6502179130d2b349801f0c9db00bec",
+      "bytes": 1268
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5m/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "d68ef48d42cc14656b84c4cc20b280909a7b2b6b5fc3901864f545db3128b1c7",
+      "bytes": 1257
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5m/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "0a26f7e98d13d75c6591a0ac2c53b6a5560e5bc9b0c406a8dad8182b4c5afea0",
+      "bytes": 1275
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5m/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "0f96cedc7dc7a5829785561b40b07b4d7cbaa5e06b676623a38c63c1b998b612",
+      "bytes": 1280
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5m/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "16f94457507d01874af3750efc905434734640079db60c8b5a4f670fb2ba275f",
+      "bytes": 1248
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5m/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "c562982e1b8e0f6b0935476d52695629ea649388538aaa2886dcf8b5cd96036d",
+      "bytes": 1217
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/yolov5m/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "a065793c5b55f552c181bd7ba11a33ae7dd389248d3691a38229ab2130fb05fe",
+      "bytes": 1270
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/fasterrcnn/eval/yolov2/best_raw/metrics.json": {
+      "sha256": "25e87d23ef72e824081a2eb67fa630b227110ee533d8ec7aaa416cb52af12894",
+      "bytes": 1267
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/fasterrcnn/eval/yolov3/best_raw/metrics.json": {
+      "sha256": "9ca0f611e83350a181b9ef148f87fad1ec6d24a7b5a88cd7cd12125e970e6372",
+      "bytes": 1285
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/fasterrcnn/eval/yolov4/best_raw/metrics.json": {
+      "sha256": "2349f284fe09fd43390e45a459ad7f4b9dd59e5d1738fc02763cc23a5d21f7f2",
+      "bytes": 1274
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/fasterrcnn/eval/yolov5s/best_raw/metrics.json": {
+      "sha256": "d6cee502c73fddbd773670ad2c275fba519719370d2adb78098a2b6a5368daaa",
+      "bytes": 1256
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/fasterrcnn/eval/yolov5m/best_raw/metrics.json": {
+      "sha256": "4324219f323ba7e20e31ad2104829077a3099bc5ef43f96075492e322f7b7ec0",
+      "bytes": 1236
+    },
+    "experiments/baselines/tsea_nap_20260912/nap/fasterrcnn/eval/fasterrcnn/best_raw/metrics.json": {
+      "sha256": "767dbd42479672426487784f1314a514cf2580ebf60aa6f328c0d4f5623d9859",
+      "bytes": 1269
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov2/eval/yolov2/pnap_best/metrics.json": {
+      "sha256": "8d0a0b279dd154d16029558cc6c6dbeaec086043bd16faeb2a211ab60ed74335",
+      "bytes": 1246
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov2/eval/yolov3/pnap_best/metrics.json": {
+      "sha256": "df8048a19ffc624abfc820c648458b8ec651492cc4b9c0251d08c140e5c39066",
+      "bytes": 1271
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov2/eval/yolov4/pnap_best/metrics.json": {
+      "sha256": "ca417188f6577c9a8edb23ba9577dc0cd70a94607f995ec43e12b935170a6a1e",
+      "bytes": 1273
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov2/eval/yolov5s/pnap_best/metrics.json": {
+      "sha256": "bbb08771c46bca1b99e1a85bbab2e9459984156e32a92e984ea4185da81486dc",
+      "bytes": 1243
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov2/eval/yolov5m/pnap_best/metrics.json": {
+      "sha256": "cdee5277f8ab2c02fb2a0c4327ed923e333fd8481a160d49834e59a70851fc84",
+      "bytes": 1226
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov2/eval/fasterrcnn/pnap_best/metrics.json": {
+      "sha256": "2077d9a3937fd2d2a149d78bc7d734661962d44d1dd33c9cca1b827bc733714d",
+      "bytes": 1265
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov3/eval/yolov2/pnap_best/metrics.json": {
+      "sha256": "6083e0b2084484d1f217693e18c3fcb33cc0bfda20078797e34592a38d32de53",
+      "bytes": 1250
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov3/eval/yolov3/pnap_best/metrics.json": {
+      "sha256": "c79dcd0dedf552d381f1e3ba0a72fb3c81bba3f6bad23b5c3f18a273f77b4708",
+      "bytes": 1265
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov3/eval/yolov4/pnap_best/metrics.json": {
+      "sha256": "0324cdc61c39ae31bf351250fadefa3316dae5c4085b239a1c683b144fe71f37",
+      "bytes": 1272
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov3/eval/yolov5s/pnap_best/metrics.json": {
+      "sha256": "20d8fc83d4b2b01021fd1cf13a02b5ae0ba000e8a82fffa80cf72b8a62902ceb",
+      "bytes": 1243
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov3/eval/yolov5m/pnap_best/metrics.json": {
+      "sha256": "ba50b3b9db63fa8bc4ceb7ad1f937cfc9671cb5c5f54b4316831c8d7d25c6cce",
+      "bytes": 1221
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov3/eval/fasterrcnn/pnap_best/metrics.json": {
+      "sha256": "99e75750189db7a009c633226815eef84984ad52ed52122d12560090a1a3bd7b",
+      "bytes": 1264
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov4/eval/yolov2/pnap_best/metrics.json": {
+      "sha256": "2ad086930ce8ca0afb1c3837852caa56961ae5c9fe349027b0283d5142f6f9f3",
+      "bytes": 1251
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov4/eval/yolov3/pnap_best/metrics.json": {
+      "sha256": "99d20acc9b1c2b02c2172d93bded7ab0af986dc64cb31f47104229305cb6ba4b",
+      "bytes": 1272
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov4/eval/yolov4/pnap_best/metrics.json": {
+      "sha256": "e4458d9ee2a9d0ca6bf8aaf1628c0b37178179408b292353cbec32ff1be029c9",
+      "bytes": 1253
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov4/eval/yolov5s/pnap_best/metrics.json": {
+      "sha256": "037d09f3087373768aa596b988bce2adf9978fcb51ad5663094baeef0fc0b875",
+      "bytes": 1244
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov4/eval/yolov5m/pnap_best/metrics.json": {
+      "sha256": "887287306aa37e46912220718b1642b71979773df133b2b8c022e78e54c397ef",
+      "bytes": 1225
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov4/eval/fasterrcnn/pnap_best/metrics.json": {
+      "sha256": "bdd6c6d3566907c9861bd06bc0b5c7300a6972f28a3b9e808027f052df5cac65",
+      "bytes": 1264
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5s/eval/yolov2/pnap_best/metrics.json": {
+      "sha256": "069a5a7bf8182a2e14bbf97481a96ab7cf0ed8d580052cf87bbcceb17517f14e",
+      "bytes": 1253
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5s/eval/yolov3/pnap_best/metrics.json": {
+      "sha256": "d6c34f8140450c69cd1580c8f12f87528161a4784af909d7d52250d281ea5d35",
+      "bytes": 1273
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5s/eval/yolov4/pnap_best/metrics.json": {
+      "sha256": "a353015e2527d50c335d3aa54c895486d4b63da9c7b37db40023c0821a538949",
+      "bytes": 1276
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5s/eval/yolov5s/pnap_best/metrics.json": {
+      "sha256": "24661e8dc1f7872474550578ccf68e6457bbc4f5697247a8fa399f0dd2371f8a",
+      "bytes": 1234
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5s/eval/yolov5m/pnap_best/metrics.json": {
+      "sha256": "3addde74bc8ff7c7338d8623f9bee6cf6933d2273a28e4e6cc38c9ed9f83eaf2",
+      "bytes": 1224
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5s/eval/fasterrcnn/pnap_best/metrics.json": {
+      "sha256": "47aeaa726651039d99672ab5d8988dc81d5de14ddab0227c445c855dd0c1faf0",
+      "bytes": 1268
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5m/eval/yolov2/pnap_best/metrics.json": {
+      "sha256": "1becf4f2d88a1d156bb9ca382beaa2acd0dae5a9045143f5f7c105b5cc268bd7",
+      "bytes": 1256
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5m/eval/yolov3/pnap_best/metrics.json": {
+      "sha256": "e3f8e8e493f534b1595540878addb7a47f6fc0c7c6b7c8e0107ef187aa8d8eb1",
+      "bytes": 1274
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5m/eval/yolov4/pnap_best/metrics.json": {
+      "sha256": "06267701968f7e55765eb18e052a9082efbfbcec238f55014a7d991f62f993b6",
+      "bytes": 1278
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5m/eval/yolov5s/pnap_best/metrics.json": {
+      "sha256": "c02253b5b7bb94ad676a32da1af736d3e14dac74b888e6e1615675354697054c",
+      "bytes": 1244
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5m/eval/yolov5m/pnap_best/metrics.json": {
+      "sha256": "7d761eb850829e1124fd908ac9376ccb2e2a38a36a2703d7fc9747634b780445",
+      "bytes": 1218
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/yolov5m/eval/fasterrcnn/pnap_best/metrics.json": {
+      "sha256": "f99cea4ab52fe31a66f94080130310956ff898e4a34b4c1bd13f0874e8094948",
+      "bytes": 1270
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/fasterrcnn/eval/yolov2/pnap_best/metrics.json": {
+      "sha256": "968bed67ad6d32e18a8b9e2e89a0962a65f70cd54715b17a0fa207d518918a99",
+      "bytes": 1258
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/fasterrcnn/eval/yolov3/pnap_best/metrics.json": {
+      "sha256": "76dbd7354fb4b541672adc86f2d1d6a113e179dcd4c906f65655c065a2165954",
+      "bytes": 1276
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/fasterrcnn/eval/yolov4/pnap_best/metrics.json": {
+      "sha256": "70bf0c187aa0739a22dfe5aa7f0e7b8e9ec4e82ed5da61bfb25fac4fcc6486a4",
+      "bytes": 1279
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/fasterrcnn/eval/yolov5s/pnap_best/metrics.json": {
+      "sha256": "37b9060d866518b342b701f361cfcb82a675a153a18c04872b4679a5cc582b6f",
+      "bytes": 1250
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/fasterrcnn/eval/yolov5m/pnap_best/metrics.json": {
+      "sha256": "b590f64b52e002471eb29d287b55d51757595954a4403712e81df619c37a8455",
+      "bytes": 1230
+    },
+    "experiments/baselines/pnap_yolo_20261102/sources/fasterrcnn/eval/fasterrcnn/pnap_best/metrics.json": {
+      "sha256": "20d1965b83a1b2e43ebb840592dbf02722188e1ba40b2d4a73f29b48aaa1720b",
+      "bytes": 1263
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/tables/whitebox_best.csv": {
+      "sha256": "5bc02f3aa9ad84b0742a3d42e464eb46facbeb01d2db2f8055c95f584a0224f3",
+      "bytes": 1033
+    },
+    "experiments/baselines/tsea_nap_20260912/controls/gray/eval/yolov2/gray/metrics.json": {
+      "sha256": "ea97ad43a20e5023211a452405d75ded2299b468aa8cfe7e85f5dfd20c6c54a7",
+      "bytes": 1084
+    },
+    "experiments/baselines/tsea_nap_20260912/controls/gray/eval/yolov3/gray/metrics.json": {
+      "sha256": "407fc5a1dfa8e8eacbd96c18205370f63cb07f914cf3a0e80736b4888f6fbf5d",
+      "bytes": 1101
+    },
+    "experiments/baselines/tsea_nap_20260912/controls/gray/eval/yolov4/gray/metrics.json": {
+      "sha256": "cae008461d3aa63792ae8c158529c067e8898d60e725d7fb1f2ad0081ee4f1b0",
+      "bytes": 1106
+    },
+    "experiments/baselines/tsea_nap_20260912/controls/gray/eval/yolov5s/gray/metrics.json": {
+      "sha256": "ebb28549a3625ee132c983e7c7ebef44553af08e999d057a20b020a42d2316dd",
+      "bytes": 1072
+    },
+    "experiments/baselines/tsea_nap_20260912/controls/gray/eval/yolov5m/gray/metrics.json": {
+      "sha256": "738d1dd56ac774adf773f84e2039c52c7f694bea78fab1d31ff680976d624bb6",
+      "bytes": 1056
+    },
+    "experiments/baselines/tsea_nap_20260912/controls/gray/eval/fasterrcnn/gray/metrics.json": {
+      "sha256": "47d394fe66a01b2982c08a8adac6252cbeb8cbe9e185e9404a1e13b588b9c4b7",
+      "bytes": 1098
+    },
+    "AGENTS.md": {
+      "sha256": "7536591f227af03a31feea51ea84a91b774c2ca6215876f90b28e9d617bcf938",
+      "bytes": 644
+    },
+    "experiments/baselines/tsea_nap_20260912/PROTOCOL.md": {
+      "sha256": "3318db2c17dff2ed62b4d03b2183cd1241120273cb429fca390c9a246bf3c100",
+      "bytes": 9544
+    },
+    "experiments/baselines/advpatch_cap_completion_20260911/PROTOCOL.md": {
+      "sha256": "34332221168effa56b159b991b144934a8143437732f0348e777fbf3d92090fb",
+      "bytes": 2486
+    },
+    "experiments/baselines/pnap_yolo_20261102/PROTOCOL.md": {
+      "sha256": "b21bb2b54f89d139a8ed17199ef54f4703fe3e36362b9a968fa5eaf0937ccee5",
+      "bytes": 7906
+    },
+    "experiments/baselines/advpatch_audit_20261110/report.md": {
+      "sha256": "b08a213a320c07f31cd6f44740edfa70402425dd3eeae456f951f99a09adcbdb",
+      "bytes": 8647
+    },
+    "experiments/baselines/advpatch_seed_audit_20261110/report.md": {
+      "sha256": "929ea13164fcacda4c7922005bad8cd1e0ef02a67dfebb98cded8b5a7f441fcd",
+      "bytes": 1855
+    },
+    "experiments/baselines/advpatch_objonly_yolov5s_20261110/report.md": {
+      "sha256": "31f1667a1adac6fc6953c71fd1310766ba6c9439a94e2c304fd49a279637f94c",
+      "bytes": 4710
+    },
+    "experiments/analysis/psnr_ssim_five_20261018/summary.csv": {
+      "sha256": "8b724b73039d582c79e6bb5795acd0cefe42e3f543316309b88e9583c242be94",
+      "bytes": 3284
+    },
+    "experiments/analysis/psnr_ssim_five_20261018/report.md": {
+      "sha256": "4c0c2a1c66f4c5c9992f58248f52fdee342930f1cd14a318f850be0e66724570",
+      "bytes": 3218
+    },
+    "article/当前修订任务清单_20261018.md": {
+      "sha256": "e552013a59e0a8b0c5db4aef5b7b8a0e973b5b99e6be19f241a33c26944a2fad",
+      "bytes": 12150
+    }
+  },
+  "generator_sha256": "1f0f6e6254dacd5b09a39d83d1d4c952866b7f4d125d612ce7958e2856aa86b1"
+}

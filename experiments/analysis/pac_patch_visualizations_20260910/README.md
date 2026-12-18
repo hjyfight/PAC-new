@@ -1,5 +1,6 @@
 # 已评估补丁可视化（best）
 
+- [含 padding / 去 padding 场景对照](padding_comparison_20261113/index.html)：六个训练来源、五张固定示例，展示 Clean、AdvPatch、PAC-P1、PAC-P2、PNAP-YOLO；含两种原尺寸 PNG 与 YOLOv5s 总览，说明见[对应 README](padding_comparison_20261113/README.md)。
 - `gallery.html`：可离线打开，按训练来源筛选，点击放大并下载原始 PNG。
 - `yolov5s_all_methods.png`：共同 YOLOv5s 来源的全部七种方法。第一行是 AdvPatch、PAC-P1、PAC-P2、CAP；第二行是 AdvReal、PAC-R1 (AdvReal)、PAC-R2 (AdvReal) 及色板。
 - `all_sources_cap_advreal_recolors.png`：六个来源，列依次为 CAP、AdvReal、PAC-R1 (AdvReal)、PAC-R2 (AdvReal)。

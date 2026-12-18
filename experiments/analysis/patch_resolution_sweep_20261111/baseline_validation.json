@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "artifacts_checked": 21,
+  "tensor_hashes_exact": true,
+  "metric_checks": 42,
+  "metric_max_abs_error": 0.0
+}

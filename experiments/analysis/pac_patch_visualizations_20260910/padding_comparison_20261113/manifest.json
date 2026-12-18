@@ -1,0 +1,950 @@
+{
+  "date": "2026-11-13",
+  "metrics_directory": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/analysis/p_series_advpatch_pnap_metrics_20261111",
+  "selection_file": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/analysis/psnr_ssim_five_20261018/selection.json",
+  "selection_seed": 20261018,
+  "samples": [
+    {
+      "id": "s01",
+      "image_id": "i249",
+      "image": "person_and_bike_095.png",
+      "content_xyxy": [
+        0,
+        80,
+        640,
+        560
+      ],
+      "persons": 1
+    },
+    {
+      "id": "s02",
+      "image_id": "i167",
+      "image": "person_250.png",
+      "content_xyxy": [
+        0,
+        80,
+        640,
+        560
+      ],
+      "persons": 3
+    },
+    {
+      "id": "s03",
+      "image_id": "i110",
+      "image": "person_073.png",
+      "content_xyxy": [
+        0,
+        80,
+        640,
+        560
+      ],
+      "persons": 1
+    },
+    {
+      "id": "s04",
+      "image_id": "i240",
+      "image": "person_and_bike_086.png",
+      "content_xyxy": [
+        0,
+        80,
+        640,
+        560
+      ],
+      "persons": 1
+    },
+    {
+      "id": "s05",
+      "image_id": "i197",
+      "image": "person_and_bike_029.png",
+      "content_xyxy": [
+        0,
+        80,
+        640,
+        560
+      ],
+      "persons": 2
+    }
+  ],
+  "patches": {
+    "yolov2": {
+      "advpatch": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/patches/advpatch/best.pt",
+        "sha256": "28216de97ba9c5c37aa6e624b8cd34fbbe74afa55d34759bdfe4a7740c10f57c",
+        "existing_wb_map50_pct": 12.505874065921358,
+        "selection": "best_by_training_loss"
+      },
+      "p1": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/patches/p1.pt",
+        "sha256": "e1ca47dc6f91ebe3ed9dac4215860e874e03fa552b044c9f94d648e0e3fcf34c",
+        "existing_wb_map50_pct": 28.196306563986056,
+        "selection": "best_by_training_loss"
+      },
+      "p2": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov2/patches/p2.pt",
+        "sha256": "c31f88be1919b6865da6fc102ede3f71a8b1fb8893768f3e8d224f647f76eb90",
+        "existing_wb_map50_pct": 22.479353333198386,
+        "selection": "best_by_training_loss"
+      },
+      "pnap": {
+        "path": "experiments/baselines/pnap_yolo_20261102/sources/yolov2/patches/best.pt",
+        "sha256": "027224e2d281495cc9fa7b2b41da8c855285b050c65778b22aeea10429caf038",
+        "existing_wb_map50_pct": 25.211538982366342,
+        "selection": "best_by_training_loss"
+      }
+    },
+    "yolov3": {
+      "advpatch": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/patches/advpatch/best.pt",
+        "sha256": "f6d8a98dbf53c0ad6814a0d56c05eebeb51d8a030675e35f326d52a981308af1",
+        "existing_wb_map50_pct": 19.09423238366548,
+        "selection": "best_by_training_loss"
+      },
+      "p1": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/patches/p1.pt",
+        "sha256": "e813a8cc59386d7305243df3d5ec996aeaa6b9a590c6eb98d9513e21e6545ba3",
+        "existing_wb_map50_pct": 24.46976216081083,
+        "selection": "best_by_training_loss"
+      },
+      "p2": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov3/patches/p2.pt",
+        "sha256": "e5820a9e9c831839b034f55cc4cfd8edd13faa6ce0563dd40fe715cf09d8d8e5",
+        "existing_wb_map50_pct": 23.74409112884372,
+        "selection": "best_by_training_loss"
+      },
+      "pnap": {
+        "path": "experiments/baselines/pnap_yolo_20261102/sources/yolov3/patches/best.pt",
+        "sha256": "eb13eb55aa26e604a6421ed84d05c1918133525faa4344011b3b35ba0e358767",
+        "existing_wb_map50_pct": 20.896833250379288,
+        "selection": "best_by_training_loss"
+      }
+    },
+    "yolov4": {
+      "advpatch": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/patches/advpatch/best.pt",
+        "sha256": "4bb446769e8c82b585672a011497d40a3c9a4c8c4cfcae16eb95de331b7c8335",
+        "existing_wb_map50_pct": 14.566917513287159,
+        "selection": "best_by_training_loss"
+      },
+      "p1": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/patches/p1.pt",
+        "sha256": "088242b34e60549e7667d9f01ec898a9b1d36a4e592811157929d1502dab5994",
+        "existing_wb_map50_pct": 15.4639271807092,
+        "selection": "best_by_training_loss"
+      },
+      "p2": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov4/patches/p2.pt",
+        "sha256": "adc663502d1921ea661777e5620d9b7094d6e542d55ae4a519874f998f0399aa",
+        "existing_wb_map50_pct": 13.17979975201379,
+        "selection": "best_by_training_loss"
+      },
+      "pnap": {
+        "path": "experiments/baselines/pnap_yolo_20261102/sources/yolov4/patches/best.pt",
+        "sha256": "2058ceea4633c6eabc35b0615c6b8b791ac0181e846278358e830a30891266d2",
+        "existing_wb_map50_pct": 13.131562013323194,
+        "selection": "best_by_training_loss"
+      }
+    },
+    "yolov5s": {
+      "advpatch": {
+        "path": "experiments/ours/yolov5-advpad-20260908/runs/official_pad3_20260908/patches/ap_s000_advpatch/best.pt",
+        "sha256": "bb27f8379b9b31f5bf7e02de674bdb0cf9a71b28deb795870ff73f42bcf385c3",
+        "existing_wb_map50_pct": 30.402825723050263,
+        "selection": "best_by_training_loss"
+      },
+      "p1": {
+        "path": "experiments/ours/yolov5-advpad-20260908/runs/official_pad3_20260908/patches/ap_s000_p1/best.pt",
+        "sha256": "f819616dce2aea1d3cb3229e76ed848c77b0f8220d1a0c71bcf9d34d1912c640",
+        "existing_wb_map50_pct": 38.1286666925541,
+        "selection": "best_by_training_loss"
+      },
+      "p2": {
+        "path": "experiments/ours/yolov5-advpad-20260908/runs/official_pad3_20260908/patches/ap_s000_p2/best.pt",
+        "sha256": "1b6e3286cadfdea53a373b04560a031b2bde162119912a4276db984cf0f971f8",
+        "existing_wb_map50_pct": 33.91517789756996,
+        "selection": "best_by_training_loss"
+      },
+      "pnap": {
+        "path": "experiments/baselines/pnap_yolo_20261102/sources/yolov5s/patches/best.pt",
+        "sha256": "8380b7b1119c757bc339e6495d7c7aa9540e82f61804312addd44dd26672211a",
+        "existing_wb_map50_pct": 31.53633796658611,
+        "selection": "best_by_training_loss"
+      }
+    },
+    "yolov5m": {
+      "advpatch": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/patches/advpatch/best.pt",
+        "sha256": "5356549f42f9d0ffd924db3a56b854f7ca6dd2b74d69bffa396962b06a41676c",
+        "existing_wb_map50_pct": 21.583334804361545,
+        "selection": "best_by_training_loss"
+      },
+      "p1": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/patches/p1.pt",
+        "sha256": "3970b609179010fed7cb700083cdace5bc8a760c3a7364a57402e626ad526633",
+        "existing_wb_map50_pct": 28.115472457721395,
+        "selection": "best_by_training_loss"
+      },
+      "p2": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/yolov5m/patches/p2.pt",
+        "sha256": "8243ae40701a1fd5c6c3317f2ea03df650dc9847c385595fbf27d5bdd3d073b4",
+        "existing_wb_map50_pct": 26.092393857836704,
+        "selection": "best_by_training_loss"
+      },
+      "pnap": {
+        "path": "experiments/baselines/pnap_yolo_20261102/sources/yolov5m/patches/best.pt",
+        "sha256": "3632a5dffb7b5827cb264646ca171b75330a47a7ce4fe918de3aa66c679bd889",
+        "existing_wb_map50_pct": 21.66736742833723,
+        "selection": "best_by_training_loss"
+      }
+    },
+    "fasterrcnn": {
+      "advpatch": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/patches/advpatch/best.pt",
+        "sha256": "26b7f1956f869e7f945c1d5ae4d82f052676e6164478cbcd2081ff7234ec6872",
+        "existing_wb_map50_pct": 17.852002198289803,
+        "selection": "best_by_training_loss"
+      },
+      "p1": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/patches/p1.pt",
+        "sha256": "890ad02eb923ce3ee7c5c1faeb7958ee71ec47e37d1095c1b8f2f84ae8171918",
+        "existing_wb_map50_pct": 29.855644239861473,
+        "selection": "best_by_training_loss"
+      },
+      "p2": {
+        "path": "experiments/baselines/advpatch_cap_completion_20260911/advpatch/fasterrcnn/patches/p2.pt",
+        "sha256": "360dd61a9971fd601407834074a84da2a38e2e36f173b70335ebf0a6b9a21c9b",
+        "existing_wb_map50_pct": 21.91215962511756,
+        "selection": "best_by_training_loss"
+      },
+      "pnap": {
+        "path": "experiments/baselines/pnap_yolo_20261102/sources/fasterrcnn/patches/best.pt",
+        "sha256": "a9c4cb194a1a096f0e07e90cf072a07fa1cc1f37c00b79ced5593bdfa0607a6a",
+        "existing_wb_map50_pct": 30.35853837852945,
+        "selection": "best_by_training_loss"
+      }
+    }
+  },
+  "export": "round(clip(float32_RGB,0,1)*255); content_rect is a direct crop of the same exported pixels",
+  "preview_scale": 0.5,
+  "rendered_hashes": [
+    {
+      "source": "yolov2",
+      "sample": "s01",
+      "method": "advpatch",
+      "tensor_sha256": "5a80c2514b31b8888cfb4bc3135002add7b2bb461539ca7864664a29b331e244"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s01",
+      "method": "p1",
+      "tensor_sha256": "44bdbed1b0a500bf225121e59ce03a0e56d81b029202fb46a139e76f6164772e"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s01",
+      "method": "p2",
+      "tensor_sha256": "efe91e9ec5f8bdab3b68af3a44cadfad3502e8135573555b716fb996ff1c36e6"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s01",
+      "method": "pnap",
+      "tensor_sha256": "50730fde976b955fa9f1ff7f95540726c96a45995ecc887f33d55897ff697cad"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s01",
+      "method": "advpatch",
+      "tensor_sha256": "c2f1ea524394f01ef0f063b0814e8237c09e73f202e057a955eb820c985ae9a5"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s01",
+      "method": "p1",
+      "tensor_sha256": "0104be2dff2e75a2f0f3da0b4cf5c02ea8e71053562ea9016d21730d42a7630a"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s01",
+      "method": "p2",
+      "tensor_sha256": "22bba4258270ae646b1f16df3e9f2f21231869d955f1d940208cf9f067d2a640"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s01",
+      "method": "pnap",
+      "tensor_sha256": "c333df3e370c4f2f9215e8fc1bceed459a1c0aa4c24e3cc08e50e0519ab01d5a"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s01",
+      "method": "advpatch",
+      "tensor_sha256": "79b4a66fa624fb9a4c136f4fffe08b51072083e3decebd413ef6356f9d6c0815"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s01",
+      "method": "p1",
+      "tensor_sha256": "78525d8400b1bca6e1278cb56251fdcb903b59998fb3fb1365dd5fab3cc019d8"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s01",
+      "method": "p2",
+      "tensor_sha256": "18fd36b82b9a125c637102f599dfdeaf0b2a41c730cfba19c0f8b46795d4385f"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s01",
+      "method": "pnap",
+      "tensor_sha256": "ab1c2ee7c8a667fa2dab374e1a367717afe3bbd09107289e17d4d334e0fe7463"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s01",
+      "method": "advpatch",
+      "tensor_sha256": "8bcac91d1332c76b059863f23a2b3fba4479b6e3234b542301c2d7630c63fd51"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s01",
+      "method": "p1",
+      "tensor_sha256": "e7df07fff2c97a210084cdf08908d5ec4f1590cd0f83f9c225a66ed3f5213141"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s01",
+      "method": "p2",
+      "tensor_sha256": "410321585140dc2c1f74f9eed547f76b54a1c49d3b5bdd6e6ec898df42a8d9d7"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s01",
+      "method": "pnap",
+      "tensor_sha256": "fcd7565f93ee8141a7add607f8d23fc75df5aa9dd3962d774d4ff0200ccbfc86"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s01",
+      "method": "advpatch",
+      "tensor_sha256": "22e509201a03208e83cafbdfb21acd7e199128b1960efbd36997cb39278f3049"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s01",
+      "method": "p1",
+      "tensor_sha256": "6aed8d20bdf56c77d374472b8ded170c68c97f79ee845495f7c88c85181ef2ab"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s01",
+      "method": "p2",
+      "tensor_sha256": "0c93bd46c1c5900af7337a44ade7adfe486074bac71dc8c601e9870c358b9a07"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s01",
+      "method": "pnap",
+      "tensor_sha256": "963f69b6320b1cf1360e706e44386cdce853a2cc0be8000fa6632bf9f88745eb"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s01",
+      "method": "advpatch",
+      "tensor_sha256": "f04d63b32a48bd0b256a4d61bdcee9d924e9349774708f1d66e4a6a910204783"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s01",
+      "method": "p1",
+      "tensor_sha256": "dd8e944aa8d948739f826170b5ee2d984c65798da96ea65b88e740391bb0b03f"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s01",
+      "method": "p2",
+      "tensor_sha256": "37682080a7d6637f8c479d5ab12917c73955b904e2294d10da80c3e713bc1c1a"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s01",
+      "method": "pnap",
+      "tensor_sha256": "ba07ff76658f73f8202d56e710bcd38a111d9bfe7e6319cd7a2af20c957d0867"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s02",
+      "method": "advpatch",
+      "tensor_sha256": "2d512a76c8b31762d2e65e466385b2a086a0590ad847e7d60e07c81b27a34821"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s02",
+      "method": "p1",
+      "tensor_sha256": "0a2c401f8301de2b3796baf3a0b9da837355594b310e98c8555520242166f003"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s02",
+      "method": "p2",
+      "tensor_sha256": "0a8133a9d93fbf6df1152c9a84cba2c07a4eb68c5a38ce5cd902fcd8f230ca6e"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s02",
+      "method": "pnap",
+      "tensor_sha256": "560b34dc7b9d12362828cc86d72a83849b3fe51ed8590bff02186fa78b27afae"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s02",
+      "method": "advpatch",
+      "tensor_sha256": "542ca41d856301bc8fbdc6010f229b1c4a5d6e6ed7600ed3388ef65cfd140fb5"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s02",
+      "method": "p1",
+      "tensor_sha256": "ff12fd96d1aa49db45f4d8c6420c84c5c701d8b1654780e0c87c33df60ea8f5b"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s02",
+      "method": "p2",
+      "tensor_sha256": "2583d10fc0179914f76e82da16195c72e864ba2d24d028bed51c7856c9c16414"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s02",
+      "method": "pnap",
+      "tensor_sha256": "4fe191324bf6b149f436327a3063842f3412d59699563766276153b7c070aa01"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s02",
+      "method": "advpatch",
+      "tensor_sha256": "e260dfc6fc4efdf78f83f9995b30fece89e863f474c80bb47edc6900183ef978"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s02",
+      "method": "p1",
+      "tensor_sha256": "d4517c4608805e3b2cea09a469a60b502bb0d7a6d2bc021a89afb661924816bf"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s02",
+      "method": "p2",
+      "tensor_sha256": "2aea8154566ead5ba56f7a0ff1fd3d09327060d359acc4fed3fc6c5b10b01588"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s02",
+      "method": "pnap",
+      "tensor_sha256": "b6b5c19c615eee23fb715e3556274862edc25da788af8fec71b2f37cfadb4948"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s02",
+      "method": "advpatch",
+      "tensor_sha256": "8e58dc41e004f1e10de0f2df80bd87b621eb95f7204ef2734057e2b538f90ef3"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s02",
+      "method": "p1",
+      "tensor_sha256": "088f08314c02a0052fc81c16375873d345e6e9aec147093e582957c1feaa032b"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s02",
+      "method": "p2",
+      "tensor_sha256": "d927bd82aec5337a561978a3eb4ff34ca7d0c075ea0abd7fb04b1a0532ffcefd"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s02",
+      "method": "pnap",
+      "tensor_sha256": "be7922110555bf975e0a92f646151b8398ab098b735128023d113c8632db142f"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s02",
+      "method": "advpatch",
+      "tensor_sha256": "6a640714332e53431ad9063ea40a8a077734db90dcee9a006f0c3f25990781ab"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s02",
+      "method": "p1",
+      "tensor_sha256": "44bb463860b1e5f8199156a4f84a65f1b970c0572918754a5e5a3db3f92f3063"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s02",
+      "method": "p2",
+      "tensor_sha256": "f246dce8c55487efeabec477eae98c3c4235a76111ed6949f3abc044087ffaa2"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s02",
+      "method": "pnap",
+      "tensor_sha256": "9b3ccc79ace1e91c456e02d4085f442618177bd505a04d9a754b6ffdde64d2a9"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s02",
+      "method": "advpatch",
+      "tensor_sha256": "21d5f930396065a98fa10da1a5763495bfc60e4864448d81c6057235b28f20e7"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s02",
+      "method": "p1",
+      "tensor_sha256": "ff4dd7511d05985efc62eead31cd23400347cf545c44a873d0baf4aedfa9143f"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s02",
+      "method": "p2",
+      "tensor_sha256": "e84e7993d911cd5f00e448bc4dc26a50d46314a55d70f9600eadb54d028334f2"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s02",
+      "method": "pnap",
+      "tensor_sha256": "a29d3d6636781932d7cf81baa5b460becd44b78f6821cb38ff4f3c99ea4008c6"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s03",
+      "method": "advpatch",
+      "tensor_sha256": "19b637a069f671b1d076a243eb0301bba067733eba8d2bb261eb4e5bf504f984"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s03",
+      "method": "p1",
+      "tensor_sha256": "d80141b4e79f1d68aeee455cc5a19d75f3860a45e7a3fca5a492db53d83b15a0"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s03",
+      "method": "p2",
+      "tensor_sha256": "bacea51a5e3f256fb9291c1d68eb0e80653bd39278bf2bb5740aa343bcb474dd"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s03",
+      "method": "pnap",
+      "tensor_sha256": "ff45bda07c39beb6ca764cb8304792ddd608f35aee8e5d21364a388f35848e36"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s03",
+      "method": "advpatch",
+      "tensor_sha256": "78257ab591e81bbff562af5b3183119714867bfc09cfd737b72a99f549754bf1"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s03",
+      "method": "p1",
+      "tensor_sha256": "3597f596d78968cba3df2f03245c7917d9cf0ea6ef84e7f8a17db947cdea5ed4"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s03",
+      "method": "p2",
+      "tensor_sha256": "0b84ea8ad3880f09fa4d1f42d95cc435b09fb98c79ae72f33abc0bcedd927fd9"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s03",
+      "method": "pnap",
+      "tensor_sha256": "0dec74641ede3cbf4631372e546f0c272be1bfc67a9b086c3d25f98cdfbebad4"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s03",
+      "method": "advpatch",
+      "tensor_sha256": "9f41d38a3ddbde9c6b65fe053d1495c90234b8d9e03421bd0507103315343b29"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s03",
+      "method": "p1",
+      "tensor_sha256": "f11f0deb12c2a7afc30ff01342197b06600f169d109dfa2fd23546a5d67da7cc"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s03",
+      "method": "p2",
+      "tensor_sha256": "da700854fe0641b5ed59132bff3d1e7bfc08871acb41be3b21ad5856d1f7504a"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s03",
+      "method": "pnap",
+      "tensor_sha256": "2249d53be1abbed0641a9a793e9e265caf3cbf019b1177ffd3d99ebea0a3f147"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s03",
+      "method": "advpatch",
+      "tensor_sha256": "203cba3cdbfa1b928baf8010c0cdd8e87358571fffe60b9b23b50895f8b63d9d"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s03",
+      "method": "p1",
+      "tensor_sha256": "568eee8bd08ad25a2c68573124f409f4db61b7b01de7a5a9b87ddd1da02759b3"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s03",
+      "method": "p2",
+      "tensor_sha256": "628bdac1b923b36c7257a613df5cdcf419a84a1d92bb55525a55405b663356d8"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s03",
+      "method": "pnap",
+      "tensor_sha256": "89a1337e69434171d394554ed54250d8c912e7b50ddafb8d91db9b187fff9039"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s03",
+      "method": "advpatch",
+      "tensor_sha256": "0623dd23fb97d81670e1ece6725af5363f27e2f806b2838e75424db979b1ad6b"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s03",
+      "method": "p1",
+      "tensor_sha256": "4452dac3328af677ad87daf25ed6149f8573688e807884b726bc143693c48429"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s03",
+      "method": "p2",
+      "tensor_sha256": "b9802f138b0083d4b55008fafba50aeb5c167c8675dc4dd5572876f1f2396a93"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s03",
+      "method": "pnap",
+      "tensor_sha256": "5f717d1c304c54543e5f6d26fe95c9b5ab7f14fd8881e512f9e838e66b8b449b"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s03",
+      "method": "advpatch",
+      "tensor_sha256": "4367dab1277e5da06c02e79f18c27c6ffb8cff561b3383213a6268dc680abc7e"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s03",
+      "method": "p1",
+      "tensor_sha256": "cc7020d39c775a89b28274ae578b59a35ea36498b75420de73f77362d037e400"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s03",
+      "method": "p2",
+      "tensor_sha256": "3ec87e3b64a2dd9c25c8745cf7679f2cf76894313fe8856f4f83802774ca42f6"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s03",
+      "method": "pnap",
+      "tensor_sha256": "be294fe39300d6159acfbe170e969243ccbe4438e59b6a9b15a3faa8618c55c8"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s04",
+      "method": "advpatch",
+      "tensor_sha256": "3e78b1f2f13327b021c7065f1fd8f0cce3c9f1156db52bf3609b938ed191ca1d"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s04",
+      "method": "p1",
+      "tensor_sha256": "410e33d5ddfb20e6692506ad23bb381c6b48d6e29d1d3c048396c872231b40cf"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s04",
+      "method": "p2",
+      "tensor_sha256": "ddf65acbb18f9367e48068763b5d35411731bf71ab55167998ee749cd874e48c"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s04",
+      "method": "pnap",
+      "tensor_sha256": "507019c767bd2136c06e629697d78d1916d349e2556a642783a17ef4b166c47d"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s04",
+      "method": "advpatch",
+      "tensor_sha256": "7e7d868cf9755c5036bbe98e64652f601adee650bafaf679ed6dd6a498018d5a"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s04",
+      "method": "p1",
+      "tensor_sha256": "bd4dede66cb5db1ed03dbd086ae95f228be724fec5ee4f0c4e047e6294d44d2a"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s04",
+      "method": "p2",
+      "tensor_sha256": "0545480589e5ce298c66686645fdb464523326d056fedd6a4459b23e6cbcd86b"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s04",
+      "method": "pnap",
+      "tensor_sha256": "9ae09f400487478c81f508a3834cc406f33f9d17a3dffd8875206099f9736fca"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s04",
+      "method": "advpatch",
+      "tensor_sha256": "9202eb02d9ad31133e696e4f97d84e49f26034122acf269e35e46c016b2238af"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s04",
+      "method": "p1",
+      "tensor_sha256": "ecf0bcedeb341f776172818f3b62e30fb5a2aff2e320b2aea5711f13cf60b5d4"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s04",
+      "method": "p2",
+      "tensor_sha256": "c5b861687458f3cc88aca1711c8503f373253b73571154b369d480729b9161aa"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s04",
+      "method": "pnap",
+      "tensor_sha256": "6d17597b14bfe936039becd8304597e1c1164d46e872d4b2eaa69b1046bfcba7"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s04",
+      "method": "advpatch",
+      "tensor_sha256": "02c98ff2c35d0bf12e97dfdbe8b206382a345cca0cf09c520bb86602086b26f3"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s04",
+      "method": "p1",
+      "tensor_sha256": "ebd8bf0e1692270cb726c9ba06047ec2104b1a657c5cddbd8606ff1c5a5896a0"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s04",
+      "method": "p2",
+      "tensor_sha256": "3e75c7e91d946be82a19cedb006de5da2b535c7d1669c80f9196e742647394d7"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s04",
+      "method": "pnap",
+      "tensor_sha256": "02cafa476cb8c40ed49a543ed3c6ae6682b2d5b5c59ccd5d139a5bbc98d63d32"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s04",
+      "method": "advpatch",
+      "tensor_sha256": "8af6f34d4cb989ea5c96ea35f52ef1adb5a0c847cda7fa8067c585ab74e1eab9"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s04",
+      "method": "p1",
+      "tensor_sha256": "27fff4294beaec7ff1cfed073abb4aac728440852b47fca086960179a997002d"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s04",
+      "method": "p2",
+      "tensor_sha256": "9b813238ca878e806902a02a66fdd5746eca8f6bb5ab99e73a66bd7eb5a44494"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s04",
+      "method": "pnap",
+      "tensor_sha256": "35823917679196717b8b70b8d08b475688b1fcd4542992750f470202238c5c7c"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s04",
+      "method": "advpatch",
+      "tensor_sha256": "f971ed5a8e527d3cadfb1c9ce2a25a7ed8fcfe6304804fd812960b9c5988a783"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s04",
+      "method": "p1",
+      "tensor_sha256": "70155323b74777d082a23c67d579a15d29c6f9b7163f62d21e77a8c652500b12"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s04",
+      "method": "p2",
+      "tensor_sha256": "1deeaf7898739a0372c553ef21d8326356df75040f32edb1e29772ac6bdc470e"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s04",
+      "method": "pnap",
+      "tensor_sha256": "8a2b5454f5025c843c0d34e66685997a8bdecca2a4c1982974422384da9b36a0"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s05",
+      "method": "advpatch",
+      "tensor_sha256": "5ff62cd66b9bbb9bdb8977e3b75b593a516fa6e7c63a464f8270bbdc2c834665"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s05",
+      "method": "p1",
+      "tensor_sha256": "ab7be24d48cfa9b233feefbd04ed3810426b47a9bb7096971be2c39e0d545887"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s05",
+      "method": "p2",
+      "tensor_sha256": "30cbe48cf7a55bdeb3d00322f60078d247d8741b700453f0febb8f7be9ecc2b9"
+    },
+    {
+      "source": "yolov2",
+      "sample": "s05",
+      "method": "pnap",
+      "tensor_sha256": "63333917b828719fe7e9d7712d2d4b97fef84e1399636037c705bee070d506ea"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s05",
+      "method": "advpatch",
+      "tensor_sha256": "4987b17ff7a04fe8aa742668bb28fde25e28233c489a250f39eaccb80e6998bf"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s05",
+      "method": "p1",
+      "tensor_sha256": "9d4f34adc20ab422b517b7742db31736b2ab47e908e6755ba4cabfed0e7eee5c"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s05",
+      "method": "p2",
+      "tensor_sha256": "874ec8a9b5e02aac424da3618be6c400456dd4da451e22d54535a8c60f1a08ed"
+    },
+    {
+      "source": "yolov3",
+      "sample": "s05",
+      "method": "pnap",
+      "tensor_sha256": "befb2d9785d4f30ffb69b33cddade5b8cc685ec3cb7f57b442fb37ff231ed851"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s05",
+      "method": "advpatch",
+      "tensor_sha256": "1022da41c4cf70aa60a3db6db0e1972d74c8a337d65bc051a9720ef8f9f116b6"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s05",
+      "method": "p1",
+      "tensor_sha256": "1802b4b554dad1093d4a2ca489ca1326e8cfb6160376d4f6c1450c54951a4ff6"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s05",
+      "method": "p2",
+      "tensor_sha256": "7022ae9fbb7d9359ce4c8887d52ac9c5ed95102943016b0da2ee33df133881cc"
+    },
+    {
+      "source": "yolov4",
+      "sample": "s05",
+      "method": "pnap",
+      "tensor_sha256": "13db0ecb26c2bc27f83de14b83af139d3f902fec8e0e8a703b2f7a14ae6117d9"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s05",
+      "method": "advpatch",
+      "tensor_sha256": "dfd1387f5bf3670157c24c26c9cfaeba68e3dfe3ca037340790fb2f077252f36"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s05",
+      "method": "p1",
+      "tensor_sha256": "28187fbfcdc0d29880b67529e396b8a4de7d3ff2356334dc9519a559e068c772"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s05",
+      "method": "p2",
+      "tensor_sha256": "f2a5de9d1315a2cfb0f9fd96369e6887c64e15e8f4f391c6b481cfc1ec02113f"
+    },
+    {
+      "source": "yolov5s",
+      "sample": "s05",
+      "method": "pnap",
+      "tensor_sha256": "85bc3f2d6e33cb912652e44f255cdf392d7ea092351cfff9b95ffc9d22112dc4"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s05",
+      "method": "advpatch",
+      "tensor_sha256": "fc942f9ffd20efe74f2cb70108030e522df8d50cf95412377988af1edfc7b8b8"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s05",
+      "method": "p1",
+      "tensor_sha256": "77104422bd2edb345a982fd74dfd83886c6d816a8a4ac25f4139c014367c0761"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s05",
+      "method": "p2",
+      "tensor_sha256": "e3dff198e8f70cf0216ef7333a8b6149866779731c263be5c3f8a3879a36984a"
+    },
+    {
+      "source": "yolov5m",
+      "sample": "s05",
+      "method": "pnap",
+      "tensor_sha256": "49836da2cdfb2f02b09d9aecc91c02d6d13c2d7aa949f8b4ae138fe28211c6fc"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s05",
+      "method": "advpatch",
+      "tensor_sha256": "330ec749094ad3c0fb4a4ccac36d9d7a1cd472bc6df83a205523621674664d45"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s05",
+      "method": "p1",
+      "tensor_sha256": "4821178f911d4fcd098939fccd41ef2c5c843536cef251d6fd61c0f0cc2a927f"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s05",
+      "method": "p2",
+      "tensor_sha256": "e3707d0f18432aa9dd16a187ca9733d0bfcc60d9fefed120cd7937b3f106922e"
+    },
+    {
+      "source": "fasterrcnn",
+      "sample": "s05",
+      "method": "pnap",
+      "tensor_sha256": "08bf1f0e8566c4f0746da653787034534d01d87577c2ada07e50bb16b91ff3ff"
+    }
+  ]
+}

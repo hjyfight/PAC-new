@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "images": 288,
+  "person_boxes": 589,
+  "patches": 3,
+  "image_method_pairs": 864,
+  "all_image_label_patch_hashes_verified": true,
+  "all_clean_tensors_equal_roi_run": true,
+  "all_attacked_tensors_equal_roi_run": true,
+  "outside_patch_unchanged": true,
+  "independent_csv_aggregation_max_abs_error": 3.552713678800501e-15,
+  "saved_tensor_metric_checks": 6,
+  "saved_tensor_metric_max_abs_error": 0.0,
+  "elapsed_seconds": 58.59221096406691,
+  "output_sha256": {
+    "per_image.csv": "d944187d378fc080d97d43fcc29ced10e170982d2970e4d294410ed2cae96855",
+    "summary.csv": "6c842b1340496bcfa1a8607b707e4b1e4172cd77d3b4d2aceca8a1c9d3a895c2",
+    "roi_vs_full.csv": "4826b0f71e85550f092ba3fa29acd67002429e693e97a4493cf0410c23b99100"
+  }
+}

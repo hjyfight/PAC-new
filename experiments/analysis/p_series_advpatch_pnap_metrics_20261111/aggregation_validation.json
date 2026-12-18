@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "all_summary_means_recomputed": true,
+  "roi_to_image_means_checked": 6912,
+  "eligible_targets": 589,
+  "per_image_rows": 20736,
+  "per_person_rows": 14136,
+  "bootstrap": {
+    "seed": 20261111,
+    "draws": 2000,
+    "unit": "image, paired",
+    "sources": "fixed"
+  },
+  "analyze_sha256": "744a68d3b959daa09bacd5ba0eae1c95985882d38153486009d502b6bd62dac3",
+  "output_sha256": {
+    "overall_summary.csv": "9d95c8fc4af537f2f5fc326eda575e4a87843c4b52fc016b3db0b3d3fc928770",
+    "paired_differences.csv": "8adc14077c97eb0de907f05601cb9681c05a71af2632011a65d262ef0583c1c9",
+    "comparison_roi.csv": "bc099b48b4d8ba9c01e545e3eb9b214c31c2253271416291da0381b2a5385e0d",
+    "report.md": "c268801119dc8e2393335d0ff36291d06a8af17e342fe60a6f21543103af0e80",
+    "table_roi_overall.tex": "b74cd96268dc2eda864b5621af800fc23847802deb91985e70c8d13bf5ec8424",
+    "per_person.csv": "ec3f8457261f7aebcc345f7b1f76ecdbc837f15ae522bb38662f1f41fb744dde",
+    "summary.csv": "7a58a2caaacbcbc7cb12412329114f91eb4df2b33ff3889c81335f37a07ea244",
+    "per_image.csv": "012256acf4069e60b2f974068bbf72e28a1f403fae5f314e024c032c4bed2587"
+  }
+}

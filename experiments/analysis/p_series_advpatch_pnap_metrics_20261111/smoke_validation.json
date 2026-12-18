@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "images": 5,
+  "rendered_arrays_exact": true,
+  "scores_checked": {
+    "psnr_db": 45,
+    "ssim": 45,
+    "lpips": 30
+  },
+  "max_absolute_error": {
+    "psnr_db": 3.552713678800501e-15,
+    "ssim": 0.0,
+    "lpips": 2.689659595489502e-06
+  },
+  "patches_verified": 24,
+  "image_label_pairs_verified": 288,
+  "recolor_max_abs_error": {
+    "yolov2/p1": 0.0,
+    "yolov2/p2": 0.0,
+    "yolov3/p1": 0.0,
+    "yolov3/p2": 0.0,
+    "yolov4/p1": 0.0,
+    "yolov4/p2": 0.0,
+    "yolov5s/p1": 0.0,
+    "yolov5s/p2": 0.0,
+    "yolov5m/p1": 0.0,
+    "yolov5m/p2": 0.0,
+    "fasterrcnn/p1": 0.0,
+    "fasterrcnn/p2": 0.0
+  }
+}

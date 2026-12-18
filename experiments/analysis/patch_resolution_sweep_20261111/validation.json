@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "resolutions": [
+    640,
+    512,
+    416,
+    320
+  ],
+  "images_per_artifact": 288,
+  "person_boxes": 589,
+  "paper_artifacts": 3,
+  "trained_artifacts": 18,
+  "new_image_method_pairs": 18144,
+  "reused_640_image_method_pairs": 6048,
+  "all_image_label_patch_hashes_verified": true,
+  "outside_patch_unchanged": true,
+  "baseline_validation": {
+    "passed": true,
+    "artifacts_checked": 21,
+    "tensor_hashes_exact": true,
+    "metric_checks": 42,
+    "metric_max_abs_error": 0.0
+  },
+  "independent_aggregation_max_abs_error": 3.552713678800501e-15,
+  "elapsed_seconds": 237.40018471796066,
+  "output_sha256": {
+    "per_image.csv": "b76e461c3dcec9e135a3eb97b690e6459c4f082949e3f60848ac5b9d2b1b4b79",
+    "summary.csv": "66f385d9363d7bf75233db7f9d8ce8072f76e1270afd9e0052d49d42717324c2",
+    "summary_by_source.csv": "58bfbaaa3227872ffa17ecc302b9e1ed36e1f52afb384a7d3c25de0cdbd62004"
+  }
+}

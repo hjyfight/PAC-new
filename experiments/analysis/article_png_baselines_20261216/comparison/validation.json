@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "sources": 6,
+  "methods": 8,
+  "patches_verified": 48,
+  "image_method_pairs": 13824,
+  "per_image_rows": 27648,
+  "per_person_rows": 28272,
+  "protocols_match": true,
+  "all_means_independently_verified": true,
+  "output_sha256": {
+    "report.md": "aab5176a22825dcaa095504d6b3290849cb06dba0797482bb1dfe21d8be58916",
+    "patch_images.csv": "2e9b693be148b306d9d451a67d67ad3bdb8adce84ff0ec72f6d2f511599eeeb5",
+    "table_roi.tex": "847e3c71f05a7e829188cd3aa401eeaf76214d06c3d0927a9f4a79ebe1039a90",
+    "per_image.csv": "6f24016f419c181acc250e9fde158deaf89b4885e23839958ee094a7fbd137fb",
+    "summary.csv": "2de6f1f98c502edff7a298a50ac3fa8afbff7d7dee990f5b7beb107bd7413276",
+    "protocol.json": "585e612769331baff4b0f671495c2043de11879dc2326d7f53a5684762c735d9",
+    "overall_summary.csv": "c18aa96539e5d27ff421fcc473b55cc0226de50904d61543f6984597098ac6b0",
+    "table_content.tex": "b64bc29d3d511df346aa17e92f9282e587a829d18a25955e91639b851f3b6285",
+    "per_person.csv": "80c32de7c89818016d143e048834e33202b550ea5cc14e5f39fcb51d5963f978"
+  }
+}

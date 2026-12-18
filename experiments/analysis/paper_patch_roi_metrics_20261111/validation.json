@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "images": 288,
+  "person_boxes": 589,
+  "eligible_person_rois": 589,
+  "excluded_rois": 0,
+  "image_method_pairs": 864,
+  "person_method_pairs": 1767,
+  "all_image_label_hashes_verified": true,
+  "clean_tensors_equal_previous_evaluation": true,
+  "roi_geometry_equal_previous_evaluation": true,
+  "patch_support_equal_previous_evaluation": true,
+  "outside_patch_unchanged": true,
+  "metric_self_controls_passed": true,
+  "elapsed_seconds": 52.84179926593788,
+  "output_sha256": {
+    "per_image.csv": "39c1fd00e119bd7c3acdc86c026b640669863f689d7127f6120ceaca9b3fee4d",
+    "per_person.csv": "1c72429723e41db5454f2eb0afbcfd10cdd07fb28f7ff79494e02111f96450fd",
+    "summary.csv": "f587519b6275deb572ee5b4b0a588acbb1ed4a21e97a80c2ea9bc1ecdb38ccfe",
+    "paired_differences.csv": "19f33b6469dc1098129180423b0dac3d5103d8c4da142e467b832e384274e8a4"
+  }
+}

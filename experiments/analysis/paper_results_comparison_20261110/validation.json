@@ -1,0 +1,46 @@
+{
+  "raw_attack_metrics_checked": 504,
+  "raw_gray_metrics_checked": 6,
+  "current_method_means_checked": 14,
+  "cells_per_method": {
+    "WB": 6,
+    "BB": 30
+  },
+  "map50_equality_tolerance_pp": 1e-09,
+  "metric_protocol_field_distributions": {
+    "images": {
+      "288": 504
+    },
+    "targets": {
+      "589": 504
+    },
+    "imgsz": {
+      "640": 504
+    },
+    "batch_size": {
+      "8": 504
+    },
+    "conf_thres": {
+      "0.001": 504
+    },
+    "nms_iou": {
+      "0.6": 504
+    },
+    "max_det": {
+      "300": 504
+    },
+    "eot": {
+      "False": 504
+    },
+    "patch_area_fraction": {
+      "0.25": 504
+    }
+  },
+  "paper_WB_cells_parsed": 60,
+  "paper_transfer_cells_parsed": 180,
+  "paper_TSEA_cells_parsed": 18,
+  "arithmetic_issues_above_0_01": 11,
+  "paper_Yolov5_source_assumption": "yolov5s",
+  "models_rerun": false,
+  "training_rerun": false
+}

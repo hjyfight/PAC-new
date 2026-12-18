@@ -1,0 +1,12 @@
+table,method,source,target,kind,printed_value,recomputed_or_other_table_value,difference,paper_line
+table3,AdvPatch,yolov2,,decrease_mean,36.11,39.47,-3.3599999999999994,642
+table3,PAC-P1,yolov3,yolov3,diagonal_vs_table1,39.3,39.9,-0.6000000000000014,645
+table3,AdvPatch,yolov3,,decrease_mean,42.21,44.42666666666667,-2.2166666666666686,648
+table3,NAP,yolov4,,row_mean,50.79,51.95666666666667,-1.1666666666666714,653
+table3,NAP,yolov4,yolov3,decrease_vs_inferred_clean,43.0,36.00000000000001,6.999999999999993,653
+table3,AdvPatch,yolov4,,decrease_mean,43.31,50.830000000000005,-7.520000000000003,654
+table3,AdvPatch,yolov5s,,decrease_mean,35.02,39.25833333333333,-4.23833333333333,660
+table3,PAC-T1,yolov5m,,decrease_mean,37.21,34.21333333333333,2.9966666666666697,662
+table3,AdvPatch,yolov5m,,decrease_mean,53.62,59.821666666666665,-6.201666666666668,666
+table3,AdvPatch,fasterrcnn,,decrease_mean,19.91,30.72666666666667,-10.81666666666667,672
+new_baseline,PAC-P1,yolov4,,row_mean,10.25,9.913333333333332,0.3366666666666678,697

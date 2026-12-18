@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "patch_pngs_verified": 30,
+  "image_label_pairs_verified": 288,
+  "clean_tensor_matches_previous": true,
+  "geometry_matches_previous": true,
+  "generated_pngs_match_tensor_export": 30
+}

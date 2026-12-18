@@ -1,0 +1,19 @@
+method,source,target,paper_map50_pct,current_map50_pct,delta_pp,paper_line,metrics_path
+T-SEA,yolov4,yolov4,6.45,5.469700315386737,-0.9802996846132634,698,experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov4/best_raw/metrics.json
+T-SEA,yolov4,yolov5s,4.9,3.215298523782395,-1.6847014762176054,698,experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov5s/best_raw/metrics.json
+T-SEA,yolov4,fasterrcnn,9.84,35.16733343576445,25.327333435764448,698,experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/fasterrcnn/best_raw/metrics.json
+T-SEA,yolov5s,yolov4,4.74,29.912090657698204,25.172090657698206,701,experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov4/best_raw/metrics.json
+T-SEA,yolov5s,yolov5s,2.38,3.9460279198157395,1.5660279198157396,701,experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov5s/best_raw/metrics.json
+T-SEA,yolov5s,fasterrcnn,6.2,54.654167142765154,48.45416714276515,701,experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/fasterrcnn/best_raw/metrics.json
+T-SEA,fasterrcnn,yolov4,1.82,5.689511357638567,3.869511357638567,704,experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov4/best_raw/metrics.json
+T-SEA,fasterrcnn,yolov5s,1.94,1.3900738354764315,-0.5499261645235685,704,experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov5s/best_raw/metrics.json
+T-SEA,fasterrcnn,fasterrcnn,2.62,7.980525677033847,5.360525677033847,704,experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/fasterrcnn/best_raw/metrics.json
+"PAC(T-SEA, Bc1)",yolov4,yolov4,8.14,6.47916885697968,-1.6608311430203209,697,experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov4/best_bc1/metrics.json
+"PAC(T-SEA, Bc1)",yolov4,yolov5s,5.36,4.425717890683457,-0.934282109316543,697,experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/yolov5s/best_bc1/metrics.json
+"PAC(T-SEA, Bc1)",yolov4,fasterrcnn,16.24,34.82057786755705,18.58057786755705,697,experiments/baselines/tsea_nap_20260912/tsea/yolov4/eval/fasterrcnn/best_bc1/metrics.json
+"PAC(T-SEA, Bc1)",yolov5s,yolov4,4.17,30.081281531873007,25.91128153187301,700,experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov4/best_bc1/metrics.json
+"PAC(T-SEA, Bc1)",yolov5s,yolov5s,2.96,9.555880515807724,6.595880515807724,700,experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/yolov5s/best_bc1/metrics.json
+"PAC(T-SEA, Bc1)",yolov5s,fasterrcnn,7.7,53.33223702086776,45.632237020867755,700,experiments/baselines/tsea_nap_20260912/tsea/yolov5s/eval/fasterrcnn/best_bc1/metrics.json
+"PAC(T-SEA, Bc1)",fasterrcnn,yolov4,1.92,6.127979870661946,4.207979870661946,703,experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov4/best_bc1/metrics.json
+"PAC(T-SEA, Bc1)",fasterrcnn,yolov5s,2.02,2.0129505453510625,-0.00704945464893747,703,experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/yolov5s/best_bc1/metrics.json
+"PAC(T-SEA, Bc1)",fasterrcnn,fasterrcnn,3.03,14.080633184506542,11.050633184506543,703,experiments/baselines/tsea_nap_20260912/tsea/fasterrcnn/eval/fasterrcnn/best_bc1/metrics.json

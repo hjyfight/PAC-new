@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "clean_tensors_match_full_evaluation": 5,
+  "attacked_tensors_match_full_evaluation": 120,
+  "patches_sha256_verified": 24,
+  "png_files_roundtrip_verified": 250,
+  "outside_patch_unchanged": true,
+  "content_pngs_are_exact_crops": true,
+  "metrics": "read from completed evaluation; not recomputed"
+}

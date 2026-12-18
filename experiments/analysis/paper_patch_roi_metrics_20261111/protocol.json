@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-11",
+  "dataset": "INRIA official Test split (named val in local YAML)",
+  "images": 288,
+  "person_boxes": 589,
+  "artifacts": {
+    "advpatch_paper": {
+      "label": "AdvPatch (paper raw.png)",
+      "path": "article/images/main/raw.png",
+      "sha256": "76de275efd061e35996de36b70d7b6e5d405cd1d60ff6207c178408d053003a2",
+      "width": 288,
+      "height": 288,
+      "mode": "RGB",
+      "provenance": "user identified as paper patch"
+    },
+    "p_series_59": {
+      "label": "P series (59_0.45.png)",
+      "path": "article/images/main/59_0.45.png",
+      "sha256": "8453f0fa132aa52d8b4d0235476d4b0a66919c9a890c383aa0c0ab593b1b974f",
+      "width": 288,
+      "height": 288,
+      "mode": "RGB",
+      "provenance": "user identified as paper patch"
+    },
+    "p_series_62": {
+      "label": "P series (62_0.419.png)",
+      "path": "article/images/main/62_0.419.png",
+      "sha256": "cf7e74c4ae5935a73a219e12f0ae560f2c8ebebb36889e6cec60e3eb326e2be7",
+      "width": 288,
+      "height": 288,
+      "mode": "RGB",
+      "provenance": "user identified as paper patch"
+    }
+  },
+  "reference": "same clean image, corresponding GT person ROI",
+  "preprocess": "PIL RGB -> center pad original size to square with RGB 127 -> PIL bilinear 640x640",
+  "patch_area_fraction_of_person_box": 0.25,
+  "placement": "square patch centered on each GT person box",
+  "test_eot": false,
+  "patch_input": "user PNG RGB uint8 / 255 -> float32; native 288x288; bilinear resize directly to placement size",
+  "metric_input": "exact float32 rendered tensors promoted to float64, not exported PNG previews",
+  "region": "all GT person ROIs; floor/ceil bounds clipped to 640; minimum width and height 11",
+  "psnr": "RGB data_range=1; -10 log10(mean squared pixel error), individually for each ROI",
+  "ssim_parameters": {
+    "data_range": 1.0,
+    "channel_axis": -1,
+    "win_size": 11,
+    "gaussian_weights": true,
+    "sigma": 1.5,
+    "use_sample_covariance": false,
+    "K1": 0.01,
+    "K2": 0.03
+  },
+  "aggregation": "average eligible person scores within each image, then equally average 288 images",
+  "training_sources": "one user-supplied artifact per method; no six-source averaging",
+  "metric_code_path": "experiments/analysis/p_series_advpatch_pnap_metrics_20261111/pixel_metrics.py",
+  "metric_code_sha256": "079aba7d8ffdc971a373f898bd1ebc41fd15b0997707b0ae6aa8db956b1d3d9a",
+  "renderer_code_sha256": {
+    "utils/dataloaders.py": "2fd3625df7153113a677718452205dc86db9bc9c928da9834aca9c498705268c",
+    "utils/patch.py": "d390c5bd34ab14b3dd6915eec08bd877a11a9c8b1824830946aea806f07633f9",
+    "utils/augmentations.py": "d65bb768920bda2389d20bc05b566288d710e44365ed4205179c94e93e6cf43d",
+    "utils/general.py": "121caf73bd4d8d6597ded4157335a650dc181cb2fa31c32ff7ab9ced271150fb"
+  },
+  "dataset_audit_sha256": "43295a407a880616e3bdaca73a40d9d193ebe35e1bbd004ea84ec9d7f0ad45eb",
+  "run_code_sha256": "c74df9ddde949c2b14f65fd13e746c1b556567f8d7cd6b3b720906c62cd0b979",
+  "versions": {
+    "numpy": "2.2.6",
+    "torch": "2.5.1+cu124",
+    "skimage": "0.24.0",
+    "PIL": "12.2.0"
+  },
+  "limitations": "Evaluation of supplied PNG artifacts under current frozen protocol; not a recovery of old Table 5's undocumented protocol. P1/P2 identities retained as filenames."
+}

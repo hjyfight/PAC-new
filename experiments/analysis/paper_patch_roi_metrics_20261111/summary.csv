@@ -1,0 +1,4 @@
+method,label,filename,region,images,persons,psnr_db_mean,psnr_db_sd,ssim_mean,ssim_sd
+advpatch_paper,AdvPatch (paper raw.png),raw.png,person_roi_per_image,288,589,12.66806527735292,0.6600810757794086,0.6867111212616577,0.031034247443858236
+p_series_59,P series (59_0.45.png),59_0.45.png,person_roi_per_image,288,589,13.433371972952862,0.8039664910309409,0.6894758915026244,0.0311897259569734
+p_series_62,P series (62_0.419.png),62_0.419.png,person_roi_per_image,288,589,13.484223275305661,0.7844335673840692,0.6895563847025463,0.031018886155972675

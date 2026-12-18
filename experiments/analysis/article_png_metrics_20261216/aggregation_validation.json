@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "sources": 6,
+  "methods": 3,
+  "pngs_verified": 18,
+  "eligible_targets": 589,
+  "image_method_pairs": 5184,
+  "per_image_rows": 10368,
+  "per_person_rows": 10602,
+  "all_summary_means_independently_recomputed": true,
+  "roi_to_image_means_checked": 5184,
+  "output_sha256": {
+    "report.md": "a26be150bf263f6d897e180f415325e96e26cb590d6263c6a45d24c63505935e",
+    "overall_summary.csv": "e3820d646a8ac1f330483371bfaa78581ef196b824a2c8057d0648c69a7249cc",
+    "patch_images.csv": "0bace019966dc362117276394142aab64033cc0f95b6d04f9b64153087469080",
+    "comparison_previous.csv": "04b514d490af818e1d5d9bea177642a1bfb12bbcbfe9673c520602074bbc7448",
+    "summary.csv": "308360f2dd26c71beb84602b1aa187ccad8a185efa9a53a03eb2b9af1be80130",
+    "per_person.csv": "b1c8e40db6a0e6200926a51416a72460c8ce68fc301afe3b2fb6cbc7b1fe7b04",
+    "table_roi_overall.tex": "a617b0b48804193a31da01d585d994249bc1c957596c3223545969c79db6b084",
+    "per_image.csv": "867eb67334271d655c05890460dac90fa19f7986ababf93bcd454197dd52a4d2"
+  }
+}
