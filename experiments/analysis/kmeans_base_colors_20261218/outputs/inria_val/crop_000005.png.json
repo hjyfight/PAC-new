@@ -1,0 +1,143 @@
+{
+  "image": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/ours/yolov5-master/datasets/inria/images/val/crop_000005.png",
+  "image_sha256": "6dcf58a7fa8a090134c94b95412384934c6fe88d12da9e2a92900f3103a023c0",
+  "image_size_wh": [
+    462,
+    348
+  ],
+  "person_boxes": 2,
+  "labels": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/ours/yolov5-master/datasets/inria/labels/val/crop_000005.txt",
+  "labels_sha256": "b622bfcb756ce71809c769e87539442a1a47ccef2a6ec1633c56e4958c536158",
+  "palettes": [
+    {
+      "base_colors_rgb": [
+        [
+          97.44077087300198,
+          103.2108937741613,
+          103.53245629219033
+        ],
+        [
+          62.52130836047708,
+          54.828854505967904,
+          39.03420195439993
+        ],
+        [
+          171.39051144934353,
+          148.34128616481007,
+          101.65268065267591
+        ]
+      ],
+      "base_colors_rgb8": [
+        [
+          97,
+          103,
+          104
+        ],
+        [
+          63,
+          55,
+          39
+        ],
+        [
+          171,
+          148,
+          102
+        ]
+      ],
+      "hex": [
+        "#616768",
+        "#3f3727",
+        "#ab9466"
+      ],
+      "counts": [
+        17331,
+        7367,
+        7294
+      ],
+      "proportions": [
+        0.5417291822955739,
+        0.23027631907976995,
+        0.22799449862465618
+      ],
+      "selected_pixels": 31992,
+      "sampled_pixels": 31992,
+      "effective_k": 3,
+      "seed": 0,
+      "kmeans_ms": 85.18543466925621,
+      "target_index": 0,
+      "target_box_xyxy": [
+        170.999829,
+        71.99998200000002,
+        259.99997099999996,
+        320.999898
+      ],
+      "region": "ring",
+      "fallback_reason": null
+    },
+    {
+      "base_colors_rgb": [
+        [
+          90.77024993933223,
+          95.70313030817103,
+          95.77961659791202
+        ],
+        [
+          158.91732702542603,
+          135.8399763453581,
+          93.96924896511024
+        ],
+        [
+          231.43869123252585,
+          206.65438373570316,
+          142.0514612452322
+        ]
+      ],
+      "base_colors_rgb8": [
+        [
+          91,
+          96,
+          96
+        ],
+        [
+          159,
+          136,
+          94
+        ],
+        [
+          231,
+          207,
+          142
+        ]
+      ],
+      "hex": [
+        "#5b6060",
+        "#9f885e",
+        "#e7cf8e"
+      ],
+      "counts": [
+        20605,
+        8456,
+        3147
+      ],
+      "proportions": [
+        0.6397478887232986,
+        0.26254346746150026,
+        0.0977086438152012
+      ],
+      "selected_pixels": 32208,
+      "sampled_pixels": 32208,
+      "effective_k": 3,
+      "seed": 0,
+      "kmeans_ms": 72.79860600829124,
+      "target_index": 1,
+      "target_box_xyxy": [
+        35.000195999999995,
+        60.000072000000024,
+        155.000076,
+        319.99992000000003
+      ],
+      "region": "ring",
+      "fallback_reason": null
+    }
+  ]
+}

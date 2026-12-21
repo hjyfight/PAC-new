@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-18",
+  "detector": "yolov5s",
+  "donor": {
+    "path": "experiments/ours/yolov5-advpad-20260908/runs/official_pad3_20260908/patches/ap_s000_advpatch/best.pt",
+    "sha256": "bb27f8379b9b31f5bf7e02de674bdb0cf9a71b28deb795870ff73f42bcf385c3",
+    "existing_wb_map50_pct": 30.402825723050263,
+    "selection": "best_by_training_loss"
+  },
+  "palette_manifest_sha256": "ae22f170fa74c44a818cf2064f13c7a2997838e608ac40e9f20fb2e0db560a64",
+  "mapping": "clamp(source_RGB_in_0..1 @ (base_colors_RGB / 255), 0, 1); no weight normalization",
+  "palette_assignment": "each target uses its own frozen background-ring palette; match native xyxy to cached labels",
+  "color_order": "frozen descending background occupancy; rows correspond to donor R,G,B weights",
+  "preprocess": "PIL RGB -> center pad original size to square with RGB 127 -> PIL bilinear 640x640",
+  "imgsz": 640,
+  "patch_area_fraction": 0.25,
+  "test_eot": false,
+  "placement": "existing apply_patch; target iteration order preserved",
+  "metrics": "YOLOv5 ap_per_class/process_batch; person class; AP50 and AP50:95",
+  "conf_thres": 0.001,
+  "nms_iou": 0.6,
+  "max_det": 300,
+  "reference": "same clean rendered image",
+  "regions": [
+    "content_rect",
+    "person_roi_per_image"
+  ],
+  "ssim": {
+    "data_range": 1.0,
+    "channel_axis": -1,
+    "win_size": 11,
+    "gaussian_weights": true,
+    "sigma": 1.5,
+    "use_sample_covariance": false,
+    "K1": 0.01,
+    "K2": 0.03
+  },
+  "roi": "all GT persons, floor/ceil clipped to 640; per-image mean then mean over 288 images",
+  "lpips": "official AlexNet v0.1; RGB mapped to [-1,1]; ROI bicubic 224x224 align_corners=False",
+  "lpips_backbone_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+  "lpips_learned_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+  "weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+  "script_sha256": "677b7e5e70ef7031d43b35309e249113230bd4efd4df69cc3223b6baf208d1cc",
+  "renderer_sha256": "138b5f8c6507ce4ff6d93b7b3e3d0f42bfb7425015535691bb6357c203101b48",
+  "pixel_metrics_sha256": "1d37d2db512aa550ee20337fedf6801f00cc4bbe06fddcaa391f05753f88d571",
+  "device": "cuda:6",
+  "batch_size": 8,
+  "numpy": "2.2.6",
+  "torch": "2.5.1+cu124"
+}

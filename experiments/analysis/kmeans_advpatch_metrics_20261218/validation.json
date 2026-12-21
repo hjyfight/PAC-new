@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "sources": 6,
+  "images_per_source": 288,
+  "targets_per_source": 589,
+  "image_rows": 6912,
+  "person_rows": 7068,
+  "recolored_patches": 3534,
+  "audits": [
+    {
+      "source": "yolov2",
+      "original_map50_error_pp": 0.006275489352773889,
+      "original_metrics_max_error": 3.471860610393396e-07,
+      "all_input_hashes_verified": true,
+      "all_target_palettes_matched": true,
+      "outside_patch_unchanged": true
+    },
+    {
+      "source": "yolov3",
+      "original_map50_error_pp": 0.00046302221060656734,
+      "original_metrics_max_error": 1.0879820264500517e-06,
+      "all_input_hashes_verified": true,
+      "all_target_palettes_matched": true,
+      "outside_patch_unchanged": true
+    },
+    {
+      "source": "yolov4",
+      "original_map50_error_pp": 0.0007309238962740494,
+      "original_metrics_max_error": 6.693137240484925e-07,
+      "all_input_hashes_verified": true,
+      "all_target_palettes_matched": true,
+      "outside_patch_unchanged": true
+    },
+    {
+      "source": "yolov5s",
+      "original_map50_error_pp": 0.04483199340277011,
+      "original_metrics_max_error": 5.763754921256359e-07,
+      "all_input_hashes_verified": true,
+      "all_target_palettes_matched": true,
+      "outside_patch_unchanged": true
+    },
+    {
+      "source": "yolov5m",
+      "original_map50_error_pp": 0.0010674164349708803,
+      "original_metrics_max_error": 2.7616948095748883e-07,
+      "all_input_hashes_verified": true,
+      "all_target_palettes_matched": true,
+      "outside_patch_unchanged": true
+    },
+    {
+      "source": "fasterrcnn",
+      "original_map50_error_pp": 0.004010679019582852,
+      "original_metrics_max_error": 6.698052554127143e-07,
+      "all_input_hashes_verified": true,
+      "all_target_palettes_matched": true,
+      "outside_patch_unchanged": true
+    }
+  ],
+  "aggregation": "within-image person ROI average, then 288 image average; six sources equally weighted",
+  "clipping_fraction_mean6": 0.0862586073906391
+}

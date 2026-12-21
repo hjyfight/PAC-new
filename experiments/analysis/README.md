@@ -3,6 +3,8 @@
 - [appearance_protocol_20261018](appearance_protocol_20261018/)：单对图像测量协议。
 - [psnr_ssim_five_20261018](psnr_ssim_five_20261018/report.md)：五图 PSNR / SSIM / LPIPS 分析。
 - [pac_patch_visualizations_20260910](pac_patch_visualizations_20260910/)：补丁 PNG、比较图与 HTML 画廊，已实际移入本目录。
+- [kmeans_base_colors_20261218](kmeans_base_colors_20261218/README.md)：真实环境 K-means 基色提取，支持整图、背景及逐人体背景环带。
+- [kmeans_advpatch_metrics_20261218](kmeans_advpatch_metrics_20261218/report.md)：环境基色应用到 AdvPatch，六模型 mAP 与 PSNR、SSIM、LPIPS 成对评测。
 
 ## 检测基线与表格核验
 

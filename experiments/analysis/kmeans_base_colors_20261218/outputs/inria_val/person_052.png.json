@@ -1,0 +1,78 @@
+{
+  "image": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/ours/yolov5-master/datasets/inria/images/val/person_052.png",
+  "image_sha256": "d9d4b51e55680c541a789738e274b162beafaa03f7570727b98917677d601c6c",
+  "image_size_wh": [
+    640,
+    480
+  ],
+  "person_boxes": 1,
+  "labels": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/ours/yolov5-master/datasets/inria/labels/val/person_052.txt",
+  "labels_sha256": "c39af99fb32a64600d6d0c9452f1f5edfab725280b9929e7c5dde3cae1a1c35a",
+  "palettes": [
+    {
+      "base_colors_rgb": [
+        [
+          123.0664265901033,
+          109.14716044577128,
+          105.20302691128275
+        ],
+        [
+          44.19201765679662,
+          32.28913003495209,
+          30.73962356691483
+        ],
+        [
+          78.70887728459411,
+          62.99595300261204,
+          59.53577023498834
+        ]
+      ],
+      "base_colors_rgb8": [
+        [
+          123,
+          109,
+          105
+        ],
+        [
+          44,
+          32,
+          31
+        ],
+        [
+          79,
+          63,
+          60
+        ]
+      ],
+      "hex": [
+        "#7b6d69",
+        "#2c201f",
+        "#4f3f3c"
+      ],
+      "counts": [
+        20550,
+        16295,
+        7675
+      ],
+      "proportions": [
+        0.4615902964959569,
+        0.36601527403414197,
+        0.17239442946990116
+      ],
+      "selected_pixels": 44520,
+      "sampled_pixels": 44520,
+      "effective_k": 3,
+      "seed": 0,
+      "kmeans_ms": 106.69678915292025,
+      "target_index": 0,
+      "target_box_xyxy": [
+        293.0,
+        113.99999999999997,
+        363.0,
+        438.0
+      ],
+      "region": "ring",
+      "fallback_reason": null
+    }
+  ]
+}

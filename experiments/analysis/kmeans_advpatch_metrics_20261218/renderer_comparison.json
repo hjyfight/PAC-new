@@ -1,0 +1,8 @@
+{
+  "images": 288,
+  "max_rgb_tensor_error": 4.5299530029296875e-06,
+  "unequal_images": 187,
+  "historical_map50_pct": 30.402825723050263,
+  "cpu_map50_pct": 30.357993729647493,
+  "gpu_map50_pct": 30.36691211567133
+}

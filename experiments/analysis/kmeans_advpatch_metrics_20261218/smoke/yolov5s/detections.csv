@@ -1,0 +1,10 @@
+source,image,method,gt_persons,predictions,tp50,person_predictions
+yolov5s,crop001501.png,clean,4,300,4,32
+yolov5s,crop001504.png,clean,2,87,2,18
+yolov5s,crop001511.png,clean,1,300,1,72
+yolov5s,crop001501.png,advpatch,4,300,4,46
+yolov5s,crop001504.png,advpatch,2,223,2,63
+yolov5s,crop001511.png,advpatch,1,300,1,68
+yolov5s,crop001501.png,kmeans,4,300,4,37
+yolov5s,crop001504.png,kmeans,2,200,2,64
+yolov5s,crop001511.png,kmeans,1,300,1,76

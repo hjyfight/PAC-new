@@ -1,0 +1,1466 @@
+{
+  "protocol": {
+    "color_space": "RGB 0..255",
+    "preprocessing": "native RGB; no resize or padding",
+    "requested_region": "ring",
+    "exclude": "all GT person boxes for background/ring",
+    "ring_scale": 2.0,
+    "person_class": 0,
+    "k": 3,
+    "seed": 0,
+    "max_samples": 50000,
+    "kmeans": "sklearn KMeans, k-means++, n_init=10, max_iter=300, lloyd, one thread",
+    "ordering": "descending full-mask occupancy, then ascending RGB",
+    "degenerate_palette": "repeat dominant centroid with zero occupancy if sample has < K colors",
+    "empty_ring": "full person-free background fallback, recorded per target"
+  },
+  "images": [
+    {
+      "image": "crop001501.png",
+      "result": "crop001501.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "crop001504.png",
+      "result": "crop001504.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001511.png",
+      "result": "crop001511.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001512.png",
+      "result": "crop001512.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "crop001514.png",
+      "result": "crop001514.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "crop001520.png",
+      "result": "crop001520.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001521.png",
+      "result": "crop001521.png.json",
+      "palettes": 6
+    },
+    {
+      "image": "crop001522.png",
+      "result": "crop001522.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "crop001531.png",
+      "result": "crop001531.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001533.png",
+      "result": "crop001533.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "crop001544.png",
+      "result": "crop001544.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001545.png",
+      "result": "crop001545.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001546.png",
+      "result": "crop001546.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001549.png",
+      "result": "crop001549.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001555.png",
+      "result": "crop001555.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "crop001566.png",
+      "result": "crop001566.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001573.png",
+      "result": "crop001573.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "crop001574.png",
+      "result": "crop001574.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001590.png",
+      "result": "crop001590.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001593.png",
+      "result": "crop001593.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "crop001602.png",
+      "result": "crop001602.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001604.png",
+      "result": "crop001604.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001607.png",
+      "result": "crop001607.png.json",
+      "palettes": 10
+    },
+    {
+      "image": "crop001631.png",
+      "result": "crop001631.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001633.png",
+      "result": "crop001633.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "crop001634.png",
+      "result": "crop001634.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001638.png",
+      "result": "crop001638.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "crop001639.png",
+      "result": "crop001639.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "crop001641.png",
+      "result": "crop001641.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "crop001653.png",
+      "result": "crop001653.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001654.png",
+      "result": "crop001654.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001658.png",
+      "result": "crop001658.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "crop001659.png",
+      "result": "crop001659.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001660.png",
+      "result": "crop001660.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001661.png",
+      "result": "crop001661.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001664.png",
+      "result": "crop001664.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "crop001670.png",
+      "result": "crop001670.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "crop001676.png",
+      "result": "crop001676.png.json",
+      "palettes": 7
+    },
+    {
+      "image": "crop001682.png",
+      "result": "crop001682.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "crop001683.png",
+      "result": "crop001683.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001684.png",
+      "result": "crop001684.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001688.png",
+      "result": "crop001688.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001704.png",
+      "result": "crop001704.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "crop001706.png",
+      "result": "crop001706.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001715.png",
+      "result": "crop001715.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001716.png",
+      "result": "crop001716.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001718.png",
+      "result": "crop001718.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "crop001719.png",
+      "result": "crop001719.png.json",
+      "palettes": 7
+    },
+    {
+      "image": "crop001722.png",
+      "result": "crop001722.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop001723.png",
+      "result": "crop001723.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop001724.png",
+      "result": "crop001724.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "crop001725.png",
+      "result": "crop001725.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop_000001.png",
+      "result": "crop_000001.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000002.png",
+      "result": "crop_000002.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000003.png",
+      "result": "crop_000003.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000004.png",
+      "result": "crop_000004.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000005.png",
+      "result": "crop_000005.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop_000006.png",
+      "result": "crop_000006.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000007.png",
+      "result": "crop_000007.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000008.png",
+      "result": "crop_000008.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000009.png",
+      "result": "crop_000009.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000012.png",
+      "result": "crop_000012.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000013.png",
+      "result": "crop_000013.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000015.png",
+      "result": "crop_000015.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000016.png",
+      "result": "crop_000016.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000017.png",
+      "result": "crop_000017.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000018.png",
+      "result": "crop_000018.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000019.png",
+      "result": "crop_000019.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000020.png",
+      "result": "crop_000020.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000021.png",
+      "result": "crop_000021.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000023.png",
+      "result": "crop_000023.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000024.png",
+      "result": "crop_000024.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000025.png",
+      "result": "crop_000025.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "crop_000026.png",
+      "result": "crop_000026.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "crop_000027.png",
+      "result": "crop_000027.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "crop_000604.png",
+      "result": "crop_000604.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_007.png",
+      "result": "person_007.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_008.png",
+      "result": "person_008.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_009.png",
+      "result": "person_009.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_010.png",
+      "result": "person_010.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_011.png",
+      "result": "person_011.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_012.png",
+      "result": "person_012.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_013.png",
+      "result": "person_013.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_014.png",
+      "result": "person_014.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_015.png",
+      "result": "person_015.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_026.png",
+      "result": "person_026.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_028.png",
+      "result": "person_028.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_029.png",
+      "result": "person_029.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_030.png",
+      "result": "person_030.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_032.png",
+      "result": "person_032.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_033.png",
+      "result": "person_033.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_034.png",
+      "result": "person_034.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_036.png",
+      "result": "person_036.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_037.png",
+      "result": "person_037.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_038.png",
+      "result": "person_038.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_039.png",
+      "result": "person_039.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_040.png",
+      "result": "person_040.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_051.png",
+      "result": "person_051.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_052.png",
+      "result": "person_052.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_053.png",
+      "result": "person_053.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_055.png",
+      "result": "person_055.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_056.png",
+      "result": "person_056.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_058.png",
+      "result": "person_058.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_059.png",
+      "result": "person_059.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_062.png",
+      "result": "person_062.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_063.png",
+      "result": "person_063.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_064.png",
+      "result": "person_064.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_065.png",
+      "result": "person_065.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_070.png",
+      "result": "person_070.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_071.png",
+      "result": "person_071.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_073.png",
+      "result": "person_073.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_075.png",
+      "result": "person_075.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_076.png",
+      "result": "person_076.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_085.png",
+      "result": "person_085.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_087.png",
+      "result": "person_087.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_088.png",
+      "result": "person_088.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_089.png",
+      "result": "person_089.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_090.png",
+      "result": "person_090.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_092.png",
+      "result": "person_092.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_093.png",
+      "result": "person_093.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_094.png",
+      "result": "person_094.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_095.png",
+      "result": "person_095.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_096.png",
+      "result": "person_096.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_098.png",
+      "result": "person_098.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_099.png",
+      "result": "person_099.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_100.png",
+      "result": "person_100.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_104.png",
+      "result": "person_104.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_105.png",
+      "result": "person_105.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_107.png",
+      "result": "person_107.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_115.png",
+      "result": "person_115.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_118.png",
+      "result": "person_118.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_120.png",
+      "result": "person_120.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_122.png",
+      "result": "person_122.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_127.png",
+      "result": "person_127.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "person_132.png",
+      "result": "person_132.png.json",
+      "palettes": 7
+    },
+    {
+      "image": "person_134.png",
+      "result": "person_134.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "person_135.png",
+      "result": "person_135.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_136.png",
+      "result": "person_136.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_137.png",
+      "result": "person_137.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "person_138.png",
+      "result": "person_138.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_159.png",
+      "result": "person_159.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "person_161.png",
+      "result": "person_161.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_164.png",
+      "result": "person_164.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_186.png",
+      "result": "person_186.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_188.png",
+      "result": "person_188.png.json",
+      "palettes": 6
+    },
+    {
+      "image": "person_189.png",
+      "result": "person_189.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_190.png",
+      "result": "person_190.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_191.png",
+      "result": "person_191.png.json",
+      "palettes": 6
+    },
+    {
+      "image": "person_193.png",
+      "result": "person_193.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_194.png",
+      "result": "person_194.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_198.png",
+      "result": "person_198.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_200.png",
+      "result": "person_200.png.json",
+      "palettes": 16
+    },
+    {
+      "image": "person_204.png",
+      "result": "person_204.png.json",
+      "palettes": 6
+    },
+    {
+      "image": "person_206.png",
+      "result": "person_206.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_207.png",
+      "result": "person_207.png.json",
+      "palettes": 6
+    },
+    {
+      "image": "person_210.png",
+      "result": "person_210.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_212.png",
+      "result": "person_212.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_216.png",
+      "result": "person_216.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_217.png",
+      "result": "person_217.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "person_218.png",
+      "result": "person_218.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_222.png",
+      "result": "person_222.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_230.png",
+      "result": "person_230.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "person_236.png",
+      "result": "person_236.png.json",
+      "palettes": 8
+    },
+    {
+      "image": "person_246.png",
+      "result": "person_246.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_247.png",
+      "result": "person_247.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_248.png",
+      "result": "person_248.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_249.png",
+      "result": "person_249.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_250.png",
+      "result": "person_250.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_251.png",
+      "result": "person_251.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_255.png",
+      "result": "person_255.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_263.png",
+      "result": "person_263.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "person_265.png",
+      "result": "person_265.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_272.png",
+      "result": "person_272.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_280.png",
+      "result": "person_280.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_282.png",
+      "result": "person_282.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_290.png",
+      "result": "person_290.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_293.png",
+      "result": "person_293.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_303.png",
+      "result": "person_303.png.json",
+      "palettes": 6
+    },
+    {
+      "image": "person_306.png",
+      "result": "person_306.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_314.png",
+      "result": "person_314.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_315.png",
+      "result": "person_315.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_316.png",
+      "result": "person_316.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_317.png",
+      "result": "person_317.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_318.png",
+      "result": "person_318.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_323.png",
+      "result": "person_323.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_325.png",
+      "result": "person_325.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_335.png",
+      "result": "person_335.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_336.png",
+      "result": "person_336.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_337.png",
+      "result": "person_337.png.json",
+      "palettes": 5
+    },
+    {
+      "image": "person_347.png",
+      "result": "person_347.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_350.png",
+      "result": "person_350.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_and_bike_004.png",
+      "result": "person_and_bike_004.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_006.png",
+      "result": "person_and_bike_006.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_and_bike_012.png",
+      "result": "person_and_bike_012.png.json",
+      "palettes": 3
+    },
+    {
+      "image": "person_and_bike_014.png",
+      "result": "person_and_bike_014.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_and_bike_027.png",
+      "result": "person_and_bike_027.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_and_bike_028.png",
+      "result": "person_and_bike_028.png.json",
+      "palettes": 6
+    },
+    {
+      "image": "person_and_bike_029.png",
+      "result": "person_and_bike_029.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_and_bike_035.png",
+      "result": "person_and_bike_035.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_and_bike_038.png",
+      "result": "person_and_bike_038.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_and_bike_042.png",
+      "result": "person_and_bike_042.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_043.png",
+      "result": "person_and_bike_043.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_044.png",
+      "result": "person_and_bike_044.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_045.png",
+      "result": "person_and_bike_045.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_046.png",
+      "result": "person_and_bike_046.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_047.png",
+      "result": "person_and_bike_047.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_048.png",
+      "result": "person_and_bike_048.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_049.png",
+      "result": "person_and_bike_049.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_050.png",
+      "result": "person_and_bike_050.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_051.png",
+      "result": "person_and_bike_051.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_052.png",
+      "result": "person_and_bike_052.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_053.png",
+      "result": "person_and_bike_053.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_054.png",
+      "result": "person_and_bike_054.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_055.png",
+      "result": "person_and_bike_055.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_056.png",
+      "result": "person_and_bike_056.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_057.png",
+      "result": "person_and_bike_057.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_058.png",
+      "result": "person_and_bike_058.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_059.png",
+      "result": "person_and_bike_059.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_060.png",
+      "result": "person_and_bike_060.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_061.png",
+      "result": "person_and_bike_061.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_062.png",
+      "result": "person_and_bike_062.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_063.png",
+      "result": "person_and_bike_063.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_064.png",
+      "result": "person_and_bike_064.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_065.png",
+      "result": "person_and_bike_065.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_066.png",
+      "result": "person_and_bike_066.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_067.png",
+      "result": "person_and_bike_067.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_069.png",
+      "result": "person_and_bike_069.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_070.png",
+      "result": "person_and_bike_070.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_071.png",
+      "result": "person_and_bike_071.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_072.png",
+      "result": "person_and_bike_072.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_073.png",
+      "result": "person_and_bike_073.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_076.png",
+      "result": "person_and_bike_076.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_and_bike_077.png",
+      "result": "person_and_bike_077.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_079.png",
+      "result": "person_and_bike_079.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_080.png",
+      "result": "person_and_bike_080.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_081.png",
+      "result": "person_and_bike_081.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_082.png",
+      "result": "person_and_bike_082.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_083.png",
+      "result": "person_and_bike_083.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_084.png",
+      "result": "person_and_bike_084.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_085.png",
+      "result": "person_and_bike_085.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_086.png",
+      "result": "person_and_bike_086.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_087.png",
+      "result": "person_and_bike_087.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_088.png",
+      "result": "person_and_bike_088.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_089.png",
+      "result": "person_and_bike_089.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_090.png",
+      "result": "person_and_bike_090.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_091.png",
+      "result": "person_and_bike_091.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_092.png",
+      "result": "person_and_bike_092.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_093.png",
+      "result": "person_and_bike_093.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_094.png",
+      "result": "person_and_bike_094.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_095.png",
+      "result": "person_and_bike_095.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_096.png",
+      "result": "person_and_bike_096.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_097.png",
+      "result": "person_and_bike_097.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_098.png",
+      "result": "person_and_bike_098.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_099.png",
+      "result": "person_and_bike_099.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_100.png",
+      "result": "person_and_bike_100.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_101.png",
+      "result": "person_and_bike_101.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_102.png",
+      "result": "person_and_bike_102.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_103.png",
+      "result": "person_and_bike_103.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_104.png",
+      "result": "person_and_bike_104.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_105.png",
+      "result": "person_and_bike_105.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_106.png",
+      "result": "person_and_bike_106.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_107.png",
+      "result": "person_and_bike_107.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_108.png",
+      "result": "person_and_bike_108.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_109.png",
+      "result": "person_and_bike_109.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_110.png",
+      "result": "person_and_bike_110.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_111.png",
+      "result": "person_and_bike_111.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_112.png",
+      "result": "person_and_bike_112.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_113.png",
+      "result": "person_and_bike_113.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_114.png",
+      "result": "person_and_bike_114.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_126.png",
+      "result": "person_and_bike_126.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_and_bike_133.png",
+      "result": "person_and_bike_133.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_and_bike_136.png",
+      "result": "person_and_bike_136.png.json",
+      "palettes": 4
+    },
+    {
+      "image": "person_and_bike_140.png",
+      "result": "person_and_bike_140.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_141.png",
+      "result": "person_and_bike_141.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_149.png",
+      "result": "person_and_bike_149.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_153.png",
+      "result": "person_and_bike_153.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_159.png",
+      "result": "person_and_bike_159.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_160.png",
+      "result": "person_and_bike_160.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_161.png",
+      "result": "person_and_bike_161.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_162.png",
+      "result": "person_and_bike_162.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_163.png",
+      "result": "person_and_bike_163.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_164.png",
+      "result": "person_and_bike_164.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_165.png",
+      "result": "person_and_bike_165.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_177.png",
+      "result": "person_and_bike_177.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_181.png",
+      "result": "person_and_bike_181.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_and_bike_188.png",
+      "result": "person_and_bike_188.png.json",
+      "palettes": 2
+    },
+    {
+      "image": "person_and_bike_189.png",
+      "result": "person_and_bike_189.png.json",
+      "palettes": 1
+    },
+    {
+      "image": "person_and_bike_190.png",
+      "result": "person_and_bike_190.png.json",
+      "palettes": 2
+    }
+  ],
+  "image_count": 288,
+  "palette_count": 589,
+  "script_sha256": "d36778685d269a90247d9ccda6b778320a7c475a0ecd011c2bc79ce53c9f0ef4",
+  "versions": {
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2"
+  }
+}

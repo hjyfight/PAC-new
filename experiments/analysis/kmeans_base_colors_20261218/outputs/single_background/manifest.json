@@ -1,0 +1,31 @@
+{
+  "protocol": {
+    "color_space": "RGB 0..255",
+    "preprocessing": "native RGB; no resize or padding",
+    "requested_region": "background",
+    "exclude": "all GT person boxes for background/ring",
+    "ring_scale": 2.0,
+    "person_class": 0,
+    "k": 3,
+    "seed": 0,
+    "max_samples": 50000,
+    "kmeans": "sklearn KMeans, k-means++, n_init=10, max_iter=300, lloyd, one thread",
+    "ordering": "descending full-mask occupancy, then ascending RGB",
+    "degenerate_palette": "repeat dominant centroid with zero occupancy if sample has < K colors",
+    "empty_ring": "full person-free background fallback, recorded per target"
+  },
+  "images": [
+    {
+      "image": "crop001501.png",
+      "result": "crop001501.png.json",
+      "palettes": 1
+    }
+  ],
+  "image_count": 1,
+  "palette_count": 1,
+  "script_sha256": "d36778685d269a90247d9ccda6b778320a7c475a0ecd011c2bc79ce53c9f0ef4",
+  "versions": {
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2"
+  }
+}
