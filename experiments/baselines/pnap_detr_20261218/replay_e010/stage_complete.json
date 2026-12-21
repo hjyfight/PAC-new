@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "epochs": 10,
+  "steps": 770,
+  "report": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_detr_20261218/replay_e010/report.md"
+}

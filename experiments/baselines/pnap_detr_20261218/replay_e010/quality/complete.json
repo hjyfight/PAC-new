@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "images": 288,
+  "persons": 589,
+  "summary": [
+    {
+      "method": "best",
+      "region": "content_rect",
+      "images": 288,
+      "psnr_db_mean": 21.817588038596693,
+      "psnr_db_sd": 2.7203247454005908,
+      "ssim_mean": 0.9564352840493703,
+      "ssim_sd": 0.02129480179199467,
+      "lpips_mean": 0.04975207529625752,
+      "lpips_sd": 0.02488305380386174
+    },
+    {
+      "method": "best",
+      "region": "person_roi_per_image",
+      "images": 288,
+      "psnr_db_mean": 13.833152307868598,
+      "psnr_db_sd": 1.0612437518516222,
+      "ssim_mean": 0.7302949228844517,
+      "ssim_sd": 0.03436043615106375,
+      "lpips_mean": 0.2876636665311356,
+      "lpips_sd": 0.03866634932560025
+    },
+    {
+      "method": "final",
+      "region": "content_rect",
+      "images": 288,
+      "psnr_db_mean": 21.83431231934434,
+      "psnr_db_sd": 2.7227721071841353,
+      "ssim_mean": 0.9564022374430192,
+      "ssim_sd": 0.02131772899945044,
+      "lpips_mean": 0.04948705216520466,
+      "lpips_sd": 0.02475660558122375
+    },
+    {
+      "method": "final",
+      "region": "person_roi_per_image",
+      "images": 288,
+      "psnr_db_mean": 13.850017562547063,
+      "psnr_db_sd": 1.0665255768859838,
+      "ssim_mean": 0.7301565344178156,
+      "ssim_sd": 0.03434372826390078,
+      "lpips_mean": 0.286335045285215,
+      "lpips_sd": 0.03855115144150106
+    }
+  ],
+  "outside_patch_unchanged": true,
+  "patches": {
+    "best": "f3c20bf0ec444b3831b0e84b6b01b3a6fa54c2a8ce202f3ac0a0c2c57efd70d6",
+    "final": "20d21d91fe1231533e9570dcea324c9c2efe37dc6f964dac587ba946db50eb64"
+  },
+  "ssim": {
+    "data_range": 1.0,
+    "channel_axis": -1,
+    "win_size": 11,
+    "gaussian_weights": true,
+    "sigma": 1.5,
+    "use_sample_covariance": false,
+    "K1": 0.01,
+    "K2": 0.03
+  },
+  "lpips_backbone_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+  "lpips_learned_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+  "reference": "same clean image",
+  "aggregation": "within-image person average, then 288 image mean",
+  "script_sha256": "ba01a02e38b541407b19b612af398731fb8f3f65b321989ccf90985395ab77f3"
+}

@@ -1,0 +1,18 @@
+{
+  "detector": "detr",
+  "patch_id": "yolov5m_final",
+  "patch_label": "PNAP yolov5m to DETR final",
+  "optimization_source": "yolov5m",
+  "images": 288,
+  "targets": 589,
+  "metric": "official pycocotools COCOeval bbox, category person, area all, maxDets=100",
+  "map50_pct": 54.3869258510027,
+  "map50_95_pct": 21.934030472413614,
+  "ar100_pct": 43.225806451612904,
+  "patch": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_yolo_20261102/sources/yolov5m/patches/final.pt",
+  "patch_sha256": "b5fa6fbd8280ea20a471e2b968957d848830bc5e578672027688c8b635d36012",
+  "weights_sha256": "e632da11ec76ae67bac2f8579fbed3724e08dead7d200ca13e019b197784eadc",
+  "predictions": 15906,
+  "score_threshold": 0.001,
+  "nms": false
+}

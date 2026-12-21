@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "training_epochs": 10,
+  "training_steps": 770,
+  "formal_training_complete": false,
+  "best_sha256": "f3c20bf0ec444b3831b0e84b6b01b3a6fa54c2a8ce202f3ac0a0c2c57efd70d6",
+  "final_sha256": "20d21d91fe1231533e9570dcea324c9c2efe37dc6f964dac587ba946db50eb64",
+  "selection": "best by training loss; final at last training epoch"
+}

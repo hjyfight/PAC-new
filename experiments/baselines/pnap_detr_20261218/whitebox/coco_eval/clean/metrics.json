@@ -1,0 +1,18 @@
+{
+  "detector": "detr",
+  "patch_id": "clean",
+  "patch_label": "Clean",
+  "optimization_source": null,
+  "images": 288,
+  "targets": 589,
+  "metric": "official pycocotools COCOeval bbox, category person, area all, maxDets=100",
+  "map50_pct": 86.75025884261115,
+  "map50_95_pct": 35.07759920145479,
+  "ar100_pct": 44.90662139219015,
+  "patch": null,
+  "patch_sha256": null,
+  "weights_sha256": "e632da11ec76ae67bac2f8579fbed3724e08dead7d200ca13e019b197784eadc",
+  "predictions": 7282,
+  "score_threshold": 0.001,
+  "nms": false
+}

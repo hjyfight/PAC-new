@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "detector": "detr",
+      "patch_id": "clean",
+      "patch_label": "Clean",
+      "optimization_source": null,
+      "images": 288,
+      "targets": 589,
+      "metric": "official pycocotools COCOeval bbox, category person, area all, maxDets=100",
+      "map50_pct": 86.75025884261115,
+      "map50_95_pct": 35.07759920145479,
+      "ar100_pct": 44.90662139219015,
+      "patch": null,
+      "patch_sha256": null,
+      "weights_sha256": "e632da11ec76ae67bac2f8579fbed3724e08dead7d200ca13e019b197784eadc",
+      "predictions": 7282,
+      "score_threshold": 0.001,
+      "nms": false
+    },
+    {
+      "detector": "detr",
+      "patch_id": "whitebox_best",
+      "patch_label": "PNAP DETR interim best",
+      "optimization_source": "detr",
+      "images": 288,
+      "targets": 589,
+      "metric": "official pycocotools COCOeval bbox, category person, area all, maxDets=100",
+      "map50_pct": 75.93655222044461,
+      "map50_95_pct": 29.983945727413992,
+      "ar100_pct": 45.94227504244482,
+      "patch": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_detr_20261218/whitebox/patches/best.pt",
+      "patch_sha256": "1ee71303693fb42260a20cb7c86bb7859929cd9e850a5dce50cc32fb376ae689",
+      "weights_sha256": "e632da11ec76ae67bac2f8579fbed3724e08dead7d200ca13e019b197784eadc",
+      "predictions": 8027,
+      "score_threshold": 0.001,
+      "nms": false
+    },
+    {
+      "detector": "detr",
+      "patch_id": "whitebox_final",
+      "patch_label": "PNAP DETR interim final",
+      "optimization_source": "detr",
+      "images": 288,
+      "targets": 589,
+      "metric": "official pycocotools COCOeval bbox, category person, area all, maxDets=100",
+      "map50_pct": 75.94769501719246,
+      "map50_95_pct": 29.99523862836422,
+      "ar100_pct": 45.959252971137516,
+      "patch": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_detr_20261218/whitebox/patches/final.pt",
+      "patch_sha256": "408633e5813e6c7076b7284ec438b2d41830f4da384527b0db6fdd8250f960a2",
+      "weights_sha256": "e632da11ec76ae67bac2f8579fbed3724e08dead7d200ca13e019b197784eadc",
+      "predictions": 8029,
+      "score_threshold": 0.001,
+      "nms": false
+    }
+  ],
+  "items": 3
+}

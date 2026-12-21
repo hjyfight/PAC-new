@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "epochs": 1,
+  "steps": 2,
+  "expected_steps": 38500,
+  "smoke": true,
+  "best_training_loss": 1.0987143516540527,
+  "detection_grad_norm": 0.00023182549921330065,
+  "latent_grad_norm": 0.00048835389316082,
+  "best_sha256": "7181f839af3536d589fd3e2dac1e60847bf9b249313a08c69625742827e3473c",
+  "final_sha256": "1cb257c4e1bd07695aeb031cbd6690f4e8616de4e017f8f91bcb3b2d8afe6b98",
+  "protocol_sha256": "64b12786f5454ed8240f36323da8eb2224f56bef7837cb0780bad5ff71b7da34",
+  "seconds": 4.6188665153458714,
+  "cuda_visible_devices": "6,7"
+}

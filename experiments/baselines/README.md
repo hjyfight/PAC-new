@@ -25,3 +25,5 @@
 - [DAP 六检测器结果](dap_reproduction_20261217/six_detectors_person_cosine_20261217/report.md)
 
 YOLOv5s AdvPatch 与 PAC-P/R/T 共用的代码已归入 [ours/yolov5-advpad-20260908](../ours/yolov5-advpad-20260908/)。
+
+- [PNAP-DETR 白盒与黑盒实验](pnap_detr_20261218/README.md)：10 轮首份白盒指标及已完成的 500 轮最终评测。

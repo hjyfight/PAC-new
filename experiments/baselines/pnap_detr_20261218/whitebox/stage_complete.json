@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "epochs": 500,
+  "steps": 38500,
+  "report": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_detr_20261218/whitebox/report.md"
+}

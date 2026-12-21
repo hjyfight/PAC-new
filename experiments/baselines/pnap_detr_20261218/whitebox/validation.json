@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "whitebox_epochs": 500,
+  "whitebox_steps": 38500,
+  "whitebox_results": [
+    {
+      "checkpoint": "best",
+      "training_epochs": 500,
+      "training_steps": 38500,
+      "region": "person_roi_per_image",
+      "map50_pct": 75.93655222044461,
+      "map50_95_pct": 29.983945727413992,
+      "asr_pct": 5.128205128205128,
+      "asr_numerator": 28,
+      "asr_denominator": 546,
+      "psnr_db": 13.69529900290462,
+      "ssim": 0.7304155233985591,
+      "lpips": 0.29358006010217613,
+      "patch_sha256": "1ee71303693fb42260a20cb7c86bb7859929cd9e850a5dce50cc32fb376ae689"
+    },
+    {
+      "checkpoint": "best",
+      "training_epochs": 500,
+      "training_steps": 38500,
+      "region": "content_rect",
+      "map50_pct": 75.93655222044461,
+      "map50_95_pct": 29.983945727413992,
+      "asr_pct": 5.128205128205128,
+      "asr_numerator": 28,
+      "asr_denominator": 546,
+      "psnr_db": 21.690248846324362,
+      "ssim": 0.9564440829267475,
+      "lpips": 0.05065999157118818,
+      "patch_sha256": "1ee71303693fb42260a20cb7c86bb7859929cd9e850a5dce50cc32fb376ae689"
+    },
+    {
+      "checkpoint": "final",
+      "training_epochs": 500,
+      "training_steps": 38500,
+      "region": "person_roi_per_image",
+      "map50_pct": 75.94769501719246,
+      "map50_95_pct": 29.99523862836422,
+      "asr_pct": 5.128205128205128,
+      "asr_numerator": 28,
+      "asr_denominator": 546,
+      "psnr_db": 13.696522562543755,
+      "ssim": 0.73045160751706,
+      "lpips": 0.29355572332571406,
+      "patch_sha256": "408633e5813e6c7076b7284ec438b2d41830f4da384527b0db6fdd8250f960a2"
+    },
+    {
+      "checkpoint": "final",
+      "training_epochs": 500,
+      "training_steps": 38500,
+      "region": "content_rect",
+      "map50_pct": 75.94769501719246,
+      "map50_95_pct": 29.99523862836422,
+      "asr_pct": 5.128205128205128,
+      "asr_numerator": 28,
+      "asr_denominator": 546,
+      "psnr_db": 21.691468098957085,
+      "ssim": 0.9564506948959838,
+      "lpips": 0.05065018304998779,
+      "patch_sha256": "408633e5813e6c7076b7284ec438b2d41830f4da384527b0db6fdd8250f960a2"
+    }
+  ],
+  "blackbox_best_mean": {
+    "map50_pct": 74.19836404510632,
+    "map50_95_pct": 29.83920317633181,
+    "asr_pct": 7.264957264957265
+  },
+  "official_coco_ap": true,
+  "all_patch_hashes_match": true,
+  "images": 288,
+  "persons": 589,
+  "formal_training_complete": true
+}

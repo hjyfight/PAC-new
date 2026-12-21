@@ -1,0 +1,18 @@
+[
+  {
+    "name": "publisher_pdf",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "url": "https://link.springer.com/content/pdf/10.1007/s40745-025-00604-0.pdf",
+    "bytes": 3038,
+    "text": " Client Challenge JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn\u2019t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. "
+  },
+  {
+    "name": "publisher_fulltext",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "url": "https://link.springer.com/article/10.1007/s40745-025-00604-0/fulltext.html",
+    "bytes": 3038,
+    "text": " Client Challenge JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn\u2019t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. "
+  }
+]

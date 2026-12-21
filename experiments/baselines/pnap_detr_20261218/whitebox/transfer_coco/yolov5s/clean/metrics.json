@@ -1,0 +1,18 @@
+{
+  "detector": "yolov5s",
+  "patch_id": "clean",
+  "patch_label": "Clean",
+  "optimization_source": null,
+  "images": 288,
+  "targets": 589,
+  "metric": "official pycocotools COCOeval bbox, category person, area all, maxDets=100",
+  "map50_pct": 95.2517306050494,
+  "map50_95_pct": 64.11800609251581,
+  "ar100_pct": 73.3446519524618,
+  "patch": null,
+  "patch_sha256": null,
+  "weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+  "predictions": 13300,
+  "score_threshold": 0.001,
+  "nms": true
+}

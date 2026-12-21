@@ -1,0 +1,18 @@
+{
+  "detector": "detr",
+  "patch_id": "whitebox_best",
+  "patch_label": "PNAP DETR interim best",
+  "optimization_source": "detr",
+  "images": 288,
+  "targets": 589,
+  "metric": "official pycocotools COCOeval bbox, category person, area all, maxDets=100",
+  "map50_pct": 79.30277502183355,
+  "map50_95_pct": 30.735843962119848,
+  "ar100_pct": 45.229202037351435,
+  "patch": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_detr_20261218/replay_e010/patches/best.pt",
+  "patch_sha256": "f3c20bf0ec444b3831b0e84b6b01b3a6fa54c2a8ce202f3ac0a0c2c57efd70d6",
+  "weights_sha256": "e632da11ec76ae67bac2f8579fbed3724e08dead7d200ca13e019b197784eadc",
+  "predictions": 7321,
+  "score_threshold": 0.001,
+  "nms": false
+}

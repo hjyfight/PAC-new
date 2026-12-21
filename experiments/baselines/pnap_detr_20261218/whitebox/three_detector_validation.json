@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "training_source": "detr",
+  "epochs": 500,
+  "steps": 38500,
+  "same_patch_sha256": "1ee71303693fb42260a20cb7c86bb7859929cd9e850a5dce50cc32fb376ae689",
+  "results": [
+    {
+      "target": "yolov5s",
+      "relation": "blackbox_transfer",
+      "clean_coco_map50_pct": 95.2517306050494,
+      "pnap_coco_map50_pct": 30.587910169534066,
+      "coco_map50_drop_pp": 64.66382043551533,
+      "clean_project_map50_pct": 95.70236404628326,
+      "pnap_project_map50_pct": 30.701642300006927,
+      "asr_pct": 54.15224913494809,
+      "asr_numerator": 313,
+      "asr_denominator": 578,
+      "patch_sha256": "1ee71303693fb42260a20cb7c86bb7859929cd9e850a5dce50cc32fb376ae689"
+    },
+    {
+      "target": "fasterrcnn",
+      "relation": "blackbox_transfer",
+      "clean_coco_map50_pct": 96.85324314668622,
+      "pnap_coco_map50_pct": 65.65381846600354,
+      "coco_map50_drop_pp": 31.199424680682682,
+      "clean_project_map50_pct": 97.32177557815308,
+      "pnap_project_map50_pct": 65.83540541266873,
+      "asr_pct": 8.919382504288166,
+      "asr_numerator": 52,
+      "asr_denominator": 583,
+      "patch_sha256": "1ee71303693fb42260a20cb7c86bb7859929cd9e850a5dce50cc32fb376ae689"
+    },
+    {
+      "target": "detr",
+      "relation": "whitebox",
+      "clean_coco_map50_pct": 86.75025884261115,
+      "pnap_coco_map50_pct": 75.93655222044461,
+      "coco_map50_drop_pp": 10.813706622166535,
+      "clean_project_map50_pct": 54.16946474100558,
+      "pnap_project_map50_pct": 26.248718002746113,
+      "asr_pct": 5.128205128205128,
+      "asr_numerator": 28,
+      "asr_denominator": 546,
+      "patch_sha256": "1ee71303693fb42260a20cb7c86bb7859929cd9e850a5dce50cc32fb376ae689"
+    }
+  ],
+  "averages": {
+    "clean_coco_map50_pct": 92.95174419811559,
+    "pnap_coco_map50_pct": 57.392760285327405,
+    "coco_map50_drop_pp": 35.558983912788186,
+    "clean_project_map50_pct": 82.39786812181397,
+    "pnap_project_map50_pct": 40.92858857180726
+  },
+  "asr_counts_recomputed": true
+}

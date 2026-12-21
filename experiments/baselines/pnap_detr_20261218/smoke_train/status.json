@@ -1,0 +1,12 @@
+{
+  "epoch": 1,
+  "epochs": 500,
+  "batch": 2,
+  "batches": 77,
+  "step": 2,
+  "loss": 1.0989279747009277,
+  "detection": 0.9984586834907532,
+  "latent_grad_norm": 0.00048835389316082,
+  "seconds": 4.0819876892492175,
+  "smoke": true
+}

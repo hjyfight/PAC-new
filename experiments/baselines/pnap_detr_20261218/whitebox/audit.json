@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "epochs": 500,
+  "training_steps": 38500,
+  "images": 288,
+  "persons": 589,
+  "native_coco_ap": true,
+  "patch_weight_hashes_match": true,
+  "asr_counts_recomputed": true,
+  "person_to_image_to_dataset_aggregation_verified": true,
+  "exact_example_inputs_verified": true
+}

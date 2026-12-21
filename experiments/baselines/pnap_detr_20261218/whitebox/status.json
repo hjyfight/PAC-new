@@ -1,0 +1,16 @@
+{
+  "epoch": 500,
+  "epochs": 500,
+  "batch": 77,
+  "batches": 77,
+  "step": 38500,
+  "loss": 1.071351408958435,
+  "detection": 0.9709590077400208,
+  "latent_grad_norm": 0.06391341239213943,
+  "seconds": 57478.751701751724,
+  "smoke": false,
+  "state": "complete",
+  "training_complete": true,
+  "evaluation_complete": true,
+  "report": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_detr_20261218/whitebox/report.md"
+}

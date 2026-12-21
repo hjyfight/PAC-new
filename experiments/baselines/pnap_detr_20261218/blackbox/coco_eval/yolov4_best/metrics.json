@@ -1,0 +1,18 @@
+{
+  "detector": "detr",
+  "patch_id": "yolov4_best",
+  "patch_label": "PNAP yolov4 to DETR best",
+  "optimization_source": "yolov4",
+  "images": 288,
+  "targets": 589,
+  "metric": "official pycocotools COCOeval bbox, category person, area all, maxDets=100",
+  "map50_pct": 65.91179179091843,
+  "map50_95_pct": 26.55827035703998,
+  "ar100_pct": 43.0220713073005,
+  "patch": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_yolo_20261102/sources/yolov4/patches/best.pt",
+  "patch_sha256": "2058ceea4633c6eabc35b0615c6b8b791ac0181e846278358e830a30891266d2",
+  "weights_sha256": "e632da11ec76ae67bac2f8579fbed3724e08dead7d200ca13e019b197784eadc",
+  "predictions": 10455,
+  "score_threshold": 0.001,
+  "nms": false
+}

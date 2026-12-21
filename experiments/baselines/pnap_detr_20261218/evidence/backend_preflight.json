@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "model": "official DETR-R50",
+  "image": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/ours/yolov5-master/datasets/inria/images/val/crop001501.png",
+  "person_loss": 0.9988368153572083,
+  "image_gradient_norm": 0.032415974885225296,
+  "native_predictions": 100,
+  "person_predictions": 22,
+  "strict_official_state_loaded": true,
+  "native_postprocess_equivalent": true
+}

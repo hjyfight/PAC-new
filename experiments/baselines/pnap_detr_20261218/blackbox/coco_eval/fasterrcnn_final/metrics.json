@@ -1,0 +1,18 @@
+{
+  "detector": "detr",
+  "patch_id": "fasterrcnn_final",
+  "patch_label": "PNAP fasterrcnn to DETR final",
+  "optimization_source": "fasterrcnn",
+  "images": 288,
+  "targets": 589,
+  "metric": "official pycocotools COCOeval bbox, category person, area all, maxDets=100",
+  "map50_pct": 73.53154425458614,
+  "map50_95_pct": 31.007429553223957,
+  "ar100_pct": 44.88964346349745,
+  "patch": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_yolo_20261102/sources/fasterrcnn/patches/final.pt",
+  "patch_sha256": "15958265fb734581488adb135afc0d87bed3a98a1c3659775d35a7b5d8017bf4",
+  "weights_sha256": "e632da11ec76ae67bac2f8579fbed3724e08dead7d200ca13e019b197784eadc",
+  "predictions": 8133,
+  "score_threshold": 0.001,
+  "nms": false
+}

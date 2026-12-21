@@ -1,0 +1,11 @@
+{
+  "epochs": 10,
+  "steps": 770,
+  "seed": 1176426343,
+  "purpose": "independent replay of epochs 1..10; full 500-epoch training continues",
+  "selection": "minimum epoch mean training loss in epochs 1..10, fixed epoch-10 final",
+  "parent_training_sha256": "38a91c95c872b47be67807caed95c89f921b34dfa4c0cf1f8aeea0f111cbaf64",
+  "parent_protocol_sha256": "64b12786f5454ed8240f36323da8eb2224f56bef7837cb0780bad5ff71b7da34",
+  "replay_driver_sha256": "e7762c82fc280581417aa44c8a2a0a7fa4cb50d7dfd50ba8858b975a8504c0b9",
+  "generated_training_sha256": "90a6d8ffe88384d893e1a24a40b37e7f70c3878e1fe936509c81781f6ab05efd"
+}

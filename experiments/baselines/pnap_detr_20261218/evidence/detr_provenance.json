@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/facebookresearch/detr",
+  "revision": "29901c51d7fe8712168b8d0d64351170bc0f83e0",
+  "archive_sha256": "03ba4614fb7acda767a1b51c5dc667a45d91d7df79722f1c6aea4c1cd35446ba",
+  "weight_url": "https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth",
+  "weight_path": "/datacc05/huotianlin/code-hu/PAC-yolo/experiments/baselines/pnap_detr_20261218/weights/detr-r50-e632da11.pth",
+  "weight_sha256": "e632da11ec76ae67bac2f8579fbed3724e08dead7d200ca13e019b197784eadc",
+  "weight_bytes": 166618694
+}
