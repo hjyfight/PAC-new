@@ -1,0 +1,165 @@
+[
+  {
+    "source": "Codex",
+    "session_id": "01a07ba9-3bbf-76d3-95d0-2ba76ac06ead",
+    "title": "回应问候",
+    "date_shanghai": "2026-09-07T19:43:01+08:00",
+    "file": "/home/huotianlin/.codex/history.jsonl",
+    "line": 147,
+    "category": "高度匹配说明",
+    "matched_terms": [
+      "P系列",
+      "AdvPatch",
+      "RGB/255",
+      "权重/加权",
+      "不重训",
+      "基色",
+      "概率矩阵",
+      "额外换色排除",
+      "三原色"
+    ],
+    "text": "# PAC复现问题发现\n\n> PAC-P1/P2 的生成并不需要重新训练 color probability matrix。我们的做法是直接基于已经生成好的 AdvPatch 进行颜色替换。\n> 回答：可以将 AdvPatch 理解为由三种基础颜色（即 RGB 三原色 ([255,0,0])、([0,255,0])、([0,0,255])）按照不同权重组合得到的结果。对于 AdvPatch 中的每个像素，其 RGB 三个通道的数值实际上可以看作对应三种基础颜色的权重。因此，我们可以直接将像素值除以 255，得到对应的 color probability（或权重）矩阵。\n> 在生成 PAC-P1/P2 时，我们保持这些权重不变，仅将原来的三原色替换为指定的 base colors（Bc1 或 Bc2）进行重新加权组合。换句话说，整个过程中保留了 AdvPatch 的 pattern 信息，仅改变了用于构成图案的颜色集合。\n> 例如，原始 AdvPatch 中某个像素为 ([128,64,255])，对应的权重大致为 ([128/255, 64/255, 255/255])。在 PAC-P1/P2 中，我们使用相同的权重对新的三个 base colors 进行加权求和，从而得到新的像素颜色。这样能够保证图案结构（pattern）保持不变，仅颜色发生变化。\n>\n> PAC-P 是直接由 raw AdvPatch 生成，还是由 CAPGen 训练好的 color probability matrix 生成？\\\n> 如果是由 raw AdvPatch 生成，否使用了 K-means、soft assignment、亮度匹配，还是其他重着色方法？\n> 回答：PAC-P1/P2 是直接由生成好的 raw AdvPatch 构造得到的，并不是基于 CAPGen 重新训练得到的 color probability matrix。\n> 具体来说，我们将 AdvPatch 视为由三种基础颜色（RGB 三原色）按照不同权重组合得到的结果。对于每个像素，其 RGB 三个通道的数值可以直接表示对应三种基础颜色的权重，因此可以通过将像素值除以 255 得到对应的 color probability（权重）矩阵。\n> 在生成 PAC-P1/P2 时，我们保持这些权重不变，仅将原始的 RGB 三原色替换为指定的 base colors（Bc1 或 Bc2）进行重新加权组合。这样能够在保持原有 pattern 不变的情况下，仅改变颜色组成。\n> 因此，PAC-P1/P2 的生成过程中没有使用 K-means、soft assignment、亮度匹配（brightness matching）或其他额外的重着色方法。K-means 仅用于从环境图像中提取 base colors，而 PAC-P1/P2 的生成本质上只是固定权重下的颜色替换过程。\n> 给我核实一下代码是否正确，advpatch的复现，E:\\CAPGen\\_Reproduction",
+    "location": "/home/huotianlin/.codex/history.jsonl:147",
+    "locations": [
+      "/home/huotianlin/.codex/history.jsonl:147",
+      "/home/huotianlin/.codex/history.jsonl:148"
+    ]
+  },
+  {
+    "source": "Codex",
+    "session_id": "01a14e5e-5290-71c3-a115-543c2edf7ff8",
+    "title": "PAC-P1 行 = T-SEA pattern + Bc1 换色，T-SEA 行 = 原始 patch。Table…",
+    "date_shanghai": "2026-10-18T17:36:57.010000+08:00",
+    "file": "/home/huotianlin/.codex/sessions/2026/10/18/rollout-2026-10-18T17-36-06-01a14e5e-5290-71c3-a115-543c2edf7ff8.jsonl",
+    "line": 10,
+    "category": "相关讨论",
+    "matched_terms": [
+      "P系列",
+      "AdvPatch",
+      "权重/加权",
+      "基色"
+    ],
+    "text": "**PAC-P1 行 = T-SEA pattern + Bc1 换色**，T-SEA 行 = 原始 patch。**Table 3 本身就是一个 donor 实验**，T-SEA 已经是 donor，不是“还没当 donor”。\n\n真正的问题不是实验设计，而是**论文的措辞把它写成了 baseline 竞争**：\n\n| 位置              | 现在的写法                                                           | 问题                |\n| --------------- | --------------------------------------------------------------- | ----------------- |\n| 4.3.3 标题        | \"Impact of stronger **baselines**\"                              | 读起来像“我们 vs 更强的对手” |\n| 正文              | \"use T-SEA… as our new **baseline**\"                            | 同上                |\n| 结论              | \"our method's performance benefits from stronger **baselines**\" | 同上                |\n| Table 3 caption | \"PAC-P1 (Ours) and T-SEA **baseline**\"                          | 同上                |\n\n但实际做的是“**同一个 pattern，换一套颜色**”，这是 donor 实验，不是 baseline 对比。审稿人会觉得你在“借 T-SEA 的强 pattern 来刷自己的结果”，而不是在验证解耦。**改成 donor 叙事**：\n\n- 标题：`Generalization to stronger pattern sources` 或 `Donor generality: T-SEA`\n- 正文：`We use T-SEA as a pattern donor: we keep its pattern and replace only the palette.`\n- 结论：`PAC-P preserves most of T-SEA's attack strength, indicating that T-SEA's attack is carried mainly by its pattern.`\n\n---\n\n## 修正后的 T-SEA 缺口\n\n既然 mAP 主数据已经有了，缺的是**覆盖面和佐证**：\n\n| 缺什么                     | 现状                                 | 说明                                                            |\n| ----------------------- | ---------------------------------- | ------------------------------------------------------------- |\n| **6 个 detector**        | 只有 Yolov4 / Yolov5s / Faster R-CNN | 缺 Yolov2 / Yolov3 / Yolov5m，无法和 Table 1 的 AdvPatch/AdvReal 对齐 |\n| **Bc2**                 | 只有 Bc1                             | donor 表必须两套基色，否则“只对一个环境调参”的质疑                                 |\n| **PSNR / SSIM / LPIPS** | 完全没有                               | 核心主张是“换色提升隐蔽性”，T-SEA donor 必须证明这一点                            |\n| **Adaptation time**     | 没有                                 | 2 秒的说法要覆盖所有 donor                                             |\n| **视觉图**                 | 没有                                 | 需要 T-SEA original vs PAC-P 在环境中的对照                            |\n| **数字一致性**               | 正文 5.84，表格平均 5.72                  | 必须改                                                           |\n| **“comparable” 的解释**    | PAC-P 5.72 vs T-SEA 4.54，其实差了 1.18 | 需要说明“相对 pattern effect 很小”，不能暗示 PAC-P 更好                      |\n| **T-SEA patch 提取协议**    | 没有                                 | 取哪个输出、patch size、是否重新 EOT                                     |\n| **方差**                  | 没有                                 | 1 个点的差异需要显著性支撑                                                |\n\n---\n\n## 修正后的 AdvReal 缺口\n\nAdvReal 的 mAP 覆盖其实比 T-SEA 更完整（6 个 detector、Bc1/Bc2、白盒+黑盒都有），但它的问题不同：\n\n| 缺什么                     | 现状                                    | 说明                                              |\n| ----------------------- | ------------------------------------- | ----------------------------------------------- |\n| **标签错误**                | PAC-R1/R2 (AdvReal) 实际是固定权重换色         | 应改为 PAC-P1/P2 (AdvReal)，否则和真正的随机 PAC-R 混淆       |\n| **PSNR / SSIM / LPIPS** | 没有                                    | 同上                                              |\n| **Adaptation time**     | 没有                                    | 同上                                              |\n| **视觉图**                 | 没有                                    | 同上                                              |\n| **3D→2D 协议**            | 没有                                    | AdvReal 是 3D/relighting 框架，必须说明取的是哪个 2D texture |\n| **+7.13 退化的解释**         | 没有                                    | 8.02 → 15.15，退化远大于 T-SEA（1.18）和 AdvPatch（3.34）  |\n| **角色定位**                | 同时出现在 Table 1/2（competitor）和 donor 候选 | 如果作为 donor，主表是否保留？                              |\n| **方差**                  | 没有                                    | 同上                                              |\n\n---\n\n## 两个 donor 共同的真正缺口\n\n把上面的内容压缩成一句话：\n\n> **mAP 主数据基本都有，缺的是“隐蔽性 + 时间 + 视觉 + 协议 + 2×2 分析”。**\n\n其中最重要的是 **2×2 分解**。现在只有“换色前后”，只能证明颜色可换；要证明 pattern 比 color 更重要，还需要：\n\n| Pattern \\ Palette | Original | Bc1   | Bc2            |\n| ----------------- | -------- | ----- | -------------- |\n| AdvPatch          | 19.58    | 22.92 | 26.08          |\n| T-SEA             | 4.54     | 5.72  | **?** ← 唯一缺的格子 |\n| AdvReal           | 8.02     | 15.15 | 12.82          |\n\n**T-SEA 的 Bc2 是这张表唯一缺的格子。** 补上它，3×3 矩阵就完整了，你可以直接算：\n\n- 行内差 = color effect（AdvPatch +3.34/+6.50；T-SEA +1.18/?；AdvReal +7.13/+4.80）\n- 列内差 = pattern effect（同 Bc1 下，AdvReal 15.15 vs AdvPatch 22.92 vs T-SEA 5.72）\n\n然后说明：**pattern effect 远大于 color effect，但 color effect 的大小取决于 donor 对颜色的依赖程度**——这正好解释 AdvReal 退化最大、T-SEA 退化最小。\n\n\n\n论文代码在这里，/datacc05/huotianlin/code-hu/PAC-yolo，给我看看上面的描述是否合理",
+    "location": "/home/huotianlin/.codex/sessions/2026/10/18/rollout-2026-10-18T17-36-06-01a14e5e-5290-71c3-a115-543c2edf7ff8.jsonl:10",
+    "locations": [
+      "/home/huotianlin/.codex/sessions/2026/10/18/rollout-2026-10-18T17-36-06-01a14e5e-5290-71c3-a115-543c2edf7ff8.jsonl:10"
+    ]
+  },
+  {
+    "source": "Codex",
+    "session_id": "01a2738d-3ac7-7433-afbd-d468a62368e1",
+    "title": "P0-1：真实环境 K-means 提色 + 全测试集（288 图）“攻击 & 背景隐蔽性”联合评测 解决痛点：NEU…",
+    "date_shanghai": "2026-12-14T15:56:49.537000+08:00",
+    "file": "/home/huotianlin/.codex/sessions/2026/12/14/rollout-2026-12-14T15-56-05-01a2738d-3ac7-7433-afbd-d468a62368e1.jsonl",
+    "line": 15,
+    "category": "相关讨论",
+    "matched_terms": [
+      "P系列",
+      "AdvPatch",
+      "RGB/255",
+      "权重/加权",
+      "基色",
+      "概率矩阵"
+    ],
+    "text": "### **P0-1：真实环境 K-means 提色 + 全测试集（288 图）“攻击 & 背景隐蔽性”联合评测**\n\n- **解决痛点**：NEUNET R1-2（缺针对背景的感知指标）、R2-M5（目前仓库只有硬编码紫绿色板 `Bc1/Bc2`，没有任何真实环境 K-means 提色实验）、MRWC-6/zes9-5（换色提速实测）。\n- **服务器跑法（零训练，单卡 < 20 分钟）**：     &#x20;\n  1. **提取真实环境基色**：对 INRIA 测试集每张图**抠除行人 GT 框后**，在目标框外扩 2 倍的周围背景环带（Background Ring）跑 `K-means (K=3)` 提取局部环境基色 `C_{\\text{env}}`（同时对论文展示的 4 类典型场景 `Ocean / Forest / Urban / Grassland` 固定提取场景基色并保存 RGB 值与随机种子）。\n  2. **防越界截断修正（必加）**：真实明亮背景（如浅色墙/雪地）三基色列和会远大于 255，直接 `patch @ (C/255)` 会大面积截断成纯白。脚本中同时测两种无截断映射并择优固定：     &#x20;\n     - **列和自适应缩放**：`C'_{k,c} = C_{k,c} / \\max(255, \\sum_{j=1}^3 C_{j,c})`；\n     - **逐像素凸组合归一化**：将源像素三通道除以 `R+G+B+\\epsilon` 后再乘基色（输出严格落在环境三基色凸包内）。\n  3. **在全部 288 张测试图上同时输出三组指标**（同台对比 `AdvPatch`、`NAP`、`PNAP-YOLO`、`T-SEA`、`AdvReal` 及其 `PAC-Env` 版本）：     &#x20;\n     - **攻击性能**：6 个检测器上的 `mAP50` 与 `ASR`；\n     - **针对周围背景的客观隐蔽性**（替代之前仅 5 张图对比干净衣服的试测）：补丁区域与周围背景环带在 `CIE Lab` 空间的**平均色差 `\\Delta E_{00}`**、**颜色直方图 EMD/Wasserstein 距离**、以及补丁与同尺寸邻近背景块的 **Background-LPIPS / FID**（外加全集 288 图的 `PSNR / SSIM / LPIPS`）；\n     - **实测总耗时**：记录“单图背景 K-means 提色耗时 + 矩阵换色耗时（ms）”，与 `AdvPatch`（200 轮）和 `PNAP-YOLO`（500 轮，约 16–36 GPU 小时）做同硬件速度对比表。\n  4. **顺手导出 20–30 张分层抽样的合成整图**（不带红框标注），用于线下做数字域人工盲评（7 级环境一致性评分 + 限时检出率 + 配对 `t` 检验，直接解决 R2-M6 与 R2-M7）。\n\n---\n\n### **P0-2：“为什么 Pattern > Color”的亮度-色度正交解耦与检测器特征层机制实验**\n\n- **解决痛点**：**NEUNET R1 拒稿头号理由**（缺检测器为何对颜色不敏感的机制分析）、R2-M4（要求按亮度 Luma vs. 色度 Chroma 严格分离）、R3-2。\n- **服务器跑法（零训练，纯推理与特征提取，单卡 < 30 分钟）**：     &#x20;\n  1. **`CIE Lab` 亮度-色度正交解耦对照**（复用现有 6 个模型的 `AdvPatch` 和 `T-SEA` donor，在 INRIA 288 图上直接测 `mAP50` / `ASR`）：     &#x20;\n     - `Luma-Only`：保留原补丁亮度通道 `L`，置零色度 `a=0, b=0`（纯灰度结构）；\n     - `Luma + Env/Rotated Chroma`：保留原补丁亮度 `L`，将 `(a,b)` 替换为环境色度或旋转色相（`60^\\circ / 120^\\circ / 180^\\circ`）；\n     - `Chroma-Only`：将亮度 `L` 抹平为常数均值 `\\bar{L}`，100% 保留原补丁彩色色度 `(a,b)`；\n     - `Multi-scale Block Shuffle`：按块大小 `1×1, 4×4, 8×8, 16×16, 32×32, 64×64` 随机打乱空间位置（颜色直方图 100% 不变，测对抗效应依赖的空间频率尺度）。\n  2. **检测器内部特征响应对齐度分析**：     &#x20;\n     - Hook 提取 `YOLOv5s`、`Faster R-CNN`（以及下面 P0-3 的 `DETR`）骨干网络浅/中/深层在目标框 ROI 的特征图，计算 `PAC-P1/P2`、`Luma-Only`、`Chroma-Only`、`Pixel-Shuffle` 与原始 `AdvPatch` 特征的 **余弦相似度（Cosine Similarity）/ CKA**。用特征层曲线直接证明：检测器依赖亮度边缘梯度提取目标特征且对色度偏移天然不敏感，因此 `PAC` 诱发了与原补丁高度一致的特征抑制。\n\n---\n\n### **P0-3：跨数据集（`FLIR_ADAS` 车辆）与跨检测架构（`DETR` + `FCOS` + `RetinaNet`）统一协议实验**\n\n- **解决痛点**：NEUNET R1-4（正文只有单一行人数据集 288 张图，不接受藏在附录）、R3-2、会议 MRWC-3 / jjyv-4 / 7Kmv-7。\n- **服务器跑法（需短程训练，多卡并行约 0.5–1 天）**：     &#x20;\n  1. **新增现代异构检测器（INRIA 数据集）**：在 `detector_backends.py` 接入 COCO 预训练的 **`DETR-ResNet50`（Transformer 架构）**、**`FCOS`（Anchor-Free）** 和 **`RetinaNet`**（可再顺手加一个 `YOLOv8s`）：     &#x20;\n     - 先直接测现有 `AdvPatch / T-SEA / AdvReal / PNAP-YOLO` 及 `PAC` 补丁迁移到这几个新架构上的黑盒 `mAP50`；\n     - 再以 **`DETR`** 和 **`FCOS`** 为白盒源模型各训 200 轮 `AdvPatch` 并跑 `PAC-P1/P2` + `NCQ` + `10组随机色板×像素打乱`，证明无卷积归纳偏置的 Transformer 同样满足“空间结构主导于颜色”。\n  2. **新增自动驾驶车辆数据集（`FLIR_ADAS` 可见光车辆子集：8267 训练 / 859 测试）**：     &#x20;\n     - 严格沿用 `PAC-new` 的 `640×640` 填充、车辆框中心 `25%` 面积协议，在至少 4–6 个代表性检测器（如 `YOLOv3, YOLOv4, YOLOv5s, Faster R-CNN, FCOS, DETR`）上跑完 `Clean`、`Gray`、`AdvPatch`、`PAC-P1/P2`（及真实道路环境提色 `PAC-Env`）和至少 1–2 个隐蔽基线（如 `NAP` / `PNAP-YOLO`），结果直接放进论文**正文**。\n\n---\n\n### **P1-4：`YOLOv5s` 上的方法细节消融（`PAC-T/R` 收口 + 随机采样对照 + 温度 `\\tau` + EOT 分布消融）**\n\n- **解决痛点**：NEUNET R2-M1/M3（为何确定性加权混色而非按概率随机采样？）、R2-m1（改变附录 C 的 EOT 变换分布是否鲁棒？）、会议 MRWC-5 / zes9-4（温度 `\\tau` 消融需有真实可溯源日志）。\n- **服务器跑法（全部只在 `YOLOv5s` 上跑，单卡 2–3 小时）**：     &#x20;\n  1. **汇总并修复 `PAC-T / PAC-R`**：先把 `yolov5-advpad-20260908/runs/official_pad3_20260908/` 里已有的 3 种子 `T1/T2/R1/R2` 用 `eval_transfer.py` 跑出统一指标；再把 `utils/patch.py` 里 `EOT` 对 `m` 的加性 `brightness=(0.9, 1.1)` 修正为 `(-0.1, 0.1)`（或移到渲染 RGB 后乘性应用）重训一组 200 轮对照。\n  2. **确定性混色 vs. 按概率随机采样（回应 R2-M3）**：在同一概率矩阵 `r`（及归一化后的 `AdvPatch` 通道权重）上对比：① 确定性加权混色 `\\sum r_k c_k`；② 推理期按 `Categorical(r)` 随机采样单基色（测 10 次采样均值 `\\pm` 方差）；③ 训练期 `Gumbel-Softmax` 随机采样训练；④ 温度 `\\tau \\in \\{1.0, 0.5, 0.2, 0.1, 0.05, 0.01\\}` 消融。\n  3. **EOT 变换范围消融（回应 R2-m1）**：对比 `No-EOT`、窄分布（`±10°, [0.9, 1.1]`）、默认分布（`±20°, [0.8, 1.2]`）、宽分布（`±30°, [0.7, 1.3]`）训练出的补丁在带几何/光照扰动测试集上的稳健性。\n\n---\n\n### **P1-5：物理世界实拍视频/图像的服务器多模型定量重评（含基线对照）**\n\n- **解决痛点**：NEUNET R1-3、R3-4，以及 cas-sc-sample.tex (rebut-v3) 中物理角度表无基线且角度趋势反常的问题。\n- **执行方式**：     &#x20;\n  - 把既有（或补拍的打印补丁板/对抗衣）多场景（室内走廊/大厅 + 室外草坪/灌木/雪地）、4 个距离（`1.5m, 3m, 4.5m, 6m`）、4 个明确视角（正视 `0°, 15°, 30°, 45°`）及不同光照下的实拍帧上传到服务器，**同时包含 `Regular/Clean`、`AdvPatch`（或 `PNAP-YOLO`）与 `PAC-Env`**，在服务器上统一用 `YOLOv5s` + `Faster R-CNN` + `DETR` 跑批量推理，导出精确总帧数、白盒/黑盒物理 `ASR` 与平均检测置信度。\n\n\n\n这些实验设计的合理吗，有不对的吗",
+    "location": "/home/huotianlin/.codex/sessions/2026/12/14/rollout-2026-12-14T15-56-05-01a2738d-3ac7-7433-afbd-d468a62368e1.jsonl:15",
+    "locations": [
+      "/home/huotianlin/.codex/sessions/2026/12/14/rollout-2026-12-14T15-56-05-01a2738d-3ac7-7433-afbd-d468a62368e1.jsonl:15"
+    ]
+  },
+  {
+    "source": "Codex",
+    "session_id": "01a27395-45b8-7fa1-801b-e2ab199e658b",
+    "title": "P0-1：真实环境 K-means 提色 + 全测试集（288 图）“攻击 & 背景隐蔽性”联合评测 解决痛点：NEU…",
+    "date_shanghai": "2026-12-14T16:04:53.374000+08:00",
+    "file": "/home/huotianlin/.codex/sessions/2026/12/14/rollout-2026-12-14T16-04-52-01a27395-45b8-7fa1-801b-e2ab199e658b.jsonl",
+    "line": 15,
+    "category": "相关讨论",
+    "matched_terms": [
+      "P系列",
+      "AdvPatch",
+      "RGB/255",
+      "权重/加权",
+      "基色",
+      "概率矩阵"
+    ],
+    "text": "### **P0-1：真实环境 K-means 提色 + 全测试集（288 图）“攻击 & 背景隐蔽性”联合评测**\n\n- **解决痛点**：NEUNET R1-2（缺针对背景的感知指标）、R2-M5（目前仓库只有硬编码紫绿色板 `Bc1/Bc2`，没有任何真实环境 K-means 提色实验）、MRWC-6/zes9-5（换色提速实测）。\n- **服务器跑法（零训练，单卡 < 20 分钟）**：     &#x20;\n  1. **提取真实环境基色**：对 INRIA 测试集每张图**抠除行人 GT 框后**，在目标框外扩 2 倍的周围背景环带（Background Ring）跑 `K-means (K=3)` 提取局部环境基色 `C_{\\text{env}}`（同时对论文展示的 4 类典型场景 `Ocean / Forest / Urban / Grassland` 固定提取场景基色并保存 RGB 值与随机种子）。\n  2. **防越界截断修正（必加）**：真实明亮背景（如浅色墙/雪地）三基色列和会远大于 255，直接 `patch @ (C/255)` 会大面积截断成纯白。脚本中同时测两种无截断映射并择优固定：     &#x20;\n     - **列和自适应缩放**：`C'_{k,c} = C_{k,c} / \\max(255, \\sum_{j=1}^3 C_{j,c})`；\n     - **逐像素凸组合归一化**：将源像素三通道除以 `R+G+B+\\epsilon` 后再乘基色（输出严格落在环境三基色凸包内）。\n  3. **在全部 288 张测试图上同时输出三组指标**（同台对比 `AdvPatch`、`NAP`、`PNAP-YOLO`、`T-SEA`、`AdvReal` 及其 `PAC-Env` 版本）：     &#x20;\n     - **攻击性能**：6 个检测器上的 `mAP50` 与 `ASR`；\n     - **针对周围背景的客观隐蔽性**（替代之前仅 5 张图对比干净衣服的试测）：补丁区域与周围背景环带在 `CIE Lab` 空间的**平均色差 `\\Delta E_{00}`**、**颜色直方图 EMD/Wasserstein 距离**、以及补丁与同尺寸邻近背景块的 **Background-LPIPS / FID**（外加全集 288 图的 `PSNR / SSIM / LPIPS`）；\n     - **实测总耗时**：记录“单图背景 K-means 提色耗时 + 矩阵换色耗时（ms）”，与 `AdvPatch`（200 轮）和 `PNAP-YOLO`（500 轮，约 16–36 GPU 小时）做同硬件速度对比表。\n  4. **顺手导出 20–30 张分层抽样的合成整图**（不带红框标注），用于线下做数字域人工盲评（7 级环境一致性评分 + 限时检出率 + 配对 `t` 检验，直接解决 R2-M6 与 R2-M7）。\n\n---\n\n### **P0-2：“为什么 Pattern > Color”的亮度-色度正交解耦与检测器特征层机制实验**\n\n- **解决痛点**：**NEUNET R1 拒稿头号理由**（缺检测器为何对颜色不敏感的机制分析）、R2-M4（要求按亮度 Luma vs. 色度 Chroma 严格分离）、R3-2。\n- **服务器跑法（零训练，纯推理与特征提取，单卡 < 30 分钟）**：     &#x20;\n  1. **`CIE Lab` 亮度-色度正交解耦对照**（复用现有 6 个模型的 `AdvPatch` 和 `T-SEA` donor，在 INRIA 288 图上直接测 `mAP50` / `ASR`）：     &#x20;\n     - `Luma-Only`：保留原补丁亮度通道 `L`，置零色度 `a=0, b=0`（纯灰度结构）；\n     - `Luma + Env/Rotated Chroma`：保留原补丁亮度 `L`，将 `(a,b)` 替换为环境色度或旋转色相（`60^\\circ / 120^\\circ / 180^\\circ`）；\n     - `Chroma-Only`：将亮度 `L` 抹平为常数均值 `\\bar{L}`，100% 保留原补丁彩色色度 `(a,b)`；\n     - `Multi-scale Block Shuffle`：按块大小 `1×1, 4×4, 8×8, 16×16, 32×32, 64×64` 随机打乱空间位置（颜色直方图 100% 不变，测对抗效应依赖的空间频率尺度）。\n  2. **检测器内部特征响应对齐度分析**：     &#x20;\n     - Hook 提取 `YOLOv5s`、`Faster R-CNN`（以及下面 P0-3 的 `DETR`）骨干网络浅/中/深层在目标框 ROI 的特征图，计算 `PAC-P1/P2`、`Luma-Only`、`Chroma-Only`、`Pixel-Shuffle` 与原始 `AdvPatch` 特征的 **余弦相似度（Cosine Similarity）/ CKA**。用特征层曲线直接证明：检测器依赖亮度边缘梯度提取目标特征且对色度偏移天然不敏感，因此 `PAC` 诱发了与原补丁高度一致的特征抑制。\n\n---\n\n### **P0-3：跨数据集（`FLIR_ADAS` 车辆）与跨检测架构（`DETR` + `FCOS` + `RetinaNet`）统一协议实验**\n\n- **解决痛点**：NEUNET R1-4（正文只有单一行人数据集 288 张图，不接受藏在附录）、R3-2、会议 MRWC-3 / jjyv-4 / 7Kmv-7。\n- **服务器跑法（需短程训练，多卡并行约 0.5–1 天）**：     &#x20;\n  1. **新增现代异构检测器（INRIA 数据集）**：在 `detector_backends.py` 接入 COCO 预训练的 **`DETR-ResNet50`（Transformer 架构）**、**`FCOS`（Anchor-Free）** 和 **`RetinaNet`**（可再顺手加一个 `YOLOv8s`）：     &#x20;\n     - 先直接测现有 `AdvPatch / T-SEA / AdvReal / PNAP-YOLO` 及 `PAC` 补丁迁移到这几个新架构上的黑盒 `mAP50`；\n     - 再以 **`DETR`** 和 **`FCOS`** 为白盒源模型各训 200 轮 `AdvPatch` 并跑 `PAC-P1/P2` + `NCQ` + `10组随机色板×像素打乱`，证明无卷积归纳偏置的 Transformer 同样满足“空间结构主导于颜色”。\n  2. **新增自动驾驶车辆数据集（`FLIR_ADAS` 可见光车辆子集：8267 训练 / 859 测试）**：     &#x20;\n     - 严格沿用 `PAC-new` 的 `640×640` 填充、车辆框中心 `25%` 面积协议，在至少 4–6 个代表性检测器（如 `YOLOv3, YOLOv4, YOLOv5s, Faster R-CNN, FCOS, DETR`）上跑完 `Clean`、`Gray`、`AdvPatch`、`PAC-P1/P2`（及真实道路环境提色 `PAC-Env`）和至少 1–2 个隐蔽基线（如 `NAP` / `PNAP-YOLO`），结果直接放进论文**正文**。\n\n---\n\n### **P1-4：`YOLOv5s` 上的方法细节消融（`PAC-T/R` 收口 + 随机采样对照 + 温度 `\\tau` + EOT 分布消融）**\n\n- **解决痛点**：NEUNET R2-M1/M3（为何确定性加权混色而非按概率随机采样？）、R2-m1（改变附录 C 的 EOT 变换分布是否鲁棒？）、会议 MRWC-5 / zes9-4（温度 `\\tau` 消融需有真实可溯源日志）。\n- **服务器跑法（全部只在 `YOLOv5s` 上跑，单卡 2–3 小时）**：     &#x20;\n  1. **汇总并修复 `PAC-T / PAC-R`**：先把 `yolov5-advpad-20260908/runs/official_pad3_20260908/` 里已有的 3 种子 `T1/T2/R1/R2` 用 `eval_transfer.py` 跑出统一指标；再把 `utils/patch.py` 里 `EOT` 对 `m` 的加性 `brightness=(0.9, 1.1)` 修正为 `(-0.1, 0.1)`（或移到渲染 RGB 后乘性应用）重训一组 200 轮对照。\n  2. **确定性混色 vs. 按概率随机采样（回应 R2-M3）**：在同一概率矩阵 `r`（及归一化后的 `AdvPatch` 通道权重）上对比：① 确定性加权混色 `\\sum r_k c_k`；② 推理期按 `Categorical(r)` 随机采样单基色（测 10 次采样均值 `\\pm` 方差）；③ 训练期 `Gumbel-Softmax` 随机采样训练；④ 温度 `\\tau \\in \\{1.0, 0.5, 0.2, 0.1, 0.05, 0.01\\}` 消融。\n  3. **EOT 变换范围消融（回应 R2-m1）**：对比 `No-EOT`、窄分布（`±10°, [0.9, 1.1]`）、默认分布（`±20°, [0.8, 1.2]`）、宽分布（`±30°, [0.7, 1.3]`）训练出的补丁在带几何/光照扰动测试集上的稳健性。\n\n---\n\n### **P1-5：物理世界实拍视频/图像的服务器多模型定量重评（含基线对照）**\n\n- **解决痛点**：NEUNET R1-3、R3-4，以及 cas-sc-sample.tex (rebut-v3) 中物理角度表无基线且角度趋势反常的问题。\n- **执行方式**：     &#x20;\n  - 把既有（或补拍的打印补丁板/对抗衣）多场景（室内走廊/大厅 + 室外草坪/灌木/雪地）、4 个距离（`1.5m, 3m, 4.5m, 6m`）、4 个明确视角（正视 `0°, 15°, 30°, 45°`）及不同光照下的实拍帧上传到服务器，**同时包含 `Regular/Clean`、`AdvPatch`（或 `PNAP-YOLO`）与 `PAC-Env`**，在服务器上统一用 `YOLOv5s` + `Faster R-CNN` + `DETR` 跑批量推理，导出精确总帧数、白盒/黑盒物理 `ASR` 与平均检测置信度。\n\n\n\n这些实验设计的合理吗，有不对的吗",
+    "location": "/home/huotianlin/.codex/sessions/2026/12/14/rollout-2026-12-14T16-04-52-01a27395-45b8-7fa1-801b-e2ab199e658b.jsonl:15",
+    "locations": [
+      "/home/huotianlin/.codex/sessions/2026/12/14/rollout-2026-12-14T16-04-52-01a27395-45b8-7fa1-801b-e2ab199e658b.jsonl:15"
+    ]
+  },
+  {
+    "source": "Codex",
+    "session_id": "01a281bc-6a8d-7cf1-a430-d1736f39e8be",
+    "title": "DAP的复现容易实现吗，复现dap然后进行隐蔽性指标的计算",
+    "date_shanghai": "2026-12-18T10:39:21.656000+08:00",
+    "file": "/home/huotianlin/.codex/sessions/2026/12/17/rollout-2026-12-17T10-02-18-01a281bc-6a8d-7cf1-a430-d1736f39e8be.jsonl",
+    "line": 2569,
+    "category": "本次搜索引用",
+    "matched_terms": [
+      "P系列",
+      "AdvPatch",
+      "RGB/255",
+      "权重/加权",
+      "基色",
+      "概率矩阵",
+      "额外换色排除",
+      "三原色"
+    ],
+    "text": "能给我搜索一下我历史对话吗，我当时说了类似于下面这段话，你给我找到\nPAC-P1/P2 是直接由已生成好的 raw AdvPatch 构造得到的，不需要基于 CAPGen 重新训练 color probability matrix。\n\n具体来说，可以将 AdvPatch 理解为由三种基础颜色（即 RGB 三原色 [255, 0, 0]、[0, 255, 0]、[0, 0, 255]）按照不同权重组合得到的结果。对于 AdvPatch 中的每个像素，其 RGB 三个通道的数值可以看作对应三种基础颜色的权重，因此直接将像素值除以 255，即可得到对应的 color probability（或权重）矩阵。在生成 PAC-P1/P2 时，保持这些权重不变，仅将原来的 RGB 三原色替换为指定的 base colors（Bc1 或 Bc2）进行重新加权组合，从而在保留原有 pattern 结构不变的情况下，仅改变颜色组成。\n\n例如，原始 AdvPatch 中某个像素为 [128, 64, 255]，对应的权重大致为 [128/255, 64/255, 255/255]。在 PAC-P1/P2 中，使用相同的权重对新的三个 base colors 进行加权求和，从而得到新的像素颜色。\n\n因此，PAC-P1/P2 的生成过程中没有使用 K-means、soft assignment、亮度匹配（brightness matching）或其他额外的重着色方法。K-means 仅用于从环境图像中提取 base colors，而 PAC-P1/P2 的生成本质上只是固定权重下的颜色替换过程。",
+    "location": "/home/huotianlin/.codex/sessions/2026/12/17/rollout-2026-12-17T10-02-18-01a281bc-6a8d-7cf1-a430-d1736f39e8be.jsonl:2569",
+    "locations": [
+      "/home/huotianlin/.codex/sessions/2026/12/17/rollout-2026-12-17T10-02-18-01a281bc-6a8d-7cf1-a430-d1736f39e8be.jsonl:2569",
+      "/home/huotianlin/.codex/sessions/2026/12/17/rollout-2026-12-17T10-02-18-01a281bc-6a8d-7cf1-a430-d1736f39e8be.jsonl:2570"
+    ]
+  },
+  {
+    "source": "Claude Code",
+    "session_id": "5123d530-bfe4-4f78-a987-b4c117c08431",
+    "title": "",
+    "date_shanghai": "2026-12-18T11:00:27.727000+08:00",
+    "file": "/home/huotianlin/.claude/projects/-datacc05-huotianlin/5123d530-bfe4-4f78-a987-b4c117c08431.jsonl",
+    "line": 4,
+    "category": "本次搜索引用",
+    "matched_terms": [
+      "P系列",
+      "AdvPatch",
+      "RGB/255",
+      "权重/加权",
+      "基色",
+      "概率矩阵",
+      "额外换色排除",
+      "三原色"
+    ],
+    "text": "<ide_opened_file>The user opened the file /datacc05/huotianlin/code-hu/PAC-yolo/experiments/analysis/dap_paper_patch_metrics_20261217/report.md in the IDE. This may or may not be related to the current task.</ide_opened_file>\n\n\n<pasted_content id=\"c104\">\n能给我搜索一下我历史对话吗，我当时说了类似于下面这段话，你给我找到\nPAC-P1/P2 是直接由已生成好的 raw AdvPatch 构造得到的，不需要基于 CAPGen 重新训练 color probability matrix。\n\n具体来说，可以将 AdvPatch 理解为由三种基础颜色（即 RGB 三原色 [255, 0, 0]、[0, 255, 0]、[0, 0, 255]）按照不同权重组合得到的结果。对于 AdvPatch 中的每个像素，其 RGB 三个通道的数值可以看作对应三种基础颜色的权重，因此直接将像素值除以 255，即可得到对应的 color probability（或权重）矩阵。在生成 PAC-P1/P2 时，保持这些权重不变，仅将原来的 RGB 三原色替换为指定的 base colors（Bc1 或 Bc2）进行重新加权组合，从而在保留原有 pattern 结构不变的情况下，仅改变颜色组成。\n\n例如，原始 AdvPatch 中某个像素为 [128, 64, 255]，对应的权重大致为 [128/255, 64/255, 255/255]。在 PAC-P1/P2 中，使用相同的权重对新的三个 base colors 进行加权求和，从而得到新的像素颜色。\n\n因此，PAC-P1/P2 的生成过程中没有使用 K-means、soft assignment、亮度匹配（brightness matching）或其他额外的重着色方法。K-means 仅用于从环境图像中提取 base colors，而 PAC-P1/P2 的生成本质上只是固定权重下的颜色替换过程。\n</pasted_content id=\"c104\">",
+    "location": "/home/huotianlin/.claude/projects/-datacc05-huotianlin/5123d530-bfe4-4f78-a987-b4c117c08431.jsonl:4",
+    "locations": [
+      "/home/huotianlin/.claude/projects/-datacc05-huotianlin/5123d530-bfe4-4f78-a987-b4c117c08431.jsonl:4"
+    ]
+  },
+  {
+    "source": "Claude Code",
+    "session_id": "4dd5e489-c262-4a86-96f2-3b12341f09b6",
+    "title": "",
+    "date_shanghai": "2026-12-18T11:01:45.008000+08:00",
+    "file": "/home/huotianlin/.claude/projects/-datacc05-huotianlin/4dd5e489-c262-4a86-96f2-3b12341f09b6.jsonl",
+    "line": 4,
+    "category": "本次搜索引用",
+    "matched_terms": [
+      "P系列",
+      "AdvPatch",
+      "RGB/255",
+      "权重/加权",
+      "基色",
+      "概率矩阵",
+      "额外换色排除",
+      "三原色"
+    ],
+    "text": "<ide_opened_file>The user opened the file /datacc05/huotianlin/code-hu/PAC-yolo/experiments/analysis/dap_paper_patch_metrics_20261217/report.md in the IDE. This may or may not be related to the current task.</ide_opened_file>\n\n\n<pasted_content id=\"3e50\">\n能给我搜索一下我历史对话吗，我当时说了类似于下面这段话，你给我找到\nPAC-P1/P2 是直接由已生成好的 raw AdvPatch 构造得到的，不需要基于 CAPGen 重新训练 color probability matrix。\n\n具体来说，可以将 AdvPatch 理解为由三种基础颜色（即 RGB 三原色 [255, 0, 0]、[0, 255, 0]、[0, 0, 255]）按照不同权重组合得到的结果。对于 AdvPatch 中的每个像素，其 RGB 三个通道的数值可以看作对应三种基础颜色的权重，因此直接将像素值除以 255，即可得到对应的 color probability（或权重）矩阵。在生成 PAC-P1/P2 时，保持这些权重不变，仅将原来的 RGB 三原色替换为指定的 base colors（Bc1 或 Bc2）进行重新加权组合，从而在保留原有 pattern 结构不变的情况下，仅改变颜色组成。\n\n例如，原始 AdvPatch 中某个像素为 [128, 64, 255]，对应的权重大致为 [128/255, 64/255, 255/255]。在 PAC-P1/P2 中，使用相同的权重对新的三个 base colors 进行加权求和，从而得到新的像素颜色。\n\n因此，PAC-P1/P2 的生成过程中没有使用 K-means、soft assignment、亮度匹配（brightness matching）或其他额外的重着色方法。K-means 仅用于从环境图像中提取 base colors，而 PAC-P1/P2 的生成本质上只是固定权重下的颜色替换过程。\n</pasted_content id=\"3e50\">",
+    "location": "/home/huotianlin/.claude/projects/-datacc05-huotianlin/4dd5e489-c262-4a86-96f2-3b12341f09b6.jsonl:4",
+    "locations": [
+      "/home/huotianlin/.claude/projects/-datacc05-huotianlin/4dd5e489-c262-4a86-96f2-3b12341f09b6.jsonl:4"
+    ]
+  }
+]

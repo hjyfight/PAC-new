@@ -1,0 +1,14 @@
+[
+  {
+    "source": "Codex user prompt history",
+    "date_shanghai": "2026-09-07T19:43:01+08:00",
+    "session_id": "01a07ba9-3bbf-76d3-95d0-2ba76ac06ead",
+    "session_title": "回应问候",
+    "previous_titles": ["你好"],
+    "history_file": "/home/huotianlin/.codex/history.jsonl",
+    "history_line": 147,
+    "message_heading": "PAC复现问题发现",
+    "matched_terms": ["PAC-P1/P2", "raw AdvPatch", "RGB 三原色", "128/255", "color probability", "brightness matching", "K-means"],
+    "excerpt_file": "report.md"
+  }
+]

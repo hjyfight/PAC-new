@@ -1,0 +1,16 @@
+{
+  "historical_user_messages": 4,
+  "historical_sessions": 4,
+  "distinct_historical_texts": 3,
+  "highly_matching_original_texts": 1,
+  "current_search_reposts_excluded": 3,
+  "september_original_duplicate_locations": [
+    "/home/huotianlin/.codex/history.jsonl:147",
+    "/home/huotianlin/.codex/history.jsonl:148"
+  ],
+  "search_scope": [
+    "Codex history.jsonl and sessions",
+    "Claude Code projects and sessions"
+  ],
+  "candidate_files": 73
+}
