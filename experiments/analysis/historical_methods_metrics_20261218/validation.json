@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-18",
+  "scope": "historical_evaluated_best_patches",
+  "models": [
+    "yolov2",
+    "yolov3",
+    "yolov4",
+    "yolov5s",
+    "yolov5m",
+    "fasterrcnn"
+  ],
+  "methods": [
+    "AdvPatch",
+    "PAC-P1",
+    "PAC-P2",
+    "CAP",
+    "AdvReal-2D",
+    "T-SEA",
+    "NAP",
+    "PNAP-YOLO"
+  ],
+  "whitebox_cells": 48,
+  "images_per_cell": 288,
+  "gt_people_per_cell": 589,
+  "map_means_match_existing_table": true,
+  "weights_same_within_target_model": true,
+  "asr_denominator_same_within_target_model": true,
+  "asr_counts_match_ratios": true,
+  "source_checks": [
+    {
+      "method": "AdvPatch",
+      "model": "yolov2",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvPatch",
+      "model": "yolov3",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvPatch",
+      "model": "yolov4",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvPatch",
+      "model": "yolov5s",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvPatch",
+      "model": "yolov5m",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvPatch",
+      "model": "fasterrcnn",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P1",
+      "model": "yolov2",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P1",
+      "model": "yolov3",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P1",
+      "model": "yolov4",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P1",
+      "model": "yolov5s",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P1",
+      "model": "yolov5m",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P1",
+      "model": "fasterrcnn",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P2",
+      "model": "yolov2",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P2",
+      "model": "yolov3",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P2",
+      "model": "yolov4",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P2",
+      "model": "yolov5s",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P2",
+      "model": "yolov5m",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PAC-P2",
+      "model": "fasterrcnn",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "CAP",
+      "model": "yolov2",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "CAP",
+      "model": "yolov3",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "CAP",
+      "model": "yolov4",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "CAP",
+      "model": "yolov5s",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "CAP",
+      "model": "yolov5m",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "CAP",
+      "model": "fasterrcnn",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvReal-2D",
+      "model": "yolov2",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvReal-2D",
+      "model": "yolov3",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvReal-2D",
+      "model": "yolov4",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvReal-2D",
+      "model": "yolov5s",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvReal-2D",
+      "model": "yolov5m",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "AdvReal-2D",
+      "model": "fasterrcnn",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "T-SEA",
+      "model": "yolov2",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "T-SEA",
+      "model": "yolov3",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "T-SEA",
+      "model": "yolov4",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "T-SEA",
+      "model": "yolov5s",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "T-SEA",
+      "model": "yolov5m",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "T-SEA",
+      "model": "fasterrcnn",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "NAP",
+      "model": "yolov2",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "NAP",
+      "model": "yolov3",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "NAP",
+      "model": "yolov4",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "NAP",
+      "model": "yolov5s",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "NAP",
+      "model": "yolov5m",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "NAP",
+      "model": "fasterrcnn",
+      "kind": "historical_best_png_path_and_sha256",
+      "matched": true
+    },
+    {
+      "method": "PNAP-YOLO",
+      "model": "yolov2",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PNAP-YOLO",
+      "model": "yolov3",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PNAP-YOLO",
+      "model": "yolov4",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PNAP-YOLO",
+      "model": "yolov5s",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PNAP-YOLO",
+      "model": "yolov5m",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    },
+    {
+      "method": "PNAP-YOLO",
+      "model": "fasterrcnn",
+      "kind": "historical_tensor_sha256",
+      "matched": true
+    }
+  ],
+  "unmatched_sources": [],
+  "new_training_runs": 0,
+  "new_inference_runs": 0
+}
